@@ -1,0 +1,917 @@
+schemaVersion: 0.3
+source:
+  file: C:\Users\root\Desktop\subs\addCondition.rpt
+  name: addCondition
+  engine: Crystal Reports XI R2
+page:
+  paperSize: PaperA4
+  orientation: Portrait
+  contentWidth: 11186
+  contentHeight: 16118
+  marginLeft: 0
+  marginRight: 0
+  marginTop: 0
+  marginBottom: 0
+sections:
+- name: ReportHeaderSection2
+  kind: ReportHeader
+  height: 190
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: ADDITION1
+    type: FieldObject
+    bounds:
+      left: 28
+      top: 0
+      width: 10622
+      height: 130
+    binding:
+      kind: DatabaseFieldDefinition
+      name: '{RPT_315_LIMIT_GO_NS.ADDITION}'
+    text: 
+    style:
+      font:
+        family: Arial
+        sizePt: 5.5
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: Justified
+    behavior:
+      canGrow: true
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+      boolean:
+        outputType: TrueOrFalse
+      common:
+        suppressIfDuplicated: false
+        useSystemDefaults: true
+      date:
+        day: LeadingZeroNumericDay
+        month: LeadingZeroNumericMonth
+        year: ShortYear
+      dateTime:
+        separator: '  '
+      numeric:
+        currencySymbolFormat: NoSymbol
+        decimalPlaces: 2
+        useLeadingZero: false
+        negativeFormat: LeadingMinus
+        roundingFormat: RoundToHundredth
+      time:
+        amPmFormat: AMPMAfter
+        amString: ' AM'
+        hourFormat: NumericHour
+        hourMinuteSeparator: ':'
+        minuteFormat: NumericMinute
+        minuteSecondSeparator: ':'
+        pmString: ' PM'
+        secondFormat: NumericSecond
+        timeBase: On12Hour
+    include: 
+    extra: 
+- name: ReportHeaderSection6
+  kind: ReportHeader
+  height: 224
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: true
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: beneficiarybankonlyUP1
+    type: FieldObject
+    bounds:
+      left: 924
+      top: 34
+      width: 1989
+      height: 163
+    binding:
+      kind: FormulaFieldDefinition
+      name: '{@beneficiary_bank_only_UP}'
+    text: 
+    style:
+      font:
+        family: Arial
+        sizePt: 7
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+      boolean:
+        outputType: TrueOrFalse
+      common:
+        suppressIfDuplicated: false
+        useSystemDefaults: true
+      date:
+        day: LeadingZeroNumericDay
+        month: LeadingZeroNumericMonth
+        year: ShortYear
+      dateTime:
+        separator: '  '
+      numeric:
+        currencySymbolFormat: NoSymbol
+        decimalPlaces: 2
+        useLeadingZero: true
+        negativeFormat: LeadingMinus
+        roundingFormat: RoundToHundredth
+      time:
+        amPmFormat: AMPMAfter
+        amString: ' AM'
+        hourFormat: NumericHour
+        hourMinuteSeparator: ':'
+        minuteFormat: NumericMinute
+        minuteSecondSeparator: ':'
+        pmString: ' PM'
+        secondFormat: NumericSecond
+        timeBase: On12Hour
+    include: 
+    extra: 
+  - name: beneficiaryDescriptionBankForUp1
+    type: FieldObject
+    bounds:
+      left: 3944
+      top: 34
+      width: 2554
+      height: 153
+    binding:
+      kind: FormulaFieldDefinition
+      name: '{@beneficiaryDescriptionBankForUp}'
+    text: 
+    style:
+      font:
+        family: Arial
+        sizePt: 7
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: DefaultAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+      boolean:
+        outputType: TrueOrFalse
+      common:
+        suppressIfDuplicated: false
+        useSystemDefaults: true
+      date:
+        day: LeadingZeroNumericDay
+        month: LeadingZeroNumericMonth
+        year: ShortYear
+      dateTime:
+        separator: '  '
+      numeric:
+        currencySymbolFormat: NoSymbol
+        decimalPlaces: 2
+        useLeadingZero: false
+        negativeFormat: LeadingMinus
+        roundingFormat: RoundToHundredth
+      time:
+        amPmFormat: AMPMAfter
+        amString: ' AM'
+        hourFormat: NumericHour
+        hourMinuteSeparator: ':'
+        minuteFormat: NumericMinute
+        minuteSecondSeparator: ':'
+        pmString: ' PM'
+        secondFormat: NumericSecond
+        timeBase: On12Hour
+    include: 
+    extra: 
+- name: ReportHeaderSection1
+  kind: ReportHeader
+  height: 165
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Text1
+    type: TextObject
+    bounds:
+      left: 588
+      top: 0
+      width: 10062
+      height: 165
+    binding: 
+    text: Нет
+    style:
+      font:
+        family: Arial
+        sizePt: 7
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+- name: ReportHeaderSection3
+  kind: ReportHeader
+  height: 130
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: ADDTEXT1
+    type: FieldObject
+    bounds:
+      left: 28
+      top: 0
+      width: 10622
+      height: 130
+    binding:
+      kind: DatabaseFieldDefinition
+      name: '{RPT_315_LIMIT_GO_NS.ADD_TEXT}'
+    text: 
+    style:
+      font:
+        family: Arial
+        sizePt: 5.5
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: Justified
+    behavior:
+      canGrow: true
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+      boolean:
+        outputType: TrueOrFalse
+      common:
+        suppressIfDuplicated: false
+        useSystemDefaults: true
+      date:
+        day: LeadingZeroNumericDay
+        month: LeadingZeroNumericMonth
+        year: ShortYear
+      dateTime:
+        separator: '  '
+      numeric:
+        currencySymbolFormat: NoSymbol
+        decimalPlaces: 2
+        useLeadingZero: false
+        negativeFormat: LeadingMinus
+        roundingFormat: RoundToHundredth
+      time:
+        amPmFormat: AMPMAfter
+        amString: ' AM'
+        hourFormat: NumericHour
+        hourMinuteSeparator: ':'
+        minuteFormat: NumericMinute
+        minuteSecondSeparator: ':'
+        pmString: ' PM'
+        secondFormat: NumericSecond
+        timeBase: On12Hour
+    include: 
+    extra: 
+- name: ReportHeaderSection5
+  kind: ReportHeader
+  height: 124
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: ADDTEXTCUR1
+    type: FieldObject
+    bounds:
+      left: 28
+      top: 0
+      width: 10622
+      height: 124
+    binding:
+      kind: DatabaseFieldDefinition
+      name: '{RPT_315_LIMIT_GO_NS.ADD_TEXT_CUR}'
+    text: 
+    style:
+      font:
+        family: Arial
+        sizePt: 5.5
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: Justified
+    behavior:
+      canGrow: true
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+      boolean:
+        outputType: TrueOrFalse
+      common:
+        suppressIfDuplicated: false
+        useSystemDefaults: true
+      date:
+        day: LeadingZeroNumericDay
+        month: LeadingZeroNumericMonth
+        year: ShortYear
+      dateTime:
+        separator: '  '
+      numeric:
+        currencySymbolFormat: NoSymbol
+        decimalPlaces: 2
+        useLeadingZero: false
+        negativeFormat: LeadingMinus
+        roundingFormat: RoundToHundredth
+      time:
+        amPmFormat: AMPMAfter
+        amString: ' AM'
+        hourFormat: NumericHour
+        hourMinuteSeparator: ':'
+        minuteFormat: NumericMinute
+        minuteSecondSeparator: ':'
+        pmString: ' PM'
+        secondFormat: NumericSecond
+        timeBase: On12Hour
+    include: 
+    extra: 
+- name: ReportHeaderSection4
+  kind: ReportHeader
+  height: 208
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Text2
+    type: TextObject
+    bounds:
+      left: 30
+      top: 34
+      width: 10620
+      height: 163
+    binding: 
+    text: 'Выгодоприобретателем по всем риcкам является: {@beneficiaryDescriptionBankForUp}'
+    style:
+      font:
+        family: Arial
+        sizePt: 7
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: true
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+- name: ReportHeaderSection8
+  kind: ReportHeader
+  height: 216
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: optionprem1
+    type: FieldObject
+    bounds:
+      left: 28
+      top: 17
+      width: 10622
+      height: 170
+    binding:
+      kind: DatabaseFieldDefinition
+      name: '{RPT_315_LIMIT_GO_NS.option_prem}'
+    text: 
+    style:
+      font:
+        family: Arial
+        sizePt: 7
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: DefaultAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+      boolean:
+        outputType: TrueOrFalse
+      common:
+        suppressIfDuplicated: false
+        useSystemDefaults: true
+      date:
+        day: LeadingZeroNumericDay
+        month: LeadingZeroNumericMonth
+        year: ShortYear
+      dateTime:
+        separator: '  '
+      numeric:
+        currencySymbolFormat: NoSymbol
+        decimalPlaces: 2
+        useLeadingZero: false
+        negativeFormat: LeadingMinus
+        roundingFormat: RoundToHundredth
+      time:
+        amPmFormat: AMPMAfter
+        amString: ' AM'
+        hourFormat: NumericHour
+        hourMinuteSeparator: ':'
+        minuteFormat: NumericMinute
+        minuteSecondSeparator: ':'
+        pmString: ' PM'
+        secondFormat: NumericSecond
+        timeBase: On12Hour
+    include: 
+    extra: 
+- name: ReportHeaderSection7
+  kind: ReportHeader
+  height: 202
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: franchisecasco1
+    type: FieldObject
+    bounds:
+      left: 53
+      top: 28
+      width: 10597
+      height: 163
+    binding:
+      kind: DatabaseFieldDefinition
+      name: '{RPT_315_LIMIT_GO_NS.franchise_casco}'
+    text: 
+    style:
+      font:
+        family: Arial
+        sizePt: 7
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: DefaultAlign
+    behavior:
+      canGrow: true
+      closeAtPageBreak: false
+      keepTogether: false
+      suppress: false
+    valueFormat:
+      boolean:
+        outputType: TrueOrFalse
+      common:
+        suppressIfDuplicated: false
+        useSystemDefaults: true
+      date:
+        day: LeadingZeroNumericDay
+        month: LeadingZeroNumericMonth
+        year: ShortYear
+      dateTime:
+        separator: '  '
+      numeric:
+        currencySymbolFormat: NoSymbol
+        decimalPlaces: 2
+        useLeadingZero: false
+        negativeFormat: LeadingMinus
+        roundingFormat: RoundToHundredth
+      time:
+        amPmFormat: AMPMAfter
+        amString: ' AM'
+        hourFormat: NumericHour
+        hourMinuteSeparator: ':'
+        minuteFormat: NumericMinute
+        minuteSecondSeparator: ':'
+        pmString: ' PM'
+        secondFormat: NumericSecond
+        timeBase: On12Hour
+    include: 
+    extra: 
+- name: ReportHeaderSection9
+  kind: ReportHeader
+  height: 170
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: franchiseautorules1
+    type: FieldObject
+    bounds:
+      left: 28
+      top: 0
+      width: 10622
+      height: 168
+    binding:
+      kind: DatabaseFieldDefinition
+      name: '{RPT_315_LIMIT_GO_NS.franchise_auto_rules}'
+    text: 
+    style:
+      font:
+        family: Arial
+        sizePt: 7
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: DefaultAlign
+    behavior:
+      canGrow: true
+      closeAtPageBreak: false
+      keepTogether: false
+      suppress: false
+    valueFormat:
+      boolean:
+        outputType: TrueOrFalse
+      common:
+        suppressIfDuplicated: false
+        useSystemDefaults: true
+      date:
+        day: LeadingZeroNumericDay
+        month: LeadingZeroNumericMonth
+        year: ShortYear
+      dateTime:
+        separator: '  '
+      numeric:
+        currencySymbolFormat: NoSymbol
+        decimalPlaces: 2
+        useLeadingZero: false
+        negativeFormat: LeadingMinus
+        roundingFormat: RoundToHundredth
+      time:
+        amPmFormat: AMPMAfter
+        amString: ' AM'
+        hourFormat: NumericHour
+        hourMinuteSeparator: ':'
+        minuteFormat: NumericMinute
+        minuteSecondSeparator: ':'
+        pmString: ' PM'
+        secondFormat: NumericSecond
+        timeBase: On12Hour
+    include: 
+    extra: 
+- name: PageHeaderSection1
+  kind: PageHeader
+  height: 600
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects: []
+- name: DetailSection1
+  kind: Detail
+  height: 0
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects: []
+- name: ReportFooterSection1
+  kind: ReportFooter
+  height: 0
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects: []
+- name: ReportFooterSection2
+  kind: ReportFooter
+  height: 0
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects: []
+- name: ReportFooterSection3
+  kind: ReportFooter
+  height: 0
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects: []
+- name: PageFooterSection1
+  kind: PageFooter
+  height: 600
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects: []
+dataDefinition:
+  formulas:
+  - name: beneficiaryDescriptionBankForUp
+    expression: >-
+      WhilePrintingRecords;
+
+      shared stringVar beneficiaryDescriptionBankForUp;
+
+
+      beneficiaryDescriptionBankForUp
+  - name: beneficiary_bank_only_UP
+    expression: >-
+      WhilePrintingRecords;
+
+      shared numberVar beneficiary_bank_only_Down;
+
+      beneficiary_bank_only_Down
+  parameters: []
+  groups: []
+  sorts: []

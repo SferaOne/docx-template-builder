@@ -1,0 +1,1098 @@
+sections:
+- name: ReportHeaderSection2
+  kind: ReportHeader
+  strategy: Grid
+  geometryRole: AlignedSectionTable
+  confidence: 0.93
+  xAnchors:
+  - 195
+  - 4948
+  - 10488
+  yAnchors: []
+  evidence:
+  - stable-cross-section-column-bands
+  rows:
+  - top: 0
+    bottom: 336
+    objectNames:
+    - Text2
+    - Text3
+  objectNames:
+  - Text2
+  - Text3
+  decorationObjects: []
+  warnings: []
+- name: PageHeaderSection1
+  kind: PageHeader
+  strategy: Empty
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows: []
+  objectNames: []
+  decorationObjects: []
+  warnings: []
+- name: DetailSection4
+  kind: Detail
+  strategy: Grid
+  geometryRole: AlignedSectionTable
+  confidence: 0.93
+  xAnchors:
+  - 195
+  - 4948
+  - 10488
+  yAnchors: []
+  evidence:
+  - stable-cross-section-column-bands
+  rows:
+  - top: 0
+    bottom: 299
+    objectNames:
+    - AGREEFIO1
+    - VALIDFIO1
+  objectNames:
+  - VALIDFIO1
+  - AGREEFIO1
+  decorationObjects: []
+  warnings: []
+- name: DetailSection3
+  kind: Detail
+  strategy: Grid
+  geometryRole: AlignedSectionTable
+  confidence: 0.93
+  xAnchors:
+  - 195
+  - 4948
+  - 10488
+  yAnchors: []
+  evidence:
+  - stable-cross-section-column-bands
+  rows:
+  - top: 28
+    bottom: 299
+    objectNames:
+    - AGREEPOSITION1
+    - VALIDPOSITION1
+  objectNames:
+  - VALIDPOSITION1
+  - AGREEPOSITION1
+  decorationObjects: []
+  warnings: []
+- name: DetailSection2
+  kind: Detail
+  strategy: Grid
+  geometryRole: AlignedSectionTable
+  confidence: 0.93
+  xAnchors:
+  - 195
+  - 4948
+  - 10488
+  yAnchors: []
+  evidence:
+  - stable-cross-section-column-bands
+  rows:
+  - top: 0
+    bottom: 1493
+    objectNames:
+    - AGREEDATE1
+    - Text43
+    - Picture2
+    - Text44
+    - VALIDDATE1
+    - Picture1
+  objectNames:
+  - AGREEDATE1
+  - VALIDDATE1
+  - Picture2
+  - Picture1
+  - Text44
+  - Text43
+  decorationObjects: []
+  warnings: []
+- name: DetailSection5
+  kind: Detail
+  strategy: Empty
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows: []
+  objectNames: []
+  decorationObjects: []
+  warnings: []
+- name: DetailSection14
+  kind: Detail
+  strategy: Paragraph
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 28
+    bottom: 334
+    objectNames:
+    - Text4
+  - top: 392
+    bottom: 613
+    objectNames:
+    - Text5
+  objectNames:
+  - Text4
+  - Text5
+  decorationObjects: []
+  warnings: []
+- name: DetailSection1
+  kind: Detail
+  strategy: Paragraph
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 15
+    bottom: 510
+    objectNames:
+    - Text11
+  objectNames:
+  - Text11
+  decorationObjects: []
+  warnings: []
+- name: DetailSection6
+  kind: Detail
+  strategy: Paragraph
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 28
+    bottom: 308
+    objectNames:
+    - PRFINISHACT1
+    - REGRESS1
+  objectNames:
+  - PRFINISHACT1
+  - REGRESS1
+  decorationObjects: []
+  warnings: []
+- name: DetailSection7
+  kind: Detail
+  strategy: Grid
+  geometryRole: SpanningPhysicalTable
+  confidence: 0.99
+  xAnchors:
+  - 165
+  - 3399
+  - 9996
+  yAnchors:
+  - 28
+  - 311
+  - 12050
+  evidence:
+  - geometry-present-but-no-closed-grid-topology
+  - spanning-box-and-vertical-partitions
+  - row-boundary-from-horizontal-line
+  rows:
+  - top: 56
+    bottom: 308
+    objectNames:
+    - Text6
+  objectNames:
+  - Box1
+  - Text6
+  - Line5
+  - Line4
+  decorationObjects:
+  - Line4
+  - Line5
+  - Box1
+  warnings: []
+- name: DetailSection8
+  kind: Detail
+  strategy: Grid
+  geometryRole: SpanningPhysicalTable
+  confidence: 0.99
+  xAnchors:
+  - 165
+  - 3399
+  - 9996
+  yAnchors: []
+  evidence:
+  - spanning-box-and-vertical-partitions
+  rows:
+  - top: 0
+    bottom: 287
+    objectNames:
+    - Text16
+    - insured1
+  objectNames:
+  - Text16
+  - insured1
+  decorationObjects: []
+  warnings: []
+- name: DetailSection9
+  kind: Detail
+  strategy: Grid
+  geometryRole: SpanningPhysicalTable
+  confidence: 0.99
+  xAnchors:
+  - 165
+  - 3399
+  - 9996
+  yAnchors: []
+  evidence:
+  - one-or-two-isolated-lines
+  - spanning-box-and-vertical-partitions
+  - row-boundary-from-horizontal-line
+  rows:
+  - top: 0
+    bottom: 285
+    objectNames:
+    - Text15
+    - numberofpolicy1
+  objectNames:
+  - Line6
+  - Text15
+  - numberofpolicy1
+  decorationObjects:
+  - Line6
+  warnings: []
+- name: DetailSection10
+  kind: Detail
+  strategy: Grid
+  geometryRole: SpanningPhysicalTable
+  confidence: 0.99
+  xAnchors:
+  - 165
+  - 3399
+  - 9996
+  yAnchors: []
+  evidence:
+  - one-or-two-isolated-lines
+  - spanning-box-and-vertical-partitions
+  - row-boundary-from-horizontal-line
+  rows:
+  - top: 0
+    bottom: 327
+    objectNames:
+    - Text17
+    - Text1
+    - dateofbegin1
+    - Text18
+    - dateofend1
+  objectNames:
+  - Line7
+  - Text17
+  - Text1
+  - dateofbegin1
+  - Text18
+  - dateofend1
+  decorationObjects:
+  - Line7
+  warnings: []
+- name: DetailSection11
+  kind: Detail
+  strategy: Grid
+  geometryRole: SpanningPhysicalTable
+  confidence: 0.99
+  xAnchors:
+  - 165
+  - 3399
+  - 9996
+  yAnchors: []
+  evidence:
+  - one-or-two-isolated-lines
+  - spanning-box-and-vertical-partitions
+  - row-boundary-from-horizontal-line
+  rows:
+  - top: 16
+    bottom: 287
+    objectNames:
+    - Text19
+    - currisk1
+  objectNames:
+  - Line8
+  - currisk1
+  - Text19
+  decorationObjects:
+  - Line8
+  warnings: []
+- name: DetailSection12
+  kind: Detail
+  strategy: Grid
+  geometryRole: SpanningPhysicalTable
+  confidence: 0.99
+  xAnchors:
+  - 165
+  - 3399
+  - 9996
+  yAnchors: []
+  evidence:
+  - one-or-two-isolated-lines
+  - spanning-box-and-vertical-partitions
+  - row-boundary-from-horizontal-line
+  rows:
+  - top: 28
+    bottom: 312
+    objectNames:
+    - Text20
+    - cursuminsured1
+    - valutasuminsured1
+  objectNames:
+  - Line9
+  - Text20
+  - cursuminsured1
+  - valutasuminsured1
+  decorationObjects:
+  - Line9
+  warnings: []
+- name: DetailSection18
+  kind: Detail
+  strategy: Grid
+  geometryRole: SpanningPhysicalTable
+  confidence: 0.99
+  xAnchors:
+  - 165
+  - 3399
+  - 9996
+  yAnchors: []
+  evidence:
+  - one-or-two-isolated-lines
+  - spanning-box-and-vertical-partitions
+  - row-boundary-from-horizontal-line
+  rows:
+  - top: 28
+    bottom: 299
+    objectNames:
+    - Text21
+    - franshiza1
+    - valutasuminsured2
+    - TYPEDEDUCTIBLE1
+  objectNames:
+  - Line10
+  - Text21
+  - franshiza1
+  - TYPEDEDUCTIBLE1
+  - valutasuminsured2
+  decorationObjects:
+  - Line10
+  warnings: []
+- name: DetailSection17
+  kind: Detail
+  strategy: Grid
+  geometryRole: SpanningPhysicalTable
+  confidence: 0.99
+  xAnchors:
+  - 165
+  - 3399
+  - 9996
+  yAnchors: []
+  evidence:
+  - one-or-two-isolated-lines
+  - spanning-box-and-vertical-partitions
+  - row-boundary-from-horizontal-line
+  rows:
+  - top: 28
+    bottom: 308
+    objectNames:
+    - Text7
+  objectNames:
+  - Line11
+  - Text7
+  decorationObjects:
+  - Line11
+  warnings: []
+- name: DetailSection15
+  kind: Detail
+  strategy: Grid
+  geometryRole: SpanningPhysicalTable
+  confidence: 0.99
+  xAnchors:
+  - 165
+  - 3399
+  - 9996
+  yAnchors: []
+  evidence:
+  - one-or-two-isolated-lines
+  - spanning-box-and-vertical-partitions
+  - row-boundary-from-horizontal-line
+  rows:
+  - top: 28
+    bottom: 299
+    objectNames:
+    - Text33
+    - MARKA1
+  objectNames:
+  - Line12
+  - Text33
+  - MARKA1
+  decorationObjects:
+  - Line12
+  warnings: []
+- name: DetailSection16
+  kind: Detail
+  strategy: Grid
+  geometryRole: SpanningPhysicalTable
+  confidence: 0.99
+  xAnchors:
+  - 165
+  - 3399
+  - 9996
+  yAnchors: []
+  evidence:
+  - one-or-two-isolated-lines
+  - spanning-box-and-vertical-partitions
+  - row-boundary-from-horizontal-line
+  rows:
+  - top: 28
+    bottom: 299
+    objectNames:
+    - Text34
+    - VINBOX1
+  objectNames:
+  - Line13
+  - Text34
+  - VINBOX1
+  decorationObjects:
+  - Line13
+  warnings: []
+- name: DetailSection19
+  kind: Detail
+  strategy: Grid
+  geometryRole: SpanningPhysicalTable
+  confidence: 0.99
+  xAnchors:
+  - 165
+  - 3399
+  - 9996
+  yAnchors: []
+  evidence:
+  - one-or-two-isolated-lines
+  - spanning-box-and-vertical-partitions
+  - row-boundary-from-horizontal-line
+  rows:
+  - top: 28
+    bottom: 299
+    objectNames:
+    - Text35
+    - TEXPASPORT1
+  objectNames:
+  - Line14
+  - Text35
+  - TEXPASPORT1
+  decorationObjects:
+  - Line14
+  warnings: []
+- name: DetailSection21
+  kind: Detail
+  strategy: Grid
+  geometryRole: SpanningPhysicalTable
+  confidence: 0.99
+  xAnchors:
+  - 165
+  - 3399
+  - 9996
+  yAnchors: []
+  evidence:
+  - one-or-two-isolated-lines
+  - spanning-box-and-vertical-partitions
+  - row-boundary-from-horizontal-line
+  rows:
+  - top: 28
+    bottom: 299
+    objectNames:
+    - Text36
+    - driver1
+  objectNames:
+  - Line15
+  - Text36
+  - driver1
+  decorationObjects:
+  - Line15
+  warnings: []
+- name: DetailSection20
+  kind: Detail
+  strategy: Grid
+  geometryRole: SpanningPhysicalTable
+  confidence: 0.99
+  xAnchors:
+  - 165
+  - 3399
+  - 9996
+  yAnchors: []
+  evidence:
+  - one-or-two-isolated-lines
+  - spanning-box-and-vertical-partitions
+  - row-boundary-from-horizontal-line
+  rows:
+  - top: 28
+    bottom: 313
+    objectNames:
+    - Text8
+  objectNames:
+  - Line17
+  - Text8
+  decorationObjects:
+  - Line17
+  warnings: []
+- name: DetailSection22
+  kind: Detail
+  strategy: Grid
+  geometryRole: SpanningPhysicalTable
+  confidence: 0.99
+  xAnchors:
+  - 165
+  - 3399
+  - 9996
+  yAnchors: []
+  evidence:
+  - one-or-two-isolated-lines
+  - spanning-box-and-vertical-partitions
+  - row-boundary-from-horizontal-line
+  rows:
+  - top: 28
+    bottom: 299
+    objectNames:
+    - Text37
+    - dateofaccident1
+  objectNames:
+  - Line19
+  - Text37
+  - dateofaccident1
+  decorationObjects:
+  - Line19
+  warnings: []
+- name: DetailSection25
+  kind: Detail
+  strategy: Grid
+  geometryRole: SpanningPhysicalTable
+  confidence: 0.99
+  xAnchors:
+  - 165
+  - 3399
+  - 9996
+  yAnchors: []
+  evidence:
+  - one-or-two-isolated-lines
+  - spanning-box-and-vertical-partitions
+  - row-boundary-from-horizontal-line
+  rows:
+  - top: 28
+    bottom: 299
+    objectNames:
+    - Text38
+    - place1
+  objectNames:
+  - Line20
+  - Text38
+  - place1
+  decorationObjects:
+  - Line20
+  warnings: []
+- name: DetailSection24
+  kind: Detail
+  strategy: Grid
+  geometryRole: SpanningPhysicalTable
+  confidence: 0.99
+  xAnchors:
+  - 165
+  - 3399
+  - 9996
+  yAnchors: []
+  evidence:
+  - one-or-two-isolated-lines
+  - spanning-box-and-vertical-partitions
+  - row-boundary-from-horizontal-line
+  rows:
+  - top: 28
+    bottom: 299
+    objectNames:
+    - Text39
+    - typeofaccident1
+  objectNames:
+  - Line21
+  - Text39
+  - typeofaccident1
+  decorationObjects:
+  - Line21
+  warnings: []
+- name: DetailSection26
+  kind: Detail
+  strategy: Grid
+  geometryRole: SpanningPhysicalTable
+  confidence: 0.99
+  xAnchors:
+  - 165
+  - 3399
+  - 9996
+  yAnchors: []
+  evidence:
+  - one-or-two-isolated-lines
+  - spanning-box-and-vertical-partitions
+  - row-boundary-from-horizontal-line
+  rows:
+  - top: 28
+    bottom: 299
+    objectNames:
+    - Text40
+    - NAMESOURCEACCIDENT1
+  objectNames:
+  - Line22
+  - Text40
+  - NAMESOURCEACCIDENT1
+  decorationObjects:
+  - Line22
+  warnings: []
+- name: DetailSection29
+  kind: Detail
+  strategy: Grid
+  geometryRole: SpanningPhysicalTable
+  confidence: 0.99
+  xAnchors:
+  - 165
+  - 3399
+  - 9996
+  yAnchors: []
+  evidence:
+  - one-or-two-isolated-lines
+  - spanning-box-and-vertical-partitions
+  - row-boundary-from-horizontal-line
+  rows:
+  - top: 28
+    bottom: 313
+    objectNames:
+    - Text9
+  objectNames:
+  - Line23
+  - Text9
+  decorationObjects:
+  - Line23
+  warnings: []
+- name: DetailSection28
+  kind: Detail
+  strategy: Grid
+  geometryRole: SpanningPhysicalTable
+  confidence: 0.99
+  xAnchors:
+  - 165
+  - 3399
+  - 9996
+  yAnchors: []
+  evidence:
+  - one-or-two-isolated-lines
+  - spanning-box-and-vertical-partitions
+  - row-boundary-from-horizontal-line
+  rows:
+  - top: 0
+    bottom: 327
+    objectNames:
+    - Text14
+    - beneficiary1
+  objectNames:
+  - Line24
+  - Text14
+  - beneficiary1
+  decorationObjects:
+  - Line24
+  warnings: []
+- name: DetailSection32
+  kind: Detail
+  strategy: Grid
+  geometryRole: SpanningPhysicalTable
+  confidence: 0.99
+  xAnchors:
+  - 165
+  - 3399
+  - 9996
+  yAnchors: []
+  evidence:
+  - one-or-two-isolated-lines
+  - spanning-box-and-vertical-partitions
+  - row-boundary-from-horizontal-line
+  rows:
+  - top: 9
+    bottom: 327
+    objectNames:
+    - Text22
+    - datezayav1
+  objectNames:
+  - Line36
+  - Text22
+  - datezayav1
+  decorationObjects:
+  - Line36
+  warnings: []
+- name: DetailSection31
+  kind: Detail
+  strategy: Grid
+  geometryRole: SpanningPhysicalTable
+  confidence: 0.99
+  xAnchors:
+  - 165
+  - 3399
+  - 9996
+  yAnchors: []
+  evidence:
+  - one-or-two-isolated-lines
+  - spanning-box-and-vertical-partitions
+  - row-boundary-from-horizontal-line
+  rows:
+  - top: 0
+    bottom: 299
+    objectNames:
+    - Text23
+    - DATEDOCUMENTFULL1
+  objectNames:
+  - Line37
+  - Text23
+  - DATEDOCUMENTFULL1
+  decorationObjects:
+  - Line37
+  warnings: []
+- name: DetailSection30
+  kind: Detail
+  strategy: Grid
+  geometryRole: SpanningPhysicalTable
+  confidence: 0.99
+  xAnchors:
+  - 165
+  - 3399
+  - 9996
+  yAnchors: []
+  evidence:
+  - one-or-two-isolated-lines
+  - spanning-box-and-vertical-partitions
+  - row-boundary-from-horizontal-line
+  rows:
+  - top: 28
+    bottom: 313
+    objectNames:
+    - Text10
+  objectNames:
+  - Line35
+  - Text10
+  - Line34
+  decorationObjects:
+  - Line34
+  - Line35
+  warnings: []
+- name: DetailSection27
+  kind: Detail
+  strategy: Grid
+  geometryRole: SpanningPhysicalTable
+  confidence: 0.99
+  xAnchors:
+  - 165
+  - 3399
+  - 9996
+  yAnchors: []
+  evidence:
+  - spanning-box-and-vertical-partitions
+  rows:
+  - top: 0
+    bottom: 252
+    objectNames:
+    - Text26
+    - Text42
+  objectNames:
+  - Text26
+  - Text42
+  decorationObjects: []
+  warnings: []
+- name: DetailSection34
+  kind: Detail
+  strategy: Grid
+  geometryRole: SpanningPhysicalTable
+  confidence: 0.99
+  xAnchors:
+  - 165
+  - 3399
+  - 9996
+  yAnchors: []
+  evidence:
+  - one-or-two-isolated-lines
+  - spanning-box-and-vertical-partitions
+  - row-boundary-from-horizontal-line
+  rows:
+  - top: 0
+    bottom: 252
+    objectNames:
+    - Text25
+    - Text41
+  objectNames:
+  - Line33
+  - Text25
+  - Text41
+  - Line32
+  decorationObjects:
+  - Line32
+  - Line33
+  warnings: []
+- name: DetailSection33
+  kind: Detail
+  strategy: Grid
+  geometryRole: SpanningPhysicalTable
+  confidence: 0.99
+  xAnchors:
+  - 165
+  - 3399
+  - 9996
+  yAnchors: []
+  evidence:
+  - spanning-box-and-vertical-partitions
+  rows:
+  - top: 0
+    bottom: 285
+    objectNames:
+    - Text12
+  objectNames:
+  - Text12
+  decorationObjects: []
+  warnings: []
+- name: DetailSection35
+  kind: Detail
+  strategy: Grid
+  geometryRole: SpanningPhysicalTable
+  confidence: 0.99
+  xAnchors:
+  - 165
+  - 3399
+  - 9996
+  yAnchors: []
+  evidence:
+  - one-or-two-isolated-lines
+  - spanning-box-and-vertical-partitions
+  - row-boundary-from-horizontal-line
+  rows:
+  - top: 9
+    bottom: 280
+    objectNames:
+    - Text24
+    - LOSSPTMDRUB1
+  objectNames:
+  - Line31
+  - LOSSPTMDRUB1
+  - Text24
+  decorationObjects:
+  - Line31
+  warnings: []
+- name: DetailSection36
+  kind: Detail
+  strategy: Grid
+  geometryRole: SpanningPhysicalTable
+  confidence: 0.99
+  xAnchors:
+  - 165
+  - 3399
+  - 9996
+  yAnchors: []
+  evidence:
+  - one-or-two-isolated-lines
+  - spanning-box-and-vertical-partitions
+  - row-boundary-from-horizontal-line
+  rows:
+  - top: 28
+    bottom: 313
+    objectNames:
+    - Text13
+  objectNames:
+  - Line38
+  - Text13
+  decorationObjects:
+  - Line38
+  warnings: []
+- name: DetailSection38
+  kind: Detail
+  strategy: Grid
+  geometryRole: SpanningPhysicalTable
+  confidence: 0.99
+  xAnchors:
+  - 165
+  - 3399
+  - 9996
+  yAnchors: []
+  evidence:
+  - one-or-two-isolated-lines
+  - spanning-box-and-vertical-partitions
+  - row-boundary-from-horizontal-line
+  rows:
+  - top: 7
+    bottom: 278
+    objectNames:
+    - Text27
+    - LOSSINSCOMP1
+  objectNames:
+  - Line30
+  - LOSSINSCOMP1
+  - Text27
+  decorationObjects:
+  - Line30
+  warnings: []
+- name: DetailSection39
+  kind: Detail
+  strategy: Grid
+  geometryRole: SpanningPhysicalTable
+  confidence: 0.99
+  xAnchors:
+  - 165
+  - 3399
+  - 9996
+  yAnchors: []
+  evidence:
+  - one-or-two-isolated-lines
+  - spanning-box-and-vertical-partitions
+  - row-boundary-from-horizontal-line
+  rows:
+  - top: 7
+    bottom: 278
+    objectNames:
+    - Text28
+    - LOSSADDCOSTS1
+  objectNames:
+  - Line29
+  - LOSSADDCOSTS1
+  - Text28
+  decorationObjects:
+  - Line29
+  warnings: []
+- name: DetailSection40
+  kind: Detail
+  strategy: Grid
+  geometryRole: SpanningPhysicalTable
+  confidence: 0.99
+  xAnchors:
+  - 165
+  - 3399
+  - 9996
+  yAnchors: []
+  evidence:
+  - one-or-two-isolated-lines
+  - spanning-box-and-vertical-partitions
+  - row-boundary-from-horizontal-line
+  rows:
+  - top: 0
+    bottom: 271
+    objectNames:
+    - Text29
+    - LOSSCOURTCOSTS1
+  objectNames:
+  - Line28
+  - LOSSCOURTCOSTS1
+  - Text29
+  decorationObjects:
+  - Line28
+  warnings: []
+- name: DetailSection37
+  kind: Detail
+  strategy: Grid
+  geometryRole: SpanningPhysicalTable
+  confidence: 0.99
+  xAnchors:
+  - 165
+  - 3399
+  - 9996
+  yAnchors: []
+  evidence:
+  - one-or-two-isolated-lines
+  - spanning-box-and-vertical-partitions
+  - row-boundary-from-horizontal-line
+  rows:
+  - top: 0
+    bottom: 280
+    objectNames:
+    - Text30
+    - LOSSRETFRANZ1
+  objectNames:
+  - Line27
+  - Text30
+  - LOSSRETFRANZ1
+  decorationObjects:
+  - Line27
+  warnings: []
+- name: DetailSection23
+  kind: Detail
+  strategy: Grid
+  geometryRole: SpanningPhysicalTable
+  confidence: 0.99
+  xAnchors:
+  - 165
+  - 3399
+  - 9996
+  yAnchors: []
+  evidence:
+  - one-or-two-isolated-lines
+  - spanning-box-and-vertical-partitions
+  - row-boundary-from-horizontal-line
+  rows:
+  - top: 9
+    bottom: 280
+    objectNames:
+    - Text31
+    - LOSSRETUNPAID1
+  objectNames:
+  - Line26
+  - LOSSRETUNPAID1
+  - Text31
+  decorationObjects:
+  - Line26
+  warnings: []
+- name: DetailSection13
+  kind: Detail
+  strategy: Grid
+  geometryRole: SpanningPhysicalTable
+  confidence: 0.99
+  xAnchors:
+  - 165
+  - 3399
+  - 9996
+  yAnchors: []
+  evidence:
+  - one-or-two-isolated-lines
+  - spanning-box-and-vertical-partitions
+  - row-boundary-from-horizontal-line
+  rows:
+  - top: 28
+    bottom: 299
+    objectNames:
+    - Text32
+    - LOSSALL1
+  objectNames:
+  - Line25
+  - Text32
+  - LOSSALL1
+  decorationObjects:
+  - Line25
+  warnings: []
+- name: ReportFooterSection3
+  kind: ReportFooter
+  strategy: Empty
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows: []
+  objectNames: []
+  decorationObjects: []
+  warnings: []
+- name: PageFooterSection1
+  kind: PageFooter
+  strategy: Empty
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows: []
+  objectNames: []
+  decorationObjects: []
+  warnings: []
+warnings:
+- suppress=true is preserved because Crystal conditional suppression formulas are not yet available.
+- LineObject/BoxObject are geometry evidence only; they are never treated as table content.

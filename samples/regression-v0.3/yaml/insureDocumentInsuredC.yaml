@@ -1,0 +1,254 @@
+schemaVersion: 0.3
+source:
+  file: C:\Users\root\Desktop\subs\insureDocumentInsuredC.rpt
+  name: insureDocumentInsuredC
+  engine: Crystal Reports XI R2
+page:
+  paperSize: PaperA4
+  orientation: Portrait
+  contentWidth: 11186
+  contentHeight: 16118
+  marginLeft: 0
+  marginRight: 0
+  marginTop: 0
+  marginBottom: 0
+sections:
+- name: Section2
+  kind: ReportHeader
+  height: 196
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Text2
+    type: TextObject
+    bounds:
+      left: 560
+      top: 28
+      width: 1764
+      height: 168
+    binding: 
+    text: 'Страхователь:'
+    style:
+      font:
+        family: Arial
+        sizePt: 7
+        bold: true
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+  - name: Field1
+    type: FieldObject
+    bounds:
+      left: 2324
+      top: 28
+      width: 8064
+      height: 166
+    binding:
+      kind: DatabaseFieldDefinition
+      name: '{RPT_INSURED_BENEFICIARY_1.DISCRIPTION}'
+    text: 
+    style:
+      font:
+        family: Arial
+        sizePt: 7
+        bold: true
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: true
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+      boolean:
+        outputType: TrueOrFalse
+      common:
+        suppressIfDuplicated: false
+        useSystemDefaults: true
+      date:
+        day: LeadingZeroNumericDay
+        month: LeadingZeroNumericMonth
+        year: ShortYear
+      dateTime:
+        separator: '  '
+      numeric:
+        currencySymbolFormat: NoSymbol
+        decimalPlaces: 2
+        useLeadingZero: false
+        negativeFormat: LeadingMinus
+        roundingFormat: RoundToHundredth
+      time:
+        amPmFormat: AMPMAfter
+        amString: ' AM'
+        hourFormat: NumericHour
+        hourMinuteSeparator: ':'
+        minuteFormat: NumericMinute
+        minuteSecondSeparator: ':'
+        pmString: ' PM'
+        secondFormat: NumericSecond
+        timeBase: On12Hour
+    include: 
+    extra: 
+  - name: Text3
+    type: TextObject
+    bounds:
+      left: 28
+      top: 28
+      width: 280
+      height: 168
+    binding: 
+    text: 1.
+    style:
+      font:
+        family: Arial
+        sizePt: 7
+        bold: true
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+- name: PageHeaderSection1
+  kind: PageHeader
+  height: 600
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects: []
+- name: Section3
+  kind: Detail
+  height: 0
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: true
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects: []
+- name: Section4
+  kind: ReportFooter
+  height: 0
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: true
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects: []
+- name: PageFooterSection1
+  kind: PageFooter
+  height: 600
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects: []
+dataDefinition:
+  formulas:
+  - name: address
+    expression: 
+  parameters: []
+  groups: []
+  sorts: []

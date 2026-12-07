@@ -1,0 +1,124 @@
+sections:
+- name: ReportHeaderSection18
+  kind: ReportHeader
+  strategy: Paragraph
+  rows:
+  - top: 45
+    bottom: 870
+    objectNames:
+    - Text1
+  - top: 990
+    bottom: 1230
+    objectNames:
+    - Text2
+    - Text3
+  objectNames:
+  - Text1
+  - Text2
+  - Text3
+  warnings: []
+- name: ReportHeaderSection1
+  kind: ReportHeader
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+- name: PageHeaderSection1
+  kind: PageHeader
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+- name: DetailSection1
+  kind: Detail
+  strategy: Paragraph
+  rows:
+  - top: 15
+    bottom: 236
+    objectNames:
+    - result1
+  objectNames:
+  - result1
+  warnings: []
+- name: ReportFooterSection1
+  kind: ReportFooter
+  strategy: Grid
+  rows:
+  - top: 150
+    bottom: 354
+    objectNames:
+    - Text22
+    - Text4
+  - top: 525
+    bottom: 777
+    objectNames:
+    - insurerCaption1
+    - insuredCaption2
+  - top: 793
+    bottom: 793
+    objectNames:
+    - Line1
+  - top: 795
+    bottom: 795
+    objectNames:
+    - Line2
+  - top: 1067
+    bottom: 1739
+    objectNames:
+    - insurerDepartment2
+  objectNames:
+  - Text22
+  - Text4
+  - insurerCaption1
+  - insuredCaption2
+  - Line1
+  - Line2
+  - insurerDepartment2
+  warnings: []
+- name: ReportFooterSection3
+  kind: ReportFooter
+  strategy: Grid
+  rows:
+  - top: 177
+    bottom: 434
+    objectNames:
+    - Text18
+    - Text17
+  - top: 435
+    bottom: 435
+    objectNames:
+    - Line3
+    - Line4
+  - top: 643
+    bottom: 895
+    objectNames:
+    - Text19
+    - Text20
+  objectNames:
+  - Text18
+  - Text17
+  - Line3
+  - Line4
+  - Text19
+  - Text20
+  warnings: []
+- name: ReportFooterSection2
+  kind: ReportFooter
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+- name: ReportFooterSection4
+  kind: ReportFooter
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+- name: PageFooterSection1
+  kind: PageFooter
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+warnings:
+- Static suppress=true is preserved in the template because conditional suppression formulas are not yet extracted.

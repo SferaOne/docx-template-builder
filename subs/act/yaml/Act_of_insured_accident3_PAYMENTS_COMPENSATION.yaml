@@ -1,0 +1,658 @@
+schemaVersion: 0.3
+source:
+  file: C:\Users\root\Desktop\subs\act\rpt\Act_of_insured_accident3_PAYMENTS_COMPENSATION.rpt
+  name: Act_of_insured_accident3_PAYMENTS_COMPENSATION
+  engine: Crystal Reports XI R2
+page:
+  paperSize: PaperA4
+  orientation: Portrait
+  contentWidth: 11186
+  contentHeight: 16118
+  marginLeft: 0
+  marginRight: 0
+  marginTop: 0
+  marginBottom: 0
+sections:
+- name: ReportHeaderSection1
+  kind: ReportHeader
+  height: 44
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects: []
+- name: ReportHeaderSection2
+  kind: ReportHeader
+  height: 255
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Text3
+    type: TextObject
+    bounds:
+      left: 5292
+      top: 45
+      width: 560
+      height: 179
+    binding: 
+    text: Форма
+    style:
+      font:
+        family: Calibri
+        sizePt: 8
+        bold: true
+        italic: false
+        underline: true
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+  - name: Text4
+    type: TextObject
+    bounds:
+      left: 5992
+      top: 45
+      width: 2996
+      height: 207
+    binding: 
+    text: Получатель
+    style:
+      font:
+        family: Calibri
+        sizePt: 8
+        bold: true
+        italic: false
+        underline: true
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+  - name: Text5
+    type: TextObject
+    bounds:
+      left: 9044
+      top: 45
+      width: 1008
+      height: 207
+    binding: 
+    text: Сумма (руб)
+    style:
+      font:
+        family: Calibri
+        sizePt: 8
+        bold: true
+        italic: false
+        underline: true
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: RightAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+  - name: Text2
+    type: TextObject
+    bounds:
+      left: 2604
+      top: 45
+      width: 2632
+      height: 179
+    binding: 
+    text: Наименование  выплаты
+    style:
+      font:
+        family: Calibri
+        sizePt: 8
+        bold: true
+        italic: false
+        underline: true
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+  - name: Text7
+    type: TextObject
+    bounds:
+      left: 28
+      top: 45
+      width: 2464
+      height: 207
+    binding: 
+    text: Тип выплаты
+    style:
+      font:
+        family: Calibri
+        sizePt: 8
+        bold: true
+        italic: false
+        underline: true
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+- name: PageHeaderSection1
+  kind: PageHeader
+  height: 600
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects: []
+- name: DetailSection1
+  kind: Detail
+  height: 197
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: korrespondent1
+    type: FieldObject
+    bounds:
+      left: 6076
+      top: 0
+      width: 2856
+      height: 197
+    binding:
+      kind: DatabaseFieldDefinition
+      name: '{RPT_PAYMENTS_COMPENSATION.korrespondent}'
+    text: 
+    style:
+      font:
+        family: Calibri
+        sizePt: 8
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: DefaultAlign
+    behavior:
+      canGrow: true
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+      boolean:
+        outputType: TrueOrFalse
+      common:
+        suppressIfDuplicated: false
+        useSystemDefaults: true
+      date:
+        day: LeadingZeroNumericDay
+        month: LeadingZeroNumericMonth
+        year: ShortYear
+      dateTime:
+        separator: '  '
+      numeric:
+        currencySymbolFormat: NoSymbol
+        decimalPlaces: 2
+        useLeadingZero: false
+        negativeFormat: LeadingMinus
+        roundingFormat: RoundToHundredth
+      time:
+        amPmFormat: AMPMAfter
+        amString: ' AM'
+        hourFormat: NumericHour
+        hourMinuteSeparator: ':'
+        minuteFormat: NumericMinute
+        minuteSecondSeparator: ':'
+        pmString: ' PM'
+        secondFormat: NumericSecond
+        timeBase: On12Hour
+    include: 
+    extra: 
+  - name: amountofpayment1
+    type: FieldObject
+    bounds:
+      left: 9016
+      top: 0
+      width: 1036
+      height: 197
+    binding:
+      kind: DatabaseFieldDefinition
+      name: '{RPT_PAYMENTS_COMPENSATION.amountofpayment}'
+    text: 
+    style:
+      font:
+        family: Calibri
+        sizePt: 8
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: RightAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+      boolean:
+        outputType: TrueOrFalse
+      common:
+        suppressIfDuplicated: false
+        useSystemDefaults: true
+      date:
+        day: LeadingZeroNumericDay
+        month: LeadingZeroNumericMonth
+        year: ShortYear
+      dateTime:
+        separator: '  '
+      numeric:
+        currencySymbolFormat: NoSymbol
+        decimalPlaces: 2
+        useLeadingZero: true
+        negativeFormat: LeadingMinus
+        roundingFormat: RoundToHundredth
+      time:
+        amPmFormat: AMPMAfter
+        amString: ' AM'
+        hourFormat: NumericHour
+        hourMinuteSeparator: ':'
+        minuteFormat: NumericMinute
+        minuteSecondSeparator: ':'
+        pmString: ' PM'
+        secondFormat: NumericSecond
+        timeBase: On12Hour
+    include: 
+    extra: 
+  - name: NAMEOFPAYMENTSHORT2
+    type: FieldObject
+    bounds:
+      left: 2604
+      top: 0
+      width: 2632
+      height: 197
+    binding:
+      kind: DatabaseFieldDefinition
+      name: '{RPT_PAYMENTS_COMPENSATION.NAMEOFPAYMENTSHORT}'
+    text: 
+    style:
+      font:
+        family: Calibri
+        sizePt: 8
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: DefaultAlign
+    behavior:
+      canGrow: true
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+      boolean:
+        outputType: TrueOrFalse
+      common:
+        suppressIfDuplicated: false
+        useSystemDefaults: true
+      date:
+        day: LeadingZeroNumericDay
+        month: LeadingZeroNumericMonth
+        year: ShortYear
+      dateTime:
+        separator: '  '
+      numeric:
+        currencySymbolFormat: NoSymbol
+        decimalPlaces: 2
+        useLeadingZero: false
+        negativeFormat: LeadingMinus
+        roundingFormat: RoundToHundredth
+      time:
+        amPmFormat: AMPMAfter
+        amString: ' AM'
+        hourFormat: NumericHour
+        hourMinuteSeparator: ':'
+        minuteFormat: NumericMinute
+        minuteSecondSeparator: ':'
+        pmString: ' PM'
+        secondFormat: NumericSecond
+        timeBase: On12Hour
+    include: 
+    extra: 
+  - name: Text1
+    type: TextObject
+    bounds:
+      left: 5292
+      top: 0
+      width: 560
+      height: 165
+    binding: 
+    text: '{RPT_PAYMENTS_COMPENSATION.type_payment} '
+    style:
+      font:
+        family: Calibri
+        sizePt: 6
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: true
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+  - name: TYPECACLLOSS1
+    type: FieldObject
+    bounds:
+      left: 28
+      top: 0
+      width: 2492
+      height: 196
+    binding:
+      kind: DatabaseFieldDefinition
+      name: '{RPT_PAYMENTS_COMPENSATION.TYPECACLLOSS}'
+    text: 
+    style:
+      font:
+        family: Calibri
+        sizePt: 8
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: DefaultAlign
+    behavior:
+      canGrow: true
+      closeAtPageBreak: false
+      keepTogether: false
+      suppress: false
+    valueFormat:
+      boolean:
+        outputType: TrueOrFalse
+      common:
+        suppressIfDuplicated: false
+        useSystemDefaults: true
+      date:
+        day: LeadingZeroNumericDay
+        month: LeadingZeroNumericMonth
+        year: ShortYear
+      dateTime:
+        separator: '  '
+      numeric:
+        currencySymbolFormat: NoSymbol
+        decimalPlaces: 2
+        useLeadingZero: false
+        negativeFormat: LeadingMinus
+        roundingFormat: RoundToHundredth
+      time:
+        amPmFormat: AMPMAfter
+        amString: ' AM'
+        hourFormat: NumericHour
+        hourMinuteSeparator: ':'
+        minuteFormat: NumericMinute
+        minuteSecondSeparator: ':'
+        pmString: ' PM'
+        secondFormat: NumericSecond
+        timeBase: On12Hour
+    include: 
+    extra: 
+- name: ReportFooterSection1
+  kind: ReportFooter
+  height: 52
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: true
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects: []
+- name: ReportFooterSection2
+  kind: ReportFooter
+  height: 620
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: true
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects: []
+- name: PageFooterSection1
+  kind: PageFooter
+  height: 600
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects: []
+dataDefinition:
+  formulas: []
+  parameters: []
+  groups: []
+  sorts: []

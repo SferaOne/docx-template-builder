@@ -1,0 +1,205 @@
+sections:
+- name: ReportHeaderSection1
+  kind: ReportHeader
+  strategy: Paragraph
+  rows:
+  - top: 0
+    bottom: 870
+    objectNames:
+    - Text2
+  objectNames:
+  - Text2
+  warnings: []
+- name: ReportHeaderSection2
+  kind: ReportHeader
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+- name: PageHeaderSection1
+  kind: PageHeader
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+- name: DetailSection1
+  kind: Detail
+  strategy: Paragraph
+  rows:
+  - top: 30
+    bottom: 345
+    objectNames:
+    - Text3
+    - Text4
+  objectNames:
+  - Text4
+  - Text3
+  warnings: []
+- name: DetailSection21
+  kind: Detail
+  strategy: Paragraph
+  rows:
+  - top: 0
+    bottom: 896
+    objectNames:
+    - Text5
+  objectNames:
+  - Text5
+  warnings: []
+- name: DetailSection22
+  kind: Detail
+  strategy: Paragraph
+  rows:
+  - top: 45
+    bottom: 1820
+    objectNames:
+    - Text7
+    - Text6
+  objectNames:
+  - Text7
+  - Text6
+  warnings: []
+- name: DetailSection23
+  kind: Detail
+  strategy: Paragraph
+  rows:
+  - top: 45
+    bottom: 980
+    objectNames:
+    - Text9
+    - Text8
+  objectNames:
+  - Text9
+  - Text8
+  warnings: []
+- name: DetailSection24
+  kind: Detail
+  strategy: Paragraph
+  rows:
+  - top: 45
+    bottom: 585
+    objectNames:
+    - Text10
+    - Text20
+  objectNames:
+  - Text10
+  - Text20
+  warnings: []
+- name: DetailSection25
+  kind: Detail
+  strategy: Paragraph
+  rows:
+  - top: 45
+    bottom: 1764
+    objectNames:
+    - Text11
+    - Text21
+  objectNames:
+  - Text11
+  - Text21
+  warnings: []
+- name: DetailSection26
+  kind: Detail
+  strategy: Paragraph
+  rows:
+  - top: 30
+    bottom: 315
+    objectNames:
+    - Text12
+    - Text22
+  objectNames:
+  - Text12
+  - Text22
+  warnings: []
+- name: DetailSection27
+  kind: Detail
+  strategy: Paragraph
+  rows:
+  - top: 45
+    bottom: 330
+    objectNames:
+    - Text13
+    - Text23
+  objectNames:
+  - Text13
+  - Text23
+  warnings: []
+- name: DetailSection28
+  kind: Detail
+  strategy: Paragraph
+  rows:
+  - top: 45
+    bottom: 924
+    objectNames:
+    - Text14
+    - Text24
+  objectNames:
+  - Text14
+  - Text24
+  warnings: []
+- name: DetailSection29
+  kind: Detail
+  strategy: Paragraph
+  rows:
+  - top: 75
+    bottom: 555
+    objectNames:
+    - Text15
+    - Text26
+  objectNames:
+  - Text15
+  - Text26
+  warnings: []
+- name: DetailSection30
+  kind: Detail
+  strategy: Paragraph
+  rows:
+  - top: 75
+    bottom: 308
+    objectNames:
+    - Text16
+    - Text27
+  objectNames:
+  - Text16
+  - Text27
+  warnings: []
+- name: DetailSection31
+  kind: Detail
+  strategy: Paragraph
+  rows:
+  - top: 60
+    bottom: 308
+    objectNames:
+    - Text17
+    - Text28
+  objectNames:
+  - Text28
+  - Text17
+  warnings: []
+- name: DetailSection32
+  kind: Detail
+  strategy: Paragraph
+  rows:
+  - top: 75
+    bottom: 308
+    objectNames:
+    - Text18
+    - Text29
+  objectNames:
+  - Text18
+  - Text29
+  warnings: []
+- name: ReportFooterSection1
+  kind: ReportFooter
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+- name: PageFooterSection1
+  kind: PageFooter
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+warnings:
+- Static suppress=true is preserved in the template because conditional suppression formulas are not yet extracted.

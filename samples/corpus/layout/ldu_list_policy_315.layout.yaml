@@ -1,0 +1,162 @@
+sections:
+- name: ReportHeaderSection5
+  kind: ReportHeader
+  strategy: Paragraph
+  rows:
+  - top: 17
+    bottom: 170
+    objectNames:
+    - vname1
+  objectNames:
+  - vname1
+  warnings: []
+- name: ReportHeaderSection3
+  kind: ReportHeader
+  strategy: Paragraph
+  rows:
+  - top: 17
+    bottom: 1339
+    objectNames:
+    - Box5
+  objectNames:
+  - Box5
+  warnings: []
+- name: ReportHeaderSection1
+  kind: ReportHeader
+  strategy: Paragraph
+  rows:
+  - top: 17
+    bottom: 254
+    objectNames:
+    - Box4
+    - Text8
+    - Line2
+    - Text2
+  objectNames:
+  - Box4
+  - Line2
+  - Text8
+  - Text2
+  warnings: []
+- name: ReportHeaderSection2
+  kind: ReportHeader
+  strategy: FallbackGrid
+  rows:
+  - top: 17
+    bottom: 255
+    objectNames:
+    - Box1
+    - Text1
+    - Line14
+    - Text16
+    - Line15
+    - Text17
+  - top: 255
+    bottom: 560
+    objectNames:
+    - Line8
+    - Line3
+  objectNames:
+  - Line14
+  - Line15
+  - Box1
+  - Text1
+  - Text16
+  - Text17
+  - Line8
+  - Line3
+  warnings:
+  - 'Complex coordinate layout: using table fallback.'
+- name: PageHeaderSection1
+  kind: PageHeader
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+- name: DetailSection1
+  kind: Detail
+  strategy: Paragraph
+  rows:
+  - top: 0
+    bottom: 245
+    objectNames:
+    - Номерзаписи1
+    - Line13
+    - НазваниеорганизацииилиФИО2
+    - Line4
+    - Местонахождениеорганизаций1
+  objectNames:
+  - Line13
+  - Line4
+  - НазваниеорганизацииилиФИО2
+  - Местонахождениеорганизаций1
+  - Номерзаписи1
+  warnings: []
+- name: DetailSection5
+  kind: Detail
+  strategy: Paragraph
+  rows:
+  - top: 5
+    bottom: 5
+    objectNames:
+    - Line1
+  objectNames:
+  - Line1
+  warnings: []
+- name: DetailSection4
+  kind: Detail
+  strategy: FallbackGrid
+  rows:
+  - top: 0
+    bottom: 204
+    objectNames:
+    - Line9
+    - ФИОколонка11
+    - Line5
+    - ФИОколонка21
+    - Line12
+  - top: 205
+    bottom: 205
+    objectNames:
+    - Line10
+  objectNames:
+  - Line9
+  - Line5
+  - Line12
+  - ФИОколонка11
+  - ФИОколонка21
+  - Line10
+  warnings:
+  - 'Complex coordinate layout: using table fallback.'
+- name: Section4
+  kind: ReportFooter
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+- name: Section5
+  kind: ReportFooter
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+- name: ReportFooterSection1
+  kind: ReportFooter
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+- name: ReportFooterSection2
+  kind: ReportFooter
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+- name: PageFooterSection1
+  kind: PageFooter
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+warnings:
+- Static suppress=true is preserved in the template because conditional suppression formulas are not yet extracted.

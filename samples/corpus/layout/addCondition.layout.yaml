@@ -1,0 +1,140 @@
+sections:
+- name: ReportHeaderSection2
+  kind: ReportHeader
+  strategy: Paragraph
+  rows:
+  - top: 0
+    bottom: 130
+    objectNames:
+    - ADDITION1
+  objectNames:
+  - ADDITION1
+  warnings: []
+- name: ReportHeaderSection6
+  kind: ReportHeader
+  strategy: Paragraph
+  rows:
+  - top: 34
+    bottom: 197
+    objectNames:
+    - beneficiarybankonlyUP1
+    - beneficiaryDescriptionBankForUp1
+  objectNames:
+  - beneficiarybankonlyUP1
+  - beneficiaryDescriptionBankForUp1
+  warnings: []
+- name: ReportHeaderSection1
+  kind: ReportHeader
+  strategy: Paragraph
+  rows:
+  - top: 0
+    bottom: 165
+    objectNames:
+    - Text1
+  objectNames:
+  - Text1
+  warnings: []
+- name: ReportHeaderSection3
+  kind: ReportHeader
+  strategy: Paragraph
+  rows:
+  - top: 0
+    bottom: 130
+    objectNames:
+    - ADDTEXT1
+  objectNames:
+  - ADDTEXT1
+  warnings: []
+- name: ReportHeaderSection5
+  kind: ReportHeader
+  strategy: Paragraph
+  rows:
+  - top: 0
+    bottom: 124
+    objectNames:
+    - ADDTEXTCUR1
+  objectNames:
+  - ADDTEXTCUR1
+  warnings: []
+- name: ReportHeaderSection4
+  kind: ReportHeader
+  strategy: Paragraph
+  rows:
+  - top: 34
+    bottom: 197
+    objectNames:
+    - Text2
+  objectNames:
+  - Text2
+  warnings: []
+- name: ReportHeaderSection8
+  kind: ReportHeader
+  strategy: Paragraph
+  rows:
+  - top: 17
+    bottom: 187
+    objectNames:
+    - optionprem1
+  objectNames:
+  - optionprem1
+  warnings: []
+- name: ReportHeaderSection7
+  kind: ReportHeader
+  strategy: Paragraph
+  rows:
+  - top: 28
+    bottom: 191
+    objectNames:
+    - franchisecasco1
+  objectNames:
+  - franchisecasco1
+  warnings: []
+- name: ReportHeaderSection9
+  kind: ReportHeader
+  strategy: Paragraph
+  rows:
+  - top: 0
+    bottom: 168
+    objectNames:
+    - franchiseautorules1
+  objectNames:
+  - franchiseautorules1
+  warnings: []
+- name: PageHeaderSection1
+  kind: PageHeader
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+- name: DetailSection1
+  kind: Detail
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+- name: ReportFooterSection1
+  kind: ReportFooter
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+- name: ReportFooterSection2
+  kind: ReportFooter
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+- name: ReportFooterSection3
+  kind: ReportFooter
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+- name: PageFooterSection1
+  kind: PageFooter
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+warnings:
+- Static suppress=true is preserved in the template because conditional suppression formulas are not yet extracted.

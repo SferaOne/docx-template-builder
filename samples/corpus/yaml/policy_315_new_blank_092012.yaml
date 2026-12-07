@@ -1,0 +1,4700 @@
+schemaVersion: 0.3
+source:
+  file: C:\Users\root\Desktop\rpt-extractor-crystal-xi\src\RptExtractor.Cli\bin\Debug\net48\policy_315_new_blank_092012.rpt
+  name: policy_315_new_blank_092012
+  engine: Crystal Reports XI R2
+page:
+  paperSize: PaperA4
+  orientation: Portrait
+  contentWidth: 10817
+  contentHeight: 16033
+  marginLeft: 0
+  marginRight: 0
+  marginTop: 0
+  marginBottom: 0
+sections:
+- name: ReportHeaderSection7
+  kind: ReportHeader
+  height: 1045
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Text25
+    type: TextObject
+    bounds:
+      left: 1680
+      top: 495
+      width: 8303
+      height: 291
+    binding:
+    text: '{RPT_INSURED_BENEFICIARY_5.CancelPrintPolicyText}'
+    style:
+      font:
+        family: Arial
+        sizePt: 9
+        bold: true
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+    extra:
+- name: Section31
+  kind: PageHeader
+  height: 308
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: true
+    underlaySection: true
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Subreport11
+    type: SubreportObject
+    bounds:
+      left: 25
+      top: 0
+      width: 10100
+      height: 308
+    binding:
+    text:
+    style:
+      font:
+      foreground:
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: true
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+      crystalSubreportName: blocking_rule.rpt
+      template: blocking_rule.docx
+      jinja: '{% include "blocking_rule.docx" %}'
+    extra:
+- name: PageHeaderSection1
+  kind: PageHeader
+  height: 1478
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Text23
+    type: TextObject
+    bounds:
+      left: 1841
+      top: 1110
+      width: 8303
+      height: 291
+    binding:
+    text: СТРАХОВОЙ ПОЛИС № {RPT_INSURED_BENEFICIARY_5.NUMBEROFPOLICY} от {RPT_INSURED_BENEFICIARY_5.DATECREATERECORD} (Продолжение)
+    style:
+      font:
+        family: Arial
+        sizePt: 12
+        bold: true
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+    extra:
+  - name: Shifrdoc1
+    type: FieldObject
+    bounds:
+      left: 90
+      top: 630
+      width: 941
+      height: 221
+    binding:
+      kind: FormulaFieldDefinition
+      name: '{@Shifr_doc}'
+    text:
+    style:
+      font:
+        family: Arial
+        sizePt: 10
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: DefaultAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: true
+    valueFormat:
+      boolean:
+        outputType: TrueOrFalse
+      common:
+        suppressIfDuplicated: false
+        useSystemDefaults: true
+      date:
+        day: LeadingZeroNumericDay
+        month: LeadingZeroNumericMonth
+        year: ShortYear
+      dateTime:
+        separator: '  '
+      numeric:
+        currencySymbolFormat: NoSymbol
+        decimalPlaces: 2
+        useLeadingZero: false
+        negativeFormat: LeadingMinus
+        roundingFormat: RoundToHundredth
+      time:
+        amPmFormat: AMPMAfter
+        amString: ' AM'
+        hourFormat: NumericHour
+        hourMinuteSeparator: ':'
+        minuteFormat: NumericMinute
+        minuteSecondSeparator: ':'
+        pmString: ' PM'
+        secondFormat: NumericSecond
+        timeBase: On12Hour
+    include:
+    extra:
+- name: DetailSection31
+  kind: Detail
+  height: 445
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Text4
+    type: TextObject
+    bounds:
+      left: 2130
+      top: 60
+      width: 8303
+      height: 291
+    binding:
+    text: СТРАХОВОЙ ПОЛИС № {RPT_INSURED_BENEFICIARY_5.NUMBEROFPOLICY} от {RPT_INSURED_BENEFICIARY_5.DATECREATERECORD}
+    style:
+      font:
+        family: Arial
+        sizePt: 12
+        bold: true
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+    extra:
+- name: DetailSection30
+  kind: Detail
+  height: 550
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Text20
+    type: TextObject
+    bounds:
+      left: 2130
+      top: 90
+      width: 8303
+      height: 367
+    binding:
+    text: '{@blackMarkerText}'
+    style:
+      font:
+        family: Arial
+        sizePt: 15
+        bold: true
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#FFFFFF'
+        argb: -1
+      border:
+        background:
+          hex: '#000000'
+          argb: -16777216
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: HorizontalCenterAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+    extra:
+- name: DetailSection29
+  kind: Detail
+  height: 557
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Text9
+    type: TextObject
+    bounds:
+      left: 28
+      top: 30
+      width: 10403
+      height: 492
+    binding:
+    text: 'Настоящий Страховой полис, выданный {RPT_INSURED_BENEFICIARY_5.LongNameCompany}, подтверждает факт согласования Страхователем и Страховщиком всех существенных условий страхования указанных в Анкете-заявлении на страхование, Дополнительных условиях страхования, в настоящем Страховом полисе и в "{@Pravila_point_1}" и согласие Страхователя заключить указанный Договор на следующих условиях:'
+    style:
+      font:
+        family: Arial
+        sizePt: 7
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: Justified
+    behavior:
+      canGrow: true
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+    extra:
+- name: DetailSection24
+  kind: Detail
+  height: 220
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Subreport2
+    type: SubreportObject
+    bounds:
+      left: 0
+      top: 15
+      width: 10433
+      height: 168
+    binding:
+    text:
+    style:
+      font:
+      foreground:
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: DefaultAlign
+    behavior:
+      canGrow: true
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+      crystalSubreportName: insureDocumentInsuredC.rpt
+      template: insureDocumentInsuredC.docx
+      jinja: '{% include "insureDocumentInsuredC.docx" %}'
+    extra:
+- name: DetailSection28
+  kind: Detail
+  height: 236
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: true
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: beneficiaryAddressFlagForDown1
+    type: FieldObject
+    bounds:
+      left: 294
+      top: 30
+      width: 2674
+      height: 163
+    binding:
+      kind: FormulaFieldDefinition
+      name: '{@beneficiaryAddressFlagForDown }'
+    text:
+    style:
+      font:
+        family: Arial
+        sizePt: 7
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+      boolean:
+        outputType: TrueOrFalse
+      common:
+        suppressIfDuplicated: false
+        useSystemDefaults: true
+      date:
+        day: LeadingZeroNumericDay
+        month: LeadingZeroNumericMonth
+        year: ShortYear
+      dateTime:
+        separator: '  '
+      numeric:
+        currencySymbolFormat: NoSymbol
+        decimalPlaces: 2
+        useLeadingZero: true
+        negativeFormat: LeadingMinus
+        roundingFormat: RoundToHundredth
+      time:
+        amPmFormat: AMPMAfter
+        amString: ' AM'
+        hourFormat: NumericHour
+        hourMinuteSeparator: ':'
+        minuteFormat: NumericMinute
+        minuteSecondSeparator: ':'
+        pmString: ' PM'
+        secondFormat: NumericSecond
+        timeBase: On12Hour
+    include:
+    extra:
+  - name: beneficiarybankonlyDown1
+    type: FieldObject
+    bounds:
+      left: 3108
+      top: 30
+      width: 2296
+      height: 170
+    binding:
+      kind: FormulaFieldDefinition
+      name: '{@beneficiary_bank_only_Down }'
+    text:
+    style:
+      font:
+        family: Arial
+        sizePt: 7
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+      boolean:
+        outputType: TrueOrFalse
+      common:
+        suppressIfDuplicated: false
+        useSystemDefaults: true
+      date:
+        day: LeadingZeroNumericDay
+        month: LeadingZeroNumericMonth
+        year: ShortYear
+      dateTime:
+        separator: '  '
+      numeric:
+        currencySymbolFormat: NoSymbol
+        decimalPlaces: 2
+        useLeadingZero: true
+        negativeFormat: LeadingMinus
+        roundingFormat: RoundToHundredth
+      time:
+        amPmFormat: AMPMAfter
+        amString: ' AM'
+        hourFormat: NumericHour
+        hourMinuteSeparator: ':'
+        minuteFormat: NumericMinute
+        minuteSecondSeparator: ':'
+        pmString: ' PM'
+        secondFormat: NumericSecond
+        timeBase: On12Hour
+    include:
+    extra:
+  - name: CreateRecordDateDown1
+    type: FieldObject
+    bounds:
+      left: 5495
+      top: 30
+      width: 994
+      height: 150
+    binding:
+      kind: FormulaFieldDefinition
+      name: '{@CreateRecordDate_Down}'
+    text:
+    style:
+      font:
+        family: Arial
+        sizePt: 8
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: DefaultAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+      boolean:
+        outputType: TrueOrFalse
+      common:
+        suppressIfDuplicated: false
+        useSystemDefaults: true
+      date:
+        day: LeadingZeroNumericDay
+        month: LeadingZeroNumericMonth
+        year: LongYear
+      dateTime:
+        separator: '  '
+      numeric:
+        currencySymbolFormat: NoSymbol
+        decimalPlaces: 2
+        useLeadingZero: false
+        negativeFormat: LeadingMinus
+        roundingFormat: RoundToHundredth
+      time:
+        amPmFormat: AMPMAfter
+        amString: ' AM'
+        hourFormat: NumericHour
+        hourMinuteSeparator: ':'
+        minuteFormat: NumericMinute
+        minuteSecondSeparator: ':'
+        pmString: ' PM'
+        secondFormat: NumericSecond
+        timeBase: On12Hour
+    include:
+    extra:
+  - name: Textpravilr1
+    type: FieldObject
+    bounds:
+      left: 6692
+      top: 15
+      width: 1123
+      height: 180
+    binding:
+      kind: FormulaFieldDefinition
+      name: '{@Text_pravil_r}'
+    text:
+    style:
+      font:
+        family: Arial
+        sizePt: 8
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: DefaultAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: true
+    valueFormat:
+      boolean:
+        outputType: TrueOrFalse
+      common:
+        suppressIfDuplicated: false
+        useSystemDefaults: true
+      date:
+        day: LeadingZeroNumericDay
+        month: LeadingZeroNumericMonth
+        year: ShortYear
+      dateTime:
+        separator: '  '
+      numeric:
+        currencySymbolFormat: NoSymbol
+        decimalPlaces: 2
+        useLeadingZero: false
+        negativeFormat: LeadingMinus
+        roundingFormat: RoundToHundredth
+      time:
+        amPmFormat: AMPMAfter
+        amString: ' AM'
+        hourFormat: NumericHour
+        hourMinuteSeparator: ':'
+        minuteFormat: NumericMinute
+        minuteSecondSeparator: ':'
+        pmString: ' PM'
+        secondFormat: NumericSecond
+        timeBase: On12Hour
+    include:
+    extra:
+- name: DetailSection25
+  kind: Detail
+  height: 220
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Subreport4
+    type: SubreportObject
+    bounds:
+      left: 0
+      top: 15
+      width: 10100
+      height: 188
+    binding:
+    text:
+    style:
+      font:
+      foreground:
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: true
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+      crystalSubreportName: InsureDocumentBeneficiary.rpt
+      template: InsureDocumentBeneficiary.docx
+      jinja: '{% include "InsureDocumentBeneficiary.docx" %}'
+    extra:
+- name: DetailSection26
+  kind: Detail
+  height: 220
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: currencyName1
+    type: FieldObject
+    bounds:
+      left: 2324
+      top: 30
+      width: 1456
+      height: 168
+    binding:
+      kind: FormulaFieldDefinition
+      name: '{@currencyName}'
+    text:
+    style:
+      font:
+        family: Arial
+        sizePt: 7
+        bold: true
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: DefaultAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+      boolean:
+        outputType: TrueOrFalse
+      common:
+        suppressIfDuplicated: false
+        useSystemDefaults: true
+      date:
+        day: LeadingZeroNumericDay
+        month: LeadingZeroNumericMonth
+        year: ShortYear
+      dateTime:
+        separator: '  '
+      numeric:
+        currencySymbolFormat: NoSymbol
+        decimalPlaces: 2
+        useLeadingZero: false
+        negativeFormat: LeadingMinus
+        roundingFormat: RoundToHundredth
+      time:
+        amPmFormat: AMPMAfter
+        amString: ' AM'
+        hourFormat: NumericHour
+        hourMinuteSeparator: ':'
+        minuteFormat: NumericMinute
+        minuteSecondSeparator: ':'
+        pmString: ' PM'
+        secondFormat: NumericSecond
+        timeBase: On12Hour
+    include:
+    extra:
+  - name: Text54
+    type: TextObject
+    bounds:
+      left: 560
+      top: 30
+      width: 1720
+      height: 168
+    binding:
+    text: 'Валюта договора: '
+    style:
+      font:
+        family: Arial
+        sizePt: 7
+        bold: true
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+    extra:
+  - name: Text55
+    type: TextObject
+    bounds:
+      left: 28
+      top: 30
+      width: 266
+      height: 168
+    binding:
+    text: 3.
+    style:
+      font:
+        family: Arial
+        sizePt: 7
+        bold: true
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+    extra:
+- name: DetailSection27
+  kind: Detail
+  height: 220
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Text56
+    type: TextObject
+    bounds:
+      left: 560
+      top: 30
+      width: 5600
+      height: 168
+    binding:
+    text: 'Застрахованное транспортное средство (ЗТС):'
+    style:
+      font:
+        family: Arial
+        sizePt: 7
+        bold: true
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+    extra:
+  - name: Text57
+    type: TextObject
+    bounds:
+      left: 28
+      top: 30
+      width: 266
+      height: 168
+    binding:
+    text: 4.
+    style:
+      font:
+        family: Arial
+        sizePt: 7
+        bold: true
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+    extra:
+- name: DetailSection18
+  kind: Detail
+  height: 308
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Subreport5
+    type: SubreportObject
+    bounds:
+      left: 0
+      top: 0
+      width: 10433
+      height: 308
+    binding:
+    text:
+    style:
+      font:
+      foreground:
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: true
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+      crystalSubreportName: insuredObjectAuto.rpt
+      template: insuredObjectAuto.docx
+      jinja: '{% include "insuredObjectAuto.docx" %}'
+    extra:
+- name: DetailSection22
+  kind: Detail
+  height: 218
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Subreport6
+    type: SubreportObject
+    bounds:
+      left: 532
+      top: 30
+      width: 10192
+      height: 168
+    binding:
+    text:
+    style:
+      font:
+      foreground:
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: true
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+      crystalSubreportName: viewNeed
+      template: viewNeed.docx
+      jinja: '{% include "viewNeed.docx" %}'
+    extra:
+  - name: Text2
+    type: TextObject
+    bounds:
+      left: 28
+      top: 30
+      width: 266
+      height: 168
+    binding:
+    text: 5.
+    style:
+      font:
+        family: Arial
+        sizePt: 7
+        bold: true
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+    extra:
+- name: DetailSection23
+  kind: Detail
+  height: 235
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Text59
+    type: TextObject
+    bounds:
+      left: 560
+      top: 30
+      width: 6132
+      height: 181
+    binding:
+    text: Застрахованные риски
+    style:
+      font:
+        family: Arial
+        sizePt: 7
+        bold: true
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+    extra:
+  - name: Text58
+    type: TextObject
+    bounds:
+      left: 28
+      top: 30
+      width: 266
+      height: 181
+    binding:
+    text: 6.
+    style:
+      font:
+        family: Arial
+        sizePt: 7
+        bold: true
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+    extra:
+- name: DetailSection32
+  kind: Detail
+  height: 368
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Subreport12
+    type: SubreportObject
+    bounds:
+      left: 56
+      top: 30
+      width: 10668
+      height: 308
+    binding:
+    text:
+    style:
+      font:
+      foreground:
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: true
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+      crystalSubreportName: riskLimit.rpt
+      template: riskLimit.docx
+      jinja: '{% include "riskLimit.docx" %}'
+    extra:
+- name: DetailSection19
+  kind: Detail
+  height: 182
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Subreport3
+    type: SubreportObject
+    bounds:
+      left: 56
+      top: 15
+      width: 10668
+      height: 154
+    binding:
+    text:
+    style:
+      font:
+      foreground:
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: true
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+      crystalSubreportName: costAuto
+      template: costAuto.docx
+      jinja: '{% include "costAuto.docx" %}'
+    extra:
+- name: DetailSection20
+  kind: Detail
+  height: 220
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Text61
+    type: TextObject
+    bounds:
+      left: 560
+      top: 30
+      width: 6132
+      height: 168
+    binding:
+    text: 'Лица, допущенные к управлению ЗТС:'
+    style:
+      font:
+        family: Arial
+        sizePt: 7
+        bold: true
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+    extra:
+  - name: Text60
+    type: TextObject
+    bounds:
+      left: 28
+      top: 30
+      width: 266
+      height: 168
+    binding:
+    text: 7.
+    style:
+      font:
+        family: Arial
+        sizePt: 7
+        bold: true
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+    extra:
+- name: DetailSection21
+  kind: Detail
+  height: 280
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Subreport8
+    type: SubreportObject
+    bounds:
+      left: 28
+      top: 0
+      width: 10405
+      height: 280
+    binding:
+    text:
+    style:
+      font:
+      foreground:
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: true
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+      crystalSubreportName: ldu_list_policy_315.rpt
+      template: ldu_list_policy_315.docx
+      jinja: '{% include "ldu_list_policy_315.docx" %}'
+    extra:
+- name: DetailSection15
+  kind: Detail
+  height: 335
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Subreport10
+    type: SubreportObject
+    bounds:
+      left: 0
+      top: 0
+      width: 10724
+      height: 335
+    binding:
+    text:
+    style:
+      font:
+      foreground:
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: true
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+      crystalSubreportName: lossPmt_condition.rpt
+      template: lossPmt_condition.docx
+      jinja: '{% include "lossPmt_condition.docx" %}'
+    extra:
+- name: DetailSection17
+  kind: Detail
+  height: 408
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Text31
+    type: TextObject
+    bounds:
+      left: 560
+      top: 45
+      width: 2408
+      height: 168
+    binding:
+    text: 'Действие страхования:'
+    style:
+      font:
+        family: Arial
+        sizePt: 7
+        bold: true
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+    extra:
+  - name: Text36
+    type: TextObject
+    bounds:
+      left: 28
+      top: 45
+      width: 266
+      height: 168
+    binding:
+    text: 9.
+    style:
+      font:
+        family: Arial
+        sizePt: 7
+        bold: true
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+    extra:
+  - name: dateBeginF1
+    type: FieldObject
+    bounds:
+      left: 6244
+      top: 45
+      width: 1820
+      height: 168
+    binding:
+      kind: DatabaseFieldDefinition
+      name: '{RPT_INSURED_BENEFICIARY_5.dateBeginF}'
+    text:
+    style:
+      font:
+        family: Arial
+        sizePt: 7
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: DefaultAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+      boolean:
+        outputType: TrueOrFalse
+      common:
+        suppressIfDuplicated: false
+        useSystemDefaults: true
+      date:
+        day: LeadingZeroNumericDay
+        month: LeadingZeroNumericMonth
+        year: ShortYear
+      dateTime:
+        separator: '  '
+      numeric:
+        currencySymbolFormat: NoSymbol
+        decimalPlaces: 2
+        useLeadingZero: false
+        negativeFormat: LeadingMinus
+        roundingFormat: RoundToHundredth
+      time:
+        amPmFormat: AMPMAfter
+        amString: ' AM'
+        hourFormat: NumericHour
+        hourMinuteSeparator: ':'
+        minuteFormat: NumericMinute
+        minuteSecondSeparator: ':'
+        pmString: ' PM'
+        secondFormat: NumericSecond
+        timeBase: On12Hour
+    include:
+    extra:
+  - name: dateEndF1
+    type: FieldObject
+    bounds:
+      left: 6244
+      top: 240
+      width: 1820
+      height: 168
+    binding:
+      kind: DatabaseFieldDefinition
+      name: '{RPT_INSURED_BENEFICIARY_5.dateEndF}'
+    text:
+    style:
+      font:
+        family: Arial
+        sizePt: 7
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: DefaultAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+      boolean:
+        outputType: TrueOrFalse
+      common:
+        suppressIfDuplicated: false
+        useSystemDefaults: true
+      date:
+        day: LeadingZeroNumericDay
+        month: LeadingZeroNumericMonth
+        year: ShortYear
+      dateTime:
+        separator: '  '
+      numeric:
+        currencySymbolFormat: NoSymbol
+        decimalPlaces: 2
+        useLeadingZero: false
+        negativeFormat: LeadingMinus
+        roundingFormat: RoundToHundredth
+      time:
+        amPmFormat: AMPMAfter
+        amString: ' AM'
+        hourFormat: NumericHour
+        hourMinuteSeparator: ':'
+        minuteFormat: NumericMinute
+        minuteSecondSeparator: ':'
+        pmString: ' PM'
+        secondFormat: NumericSecond
+        timeBase: On12Hour
+    include:
+    extra:
+  - name: Text33
+    type: TextObject
+    bounds:
+      left: 3780
+      top: 45
+      width: 1204
+      height: 168
+    binding:
+    text: 'начинается '
+    style:
+      font:
+        family: Arial
+        sizePt: 7
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+    extra:
+  - name: Text5
+    type: TextObject
+    bounds:
+      left: 5026
+      top: 45
+      width: 966
+      height: 168
+    binding:
+    text: '{RPT_INSURED_BENEFICIARY_5.TIMEOFBEGIN} м.'
+    style:
+      font:
+        family: Arial
+        sizePt: 7
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: HorizontalCenterAlign
+    behavior:
+      canGrow: true
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+    extra:
+  - name: Text32
+    type: TextObject
+    bounds:
+      left: 3780
+      top: 240
+      width: 1204
+      height: 163
+    binding:
+    text: заканчивается
+    style:
+      font:
+        family: Arial
+        sizePt: 7
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: true
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+    extra:
+  - name: Text34
+    type: TextObject
+    bounds:
+      left: 4984
+      top: 240
+      width: 1008
+      height: 168
+    binding:
+    text: 24 ч. 00 м.
+    style:
+      font:
+        family: Arial
+        sizePt: 7
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: HorizontalCenterAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+    extra:
+- name: DetailSection16
+  kind: Detail
+  height: 235
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Subreport13
+    type: SubreportObject
+    bounds:
+      left: 0
+      top: 15
+      width: 9901
+      height: 196
+    binding:
+    text:
+    style:
+      font:
+      foreground:
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: true
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+      crystalSubreportName: totalSumDoc.rpt
+      template: totalSumDoc.docx
+      jinja: '{% include "totalSumDoc.docx" %}'
+    extra:
+- name: DetailSection11
+  kind: Detail
+  height: 226
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Text37
+    type: TextObject
+    bounds:
+      left: 560
+      top: 30
+      width: 5432
+      height: 168
+    binding:
+    text: 'Сроки и порядок оплаты страховой премии:'
+    style:
+      font:
+        family: Arial
+        sizePt: 7
+        bold: true
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+    extra:
+  - name: Text38
+    type: TextObject
+    bounds:
+      left: 28
+      top: 30
+      width: 266
+      height: 168
+    binding:
+    text: 11.
+    style:
+      font:
+        family: Arial
+        sizePt: 7
+        bold: true
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+    extra:
+- name: DetailSection12
+  kind: Detail
+  height: 313
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Subreport21
+    type: SubreportObject
+    bounds:
+      left: 0
+      top: 0
+      width: 10433
+      height: 313
+    binding:
+    text:
+    style:
+      font:
+      foreground:
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: true
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+      crystalSubreportName: pmt_1_6.rpt - 01
+      template: pmt_1_6.docx
+      jinja: '{% include "pmt_1_6.docx" %}'
+    extra:
+- name: DetailSection13
+  kind: Detail
+  height: 276
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Subreport22
+    type: SubreportObject
+    bounds:
+      left: 0
+      top: 0
+      width: 10433
+      height: 255
+    binding:
+    text:
+    style:
+      font:
+      foreground:
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: true
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+      crystalSubreportName: pmt_7_12.rpt
+      template: pmt_7_12.docx
+      jinja: '{% include "pmt_7_12.docx" %}'
+    extra:
+- name: DetailSection14
+  kind: Detail
+  height: 183
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Textearlypayment1
+    type: FieldObject
+    bounds:
+      left: 28
+      top: 15
+      width: 10696
+      height: 165
+    binding:
+      kind: FormulaFieldDefinition
+      name: '{@Text_early_payment}'
+    text:
+    style:
+      font:
+        family: Arial
+        sizePt: 6
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: DefaultAlign
+    behavior:
+      canGrow: true
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+      boolean:
+        outputType: TrueOrFalse
+      common:
+        suppressIfDuplicated: false
+        useSystemDefaults: true
+      date:
+        day: LeadingZeroNumericDay
+        month: LeadingZeroNumericMonth
+        year: ShortYear
+      dateTime:
+        separator: '  '
+      numeric:
+        currencySymbolFormat: NoSymbol
+        decimalPlaces: 2
+        useLeadingZero: false
+        negativeFormat: LeadingMinus
+        roundingFormat: RoundToHundredth
+      time:
+        amPmFormat: AMPMAfter
+        amString: ' AM'
+        hourFormat: NumericHour
+        hourMinuteSeparator: ':'
+        minuteFormat: NumericMinute
+        minuteSecondSeparator: ':'
+        pmString: ' PM'
+        secondFormat: NumericSecond
+        timeBase: On12Hour
+    include:
+    extra:
+- name: DetailSection8
+  kind: Detail
+  height: 195
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: addTextCur1
+    type: FieldObject
+    bounds:
+      left: 56
+      top: 30
+      width: 10668
+      height: 165
+    binding:
+      kind: DatabaseFieldDefinition
+      name: '{RPT_INSURED_BENEFICIARY_5.addTextCur}'
+    text:
+    style:
+      font:
+        family: Arial
+        sizePt: 6
+        bold: true
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: Justified
+    behavior:
+      canGrow: true
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+      boolean:
+        outputType: TrueOrFalse
+      common:
+        suppressIfDuplicated: false
+        useSystemDefaults: true
+      date:
+        day: LeadingZeroNumericDay
+        month: LeadingZeroNumericMonth
+        year: ShortYear
+      dateTime:
+        separator: '  '
+      numeric:
+        currencySymbolFormat: NoSymbol
+        decimalPlaces: 2
+        useLeadingZero: false
+        negativeFormat: LeadingMinus
+        roundingFormat: RoundToHundredth
+      time:
+        amPmFormat: AMPMAfter
+        amString: ' AM'
+        hourFormat: NumericHour
+        hourMinuteSeparator: ':'
+        minuteFormat: NumericMinute
+        minuteSecondSeparator: ':'
+        pmString: ' PM'
+        secondFormat: NumericSecond
+        timeBase: On12Hour
+    include:
+    extra:
+- name: DetailSection41
+  kind: Detail
+  height: 194
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Text3
+    type: TextObject
+    bounds:
+      left: 56
+      top: 28
+      width: 10668
+      height: 166
+    binding:
+    text: '{RPT_INSURED_BENEFICIARY_5.point_11}'
+    style:
+      font:
+        family: Arial
+        sizePt: 6
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: Justified
+    behavior:
+      canGrow: true
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+    extra:
+- name: DetailSection9
+  kind: Detail
+  height: 115
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects: []
+- name: DetailSection10
+  kind: Detail
+  height: 220
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Text24
+    type: TextObject
+    bounds:
+      left: 560
+      top: 30
+      width: 5377
+      height: 168
+    binding:
+    text: >
+      Применены типовые дополнительные условия страхования
+    style:
+      font:
+        family: Arial
+        sizePt: 7
+        bold: true
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+    extra:
+  - name: Text19
+    type: TextObject
+    bounds:
+      left: 28
+      top: 15
+      width: 266
+      height: 181
+    binding:
+    text: 12.
+    style:
+      font:
+        family: Arial
+        sizePt: 7
+        bold: true
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+    extra:
+- name: DetailSection5
+  kind: Detail
+  height: 224
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Text1
+    type: TextObject
+    bounds:
+      left: 563
+      top: 30
+      width: 1117
+      height: 166
+    binding:
+    text: Нет
+    style:
+      font:
+        family: Arial
+        sizePt: 7
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+    extra:
+- name: DetailSection7
+  kind: Detail
+  height: 224
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: true
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Subreport1
+    type: SubreportObject
+    bounds:
+      left: 56
+      top: 0
+      width: 4872
+      height: 224
+    binding:
+    text:
+    style:
+      font:
+      foreground:
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: true
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+      crystalSubreportName: optionList_1.rpt
+      template: optionList_1.docx
+      jinja: '{% include "optionList_1.docx" %}'
+    extra:
+- name: DetailSection33
+  kind: Detail
+  height: 248
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Subreport16
+    type: SubreportObject
+    bounds:
+      left: 0
+      top: 30
+      width: 10724
+      height: 195
+    binding:
+    text:
+    style:
+      font:
+      foreground:
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: true
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+      crystalSubreportName: optionList_str.rpt
+      template: optionList_str.docx
+      jinja: '{% include "optionList_str.docx" %}'
+    extra:
+- name: DetailSection37
+  kind: Detail
+  height: 266
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: true
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: addcondbankdown1
+    type: FieldObject
+    bounds:
+      left: 756
+      top: 15
+      width: 2554
+      height: 221
+    binding:
+      kind: FormulaFieldDefinition
+      name: '{@add_cond_bank_down}'
+    text:
+    style:
+      font:
+        family: Arial
+        sizePt: 10
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: DefaultAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+      boolean:
+        outputType: TrueOrFalse
+      common:
+        suppressIfDuplicated: false
+        useSystemDefaults: true
+      date:
+        day: LeadingZeroNumericDay
+        month: LeadingZeroNumericMonth
+        year: ShortYear
+      dateTime:
+        separator: '  '
+      numeric:
+        currencySymbolFormat: NoSymbol
+        decimalPlaces: 2
+        useLeadingZero: false
+        negativeFormat: LeadingMinus
+        roundingFormat: RoundToHundredth
+      time:
+        amPmFormat: AMPMAfter
+        amString: ' AM'
+        hourFormat: NumericHour
+        hourMinuteSeparator: ':'
+        minuteFormat: NumericMinute
+        minuteSecondSeparator: ':'
+        pmString: ' PM'
+        secondFormat: NumericSecond
+        timeBase: On12Hour
+    include:
+    extra:
+  - name: insuredSpecialText1
+    type: FieldObject
+    bounds:
+      left: 3780
+      top: 15
+      width: 2554
+      height: 221
+    binding:
+      kind: FormulaFieldDefinition
+      name: '{@insuredSpecialText}'
+    text:
+    style:
+      font:
+        family: Arial
+        sizePt: 10
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: DefaultAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+      boolean:
+        outputType: TrueOrFalse
+      common:
+        suppressIfDuplicated: false
+        useSystemDefaults: true
+      date:
+        day: LeadingZeroNumericDay
+        month: LeadingZeroNumericMonth
+        year: ShortYear
+      dateTime:
+        separator: '  '
+      numeric:
+        currencySymbolFormat: NoSymbol
+        decimalPlaces: 2
+        useLeadingZero: false
+        negativeFormat: LeadingMinus
+        roundingFormat: RoundToHundredth
+      time:
+        amPmFormat: AMPMAfter
+        amString: ' AM'
+        hourFormat: NumericHour
+        hourMinuteSeparator: ':'
+        minuteFormat: NumericMinute
+        minuteSecondSeparator: ':'
+        pmString: ' PM'
+        secondFormat: NumericSecond
+        timeBase: On12Hour
+    include:
+    extra:
+  - name: lengthrejecttext1
+    type: FieldObject
+    bounds:
+      left: 6693
+      top: 30
+      width: 950
+      height: 221
+    binding:
+      kind: DatabaseFieldDefinition
+      name: '{RPT_INSURED_BENEFICIARY_5.length_reject_text}'
+    text:
+    style:
+      font:
+        family: Arial
+        sizePt: 10
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: DefaultAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+      boolean:
+        outputType: TrueOrFalse
+      common:
+        suppressIfDuplicated: false
+        useSystemDefaults: true
+      date:
+        day: LeadingZeroNumericDay
+        month: LeadingZeroNumericMonth
+        year: ShortYear
+      dateTime:
+        separator: '  '
+      numeric:
+        currencySymbolFormat: NoSymbol
+        decimalPlaces: 0
+        useLeadingZero: true
+        negativeFormat: LeadingMinus
+        roundingFormat: RoundToUnit
+      time:
+        amPmFormat: AMPMAfter
+        amString: ' AM'
+        hourFormat: NumericHour
+        hourMinuteSeparator: ':'
+        minuteFormat: NumericMinute
+        minuteSecondSeparator: ':'
+        pmString: ' PM'
+        secondFormat: NumericSecond
+        timeBase: On12Hour
+    include:
+    extra:
+  - name: Page1
+    type: FieldObject
+    bounds:
+      left: 8064
+      top: 45
+      width: 667
+      height: 221
+    binding:
+      kind: FormulaFieldDefinition
+      name: '{@2_Page}'
+    text:
+    style:
+      font:
+        family: Arial
+        sizePt: 10
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: DefaultAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+      boolean:
+        outputType: TrueOrFalse
+      common:
+        suppressIfDuplicated: false
+        useSystemDefaults: true
+      date:
+        day: LeadingZeroNumericDay
+        month: LeadingZeroNumericMonth
+        year: ShortYear
+      dateTime:
+        separator: '  '
+      numeric:
+        currencySymbolFormat: NoSymbol
+        decimalPlaces: 2
+        useLeadingZero: false
+        negativeFormat: LeadingMinus
+        roundingFormat: RoundToHundredth
+      time:
+        amPmFormat: AMPMAfter
+        amString: ' AM'
+        hourFormat: NumericHour
+        hourMinuteSeparator: ':'
+        minuteFormat: NumericMinute
+        minuteSecondSeparator: ':'
+        pmString: ' PM'
+        secondFormat: NumericSecond
+        timeBase: On12Hour
+    include:
+    extra:
+- name: DetailSection6
+  kind: Detail
+  height: 220
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Text18
+    type: TextObject
+    bounds:
+      left: 560
+      top: 30
+      width: 5349
+      height: 168
+    binding:
+    text: Особые условия и оговорки
+    style:
+      font:
+        family: Arial
+        sizePt: 7
+        bold: true
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+    extra:
+  - name: Text17
+    type: TextObject
+    bounds:
+      left: 28
+      top: 30
+      width: 336
+      height: 168
+    binding:
+    text: 13.
+    style:
+      font:
+        family: Arial
+        sizePt: 7
+        bold: true
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+    extra:
+- name: DetailSection38
+  kind: Detail
+  height: 158
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Text28
+    type: TextObject
+    bounds:
+      left: 56
+      top: 30
+      width: 7475
+      height: 120
+    binding:
+    text: Настоящий Страховой полис составлен и распечатан на двух страницах.
+    style:
+      font:
+        family: Arial
+        sizePt: 5.5
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+    extra:
+- name: Section32
+  kind: Detail
+  height: 183
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Subreport15
+    type: SubreportObject
+    bounds:
+      left: 0
+      top: 15
+      width: 10724
+      height: 140
+    binding:
+    text:
+    style:
+      font:
+      foreground:
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: true
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+      crystalSubreportName: addCondition.rpt
+      template: addCondition.docx
+      jinja: '{% include "addCondition.docx" %}'
+    extra:
+- name: DetailSection39
+  kind: Detail
+  height: 364
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: true
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Subreport20
+    type: SubreportObject
+    bounds:
+      left: 624
+      top: 30
+      width: 10100
+      height: 334
+    binding:
+    text:
+    style:
+      font:
+      foreground:
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: true
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+      crystalSubreportName: SignaturePolicy315.rpt
+      template: SignaturePolicy315.docx
+      jinja: '{% include "SignaturePolicy315.docx" %}'
+    extra:
+- name: DetailSection40
+  kind: Detail
+  height: 142
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Text26
+    type: TextObject
+    bounds:
+      left: 9435
+      top: 0
+      width: 1289
+      height: 120
+    binding:
+    text: страница 1 из 2
+    style:
+      font:
+        family: Arial
+        sizePt: 6
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: RightAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+    extra:
+- name: DetailSection4
+  kind: Detail
+  height: 256
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Text10
+    type: TextObject
+    bounds:
+      left: 560
+      top: 45
+      width: 5349
+      height: 168
+    binding:
+    text: 'Приложения к настоящему Страховому полису:'
+    style:
+      font:
+        family: Arial
+        sizePt: 7
+        bold: true
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+    extra:
+  - name: Text8
+    type: TextObject
+    bounds:
+      left: 28
+      top: 45
+      width: 336
+      height: 168
+    binding:
+    text: 14.
+    style:
+      font:
+        family: Arial
+        sizePt: 7
+        bold: true
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+    extra:
+  - name: Pravilapointds1
+    type: FieldObject
+    bounds:
+      left: 6300
+      top: 30
+      width: 1204
+      height: 221
+    binding:
+      kind: FormulaFieldDefinition
+      name: '{@Pravila_point_ds}'
+    text:
+    style:
+      font:
+        family: Arial
+        sizePt: 10
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: DefaultAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: true
+    valueFormat:
+      boolean:
+        outputType: TrueOrFalse
+      common:
+        suppressIfDuplicated: false
+        useSystemDefaults: true
+      date:
+        day: LeadingZeroNumericDay
+        month: LeadingZeroNumericMonth
+        year: ShortYear
+      dateTime:
+        separator: '  '
+      numeric:
+        currencySymbolFormat: NoSymbol
+        decimalPlaces: 2
+        useLeadingZero: false
+        negativeFormat: LeadingMinus
+        roundingFormat: RoundToHundredth
+      time:
+        amPmFormat: AMPMAfter
+        amString: ' AM'
+        hourFormat: NumericHour
+        hourMinuteSeparator: ':'
+        minuteFormat: NumericMinute
+        minuteSecondSeparator: ':'
+        pmString: ' PM'
+        secondFormat: NumericSecond
+        timeBase: On12Hour
+    include:
+    extra:
+  - name: bankalias1
+    type: FieldObject
+    bounds:
+      left: 8064
+      top: 30
+      width: 806
+      height: 221
+    binding:
+      kind: FormulaFieldDefinition
+      name: '{@bank_alias}'
+    text:
+    style:
+      font:
+        family: Arial
+        sizePt: 10
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: DefaultAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: true
+    valueFormat:
+      boolean:
+        outputType: TrueOrFalse
+      common:
+        suppressIfDuplicated: false
+        useSystemDefaults: true
+      date:
+        day: LeadingZeroNumericDay
+        month: LeadingZeroNumericMonth
+        year: ShortYear
+      dateTime:
+        separator: '  '
+      numeric:
+        currencySymbolFormat: NoSymbol
+        decimalPlaces: 2
+        useLeadingZero: false
+        negativeFormat: LeadingMinus
+        roundingFormat: RoundToHundredth
+      time:
+        amPmFormat: AMPMAfter
+        amString: ' AM'
+        hourFormat: NumericHour
+        hourMinuteSeparator: ':'
+        minuteFormat: NumericMinute
+        minuteSecondSeparator: ':'
+        pmString: ' PM'
+        secondFormat: NumericSecond
+        timeBase: On12Hour
+    include:
+    extra:
+- name: DetailSection3
+  kind: Detail
+  height: 1300
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Text16
+    type: TextObject
+    bounds:
+      left: 588
+      top: 405
+      width: 9845
+      height: 135
+    binding:
+    text: Дополнительные условия страхования
+    style:
+      font:
+        family: Arial
+        sizePt: 6
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+    extra:
+  - name: Text15
+    type: TextObject
+    bounds:
+      left: 294
+      top: 405
+      width: 266
+      height: 135
+    binding:
+    text: 3.
+    style:
+      font:
+        family: Arial
+        sizePt: 6
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+    extra:
+  - name: Text14
+    type: TextObject
+    bounds:
+      left: 588
+      top: 225
+      width: 9845
+      height: 135
+    binding:
+    text: Анкета-заявление на страхование № {RPT_INSURED_BENEFICIARY_5.NUMBEROFPOLICY_main} {@Point_14_2}
+    style:
+      font:
+        family: Arial
+        sizePt: 6
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+    extra:
+  - name: Text13
+    type: TextObject
+    bounds:
+      left: 294
+      top: 225
+      width: 266
+      height: 135
+    binding:
+    text: 2.
+    style:
+      font:
+        family: Arial
+        sizePt: 6
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+    extra:
+  - name: Text11
+    type: TextObject
+    bounds:
+      left: 588
+      top: 45
+      width: 9845
+      height: 135
+    binding:
+    text: '{@Text_pravil}'
+    style:
+      font:
+        family: Arial
+        sizePt: 6
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+    extra:
+  - name: Text12
+    type: TextObject
+    bounds:
+      left: 294
+      top: 45
+      width: 266
+      height: 135
+    binding:
+    text: 1.
+    style:
+      font:
+        family: Arial
+        sizePt: 6
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+    extra:
+  - name: Subreport17
+    type: SubreportObject
+    bounds:
+      left: 0
+      top: 780
+      width: 10724
+      height: 495
+    binding:
+    text:
+    style:
+      font:
+      foreground:
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: true
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+      crystalSubreportName: SubCurrencyMessage.rpt
+      template: SubCurrencyMessage.docx
+      jinja: '{% include "SubCurrencyMessage.docx" %}'
+    extra:
+  - name: Text21
+    type: TextObject
+    bounds:
+      left: 294
+      top: 580
+      width: 266
+      height: 135
+    binding:
+    text: 4.
+    style:
+      font:
+        family: Arial
+        sizePt: 6
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+    extra:
+  - name: Text22
+    type: TextObject
+    bounds:
+      left: 588
+      top: 580
+      width: 9845
+      height: 135
+    binding:
+    text: >-
+      Акт осмотра транспортного средства (если осмотр ЗТС требуется по условиям страхования, о чем указано в пункте 5 настоящего полиса)
+
+      Акт осмотра транспортного средства (если осмотр ЗТС требуется по условиям страхования, о чем указано в пункте 5 настоящего полиса)
+    style:
+      font:
+        family: Arial
+        sizePt: 6
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+    extra:
+- name: DetailSection2
+  kind: Detail
+  height: 438
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Text7
+    type: TextObject
+    bounds:
+      left: 560
+      top: 45
+      width: 5068
+      height: 168
+    binding:
+    text: 'Подписи сторон:'
+    style:
+      font:
+        family: Arial
+        sizePt: 7
+        bold: true
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+    extra:
+  - name: Text6
+    type: TextObject
+    bounds:
+      left: 28
+      top: 45
+      width: 336
+      height: 168
+    binding:
+    text: 15.
+    style:
+      font:
+        family: Arial
+        sizePt: 7
+        bold: true
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+    extra:
+- name: DetailSection1
+  kind: Detail
+  height: 244
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Subreport14
+    type: SubreportObject
+    bounds:
+      left: 560
+      top: 0
+      width: 9873
+      height: 225
+    binding:
+    text:
+    style:
+      font:
+      foreground:
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: true
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+      crystalSubreportName: signaturePolicy.rpt
+      template: signaturePolicy.docx
+      jinja: '{% include "signaturePolicy.docx" %}'
+    extra:
+- name: DetailSection34
+  kind: Detail
+  height: 280
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Subreport18
+    type: SubreportObject
+    bounds:
+      left: 56
+      top: 56
+      width: 10377
+      height: 224
+    binding:
+    text:
+    style:
+      font:
+      foreground:
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: true
+      closeAtPageBreak: false
+      keepTogether: false
+      suppress: false
+    valueFormat:
+    include:
+      crystalSubreportName: SubReportToyotaBank.rpt
+      template: SubReportToyotaBank.docx
+      jinja: '{% include "SubReportToyotaBank.docx" %}'
+    extra:
+- name: DetailSection35
+  kind: Detail
+  height: 293
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Subreport19
+    type: SubreportObject
+    bounds:
+      left: 560
+      top: 60
+      width: 10164
+      height: 225
+    binding:
+    text:
+    style:
+      font:
+      foreground:
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: true
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+    include:
+      crystalSubreportName: SignatureDS.rpt
+      template: SignatureDS.docx
+      jinja: '{% include "SignatureDS.docx" %}'
+    extra:
+- name: DetailSection36
+  kind: Detail
+  height: 330
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: uni_ds
+    type: SubreportObject
+    bounds:
+      left: 56
+      top: 45
+      width: 10377
+      height: 285
+    binding:
+    text:
+    style:
+      font:
+      foreground:
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: true
+      closeAtPageBreak: false
+      keepTogether: false
+      suppress: false
+    valueFormat:
+    include:
+      crystalSubreportName: uni_ds.rpt
+      template: uni_ds.docx
+      jinja: '{% include "uni_ds.docx" %}'
+    extra:
+- name: Section33
+  kind: ReportFooter
+  height: 17
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects: []
+- name: PageFooterSection2
+  kind: PageFooter
+  height: 367
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: curNUMBEROFPOLICYEAN1281
+    type: FieldObject
+    bounds:
+      left: 0
+      top: 30
+      width: 3913
+      height: 310
+    binding:
+      kind: DatabaseFieldDefinition
+      name: '{RPT_INSURED_BENEFICIARY_5.curNUMBEROFPOLICYEAN128}'
+    text:
+    style:
+      font:
+        family: Microsoft Sans Serif
+        sizePt: 18
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: DefaultAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+      boolean:
+        outputType: TrueOrFalse
+      common:
+        suppressIfDuplicated: false
+        useSystemDefaults: true
+      date:
+        day: LeadingZeroNumericDay
+        month: LeadingZeroNumericMonth
+        year: ShortYear
+      dateTime:
+        separator: '  '
+      numeric:
+        currencySymbolFormat: NoSymbol
+        decimalPlaces: 2
+        useLeadingZero: false
+        negativeFormat: LeadingMinus
+        roundingFormat: RoundToHundredth
+      time:
+        amPmFormat: AMPMAfter
+        amString: ' AM'
+        hourFormat: NumericHour
+        hourMinuteSeparator: ':'
+        minuteFormat: NumericMinute
+        minuteSecondSeparator: ':'
+        pmString: ' PM'
+        secondFormat: NumericSecond
+        timeBase: On12Hour
+    include:
+    extra:
+dataDefinition:
+  formulas:
+  - name: noInvalid
+    expression: >+
+      if {RPT_AUTOPROPERTYFORIDUCV.NOINVALID}=1
+       then chr(196)+chr(224)
+       else chr(205)+chr(229)+chr(242)
+  - name: existsRent
+    expression: >-
+      if {RPT_INSURED_BENEFICIARY_5.USEAUTOFORRENT}=1
+       then chr(196)+chr(224)
+       else chr(205)+chr(229)+chr(242)
+  - name: dateBegin
+    expression: >+
+      //if {RPT_INSUREDOCUMENT_01x_P.dateBeginIsNull}=1
+
+      //then '"___"__________ 200__ г.'
+
+      //else {RPT_INSUREDOCUMENT_01x_P.dateBeginF}
+
+
+      if isNull({RPT_INSURED_BENEFICIARY_5.dateBeginF})
+
+      then '"____"__________ 200__ г.'
+
+      else {RPT_INSURED_BENEFICIARY_5.dateBeginF}
+  - name: dateEnd
+    expression: >+
+      if isNull({RPT_INSURED_BENEFICIARY_5.dateEndF})
+
+      then '"____"__________ 200__ г.'
+
+      else {RPT_INSURED_BENEFICIARY_5.dateEndF}
+  - name: currencyName
+    expression: >-
+      if {RPT_INSURED_BENEFICIARY_5.INDEXMAINS8}=0
+       then 'Рубль РФ'
+       else if {RPT_INSURED_BENEFICIARY_5.INDEXMAINS8}=1
+              then 'Доллар США'
+              else 'ЕВРО'
+  - name: blackMarkerText
+    expression: >-
+      if {RPT_INSURED_BENEFICIARY_5.blackMarker} = 1 then 'ЧЕРНЫЙ СПИСОК'
+
+      else if {RPT_INSURED_BENEFICIARY_5.blackMarker} = 2 then 'ПО УЧАСТНИКУ ДОГОВОРА НЕ ВСЕ ДАННЫЕ'
+           else ''
+  - name: 'beneficiaryAddressFlagForDown '
+    expression: >-
+      WhilePrintingRecords;
+
+      shared numberVar beneficiaryAddressFlagForDown;
+
+
+      beneficiaryAddressFlagForDown := {RPT_INSURED_BENEFICIARY_5.flag_beneficiary_address};
+  - name: 'beneficiary_bank_only_Down '
+    expression: >-
+      WhilePrintingRecords;
+
+      shared numberVar beneficiary_bank_only_Down;
+
+
+      beneficiary_bank_only_Down := {RPT_INSURED_BENEFICIARY_5.flag_risk_all_bank_only};
+  - name: Text_early_payment
+    expression: >-
+      if {RPT_INSURED_BENEFICIARY_5.flag_early_payment} = 1 then
+
+      'Условиями договора страхования предусмотрено досрочное внесение страховых взносов при подаче Заявления о событии, обладающем признаками страхового случая (в соответствии с п. 11.7.2 Правил страхования).'
+
+      else if {RPT_INSURED_BENEFICIARY_5.flag_early_payment} = 0 or  isnull({RPT_INSURED_BENEFICIARY_5.flag_early_payment}) then
+
+      'Условиями договора страхования предусмотрено досрочное внесение страховых взносов только при наступлении страхового случая по риску «ХИЩЕНИЕ/ УГОН» или по риску «УЩЕРБ» на условии «ПОЛНАЯ ГИБЕЛЬ» (в соответствии с п. 11.7.1).'
+  - name: Schifr
+    expression: >+
+      if Left({RPT_INSURED_BENEFICIARY_5.NUMBEROFPOLICY},3) = "301" then 1
+
+      else if Left({RPT_INSURED_BENEFICIARY_5.NUMBEROFPOLICY},3) = "303" then 1
+
+      else if Left({RPT_INSURED_BENEFICIARY_5.NUMBEROFPOLICY},3) = "304" then 1
+
+      else if Left({RPT_INSURED_BENEFICIARY_5.NUMBEROFPOLICY},3) = "310" then 1
+
+      else if Left({RPT_INSURED_BENEFICIARY_5.NUMBEROFPOLICY},3) = "314" then 1
+
+      else if Left({RPT_INSURED_BENEFICIARY_5.NUMBEROFPOLICY},3) = "315" then 1
+
+      else if Left({RPT_INSURED_BENEFICIARY_5.NUMBEROFPOLICY},3) = "319" then 1
+
+      else if Left({RPT_INSURED_BENEFICIARY_5.NUMBEROFPOLICY},3) = "320" then 1
+
+      else if Left({RPT_INSURED_BENEFICIARY_5.NUMBEROFPOLICY},3) = "325" then 1
+
+      else if Left({RPT_INSURED_BENEFICIARY_5.NUMBEROFPOLICY},3) = "329" then 1
+
+      else if Left({RPT_INSURED_BENEFICIARY_5.NUMBEROFPOLICY},3) = "330" then 1
+
+      else if Left({RPT_INSURED_BENEFICIARY_5.NUMBEROFPOLICY},3) = "331" then 1
+
+      else if Left({RPT_INSURED_BENEFICIARY_5.NUMBEROFPOLICY},3) = "332" then 1
+
+      else if Left({RPT_INSURED_BENEFICIARY_5.NUMBEROFPOLICY},3) = "333" then 1
+
+      else if Left({RPT_INSURED_BENEFICIARY_5.NUMBEROFPOLICY},3) = "334" then 1
+
+      else if Left({RPT_INSURED_BENEFICIARY_5.NUMBEROFPOLICY},3) = "361" then 1
+
+      else if Left({RPT_INSURED_BENEFICIARY_5.NUMBEROFPOLICY},3) = "363" then 1
+
+      else if Left({RPT_INSURED_BENEFICIARY_5.NUMBEROFPOLICY},3) = "364" then 1
+
+      else 0
+  - name: CreateRecordDate_Down
+    expression: "WhilePrintingRecords;\r\nshared dateVar CreateRecordDate_Down;\r\n\r\nCreateRecordDate_Down :=CDate({RPT_INSURED_BENEFICIARY_5.DATECREATERECORD}); "
+  - name: 2_Page
+    expression: >-
+      if ( length({@add_cond_bank_down})+length({@insuredSpecialText})  +{RPT_INSURED_BENEFICIARY_5.length_reject_text} > 600 )
+       // or (length({@beneficiaryTextFull}) > 2048 )
+      then true
+
+      else
+
+      false
+  - name: add_cond_bank_down
+    expression: >+
+      WhilePrintingRecords;
+
+      shared stringVar add_cond_bank_down;
+
+
+      if {RPT_INSURED_BENEFICIARY_5.TSisKredit} = 1 and
+          not isnull ({RPT_INSURED_BENEFICIARY_5.special_text} ) then
+             add_cond_bank_down :=   {RPT_INSURED_BENEFICIARY_5.special_text}
+  - name: insuredSpecialText
+    expression: >+
+      WhilePrintingRecords;
+
+      shared stringVar insuredDescriptionForUp;
+
+      shared stringVar insuredPassportForUp;
+
+
+      if Length(insuredDescriptionForUp) > 0 then insuredDescriptionForUp := 'Страхователь: ' + insuredDescriptionForUp;
+
+      if Length(insuredPassportForUp) > 0 then insuredPassportForUp := 'Паспорт: ' + insuredPassportForUp;
+  - name: Text_pravil
+    expression: >+
+      stringVar Res:="Правилах комплексного страхования транспортных средств";
+
+      if {@Len_rule_ins_text_viiew} = 1 then
+
+      dateVar DateRule :=  CDate({RPT_INSURED_BENEFICIARY_5.rule_ins_date_reg});
+
+
+      if {@Len_rule_ins_text_viiew} = 1 then
+
+      if DateRule <= Date(2012,7,27) then Res:="Правилах комплексного страхования транспортных средств"
+
+      else   Res:={RPT_INSURED_BENEFICIARY_5.rule_ins_edit};
+
+
+      if Instr(Res, "г.") = 0 then
+
+      Res:= Res + " г.";
+
+
+      Res;
+  - name: Len_rule_ins_text_viiew
+    expression: >+
+      if isnull({RPT_INSURED_BENEFICIARY_5.rule_ins_text_view}) then 0
+
+      else 1
+  - name: Text_pravil_r
+    expression: >+
+      stringVar Res:="Правилах комплексного страхования транспортных средств";
+
+      if {@Len_rule_ins_text_viiew} = 1 then
+
+      dateVar DateRule :=  CDate({RPT_INSURED_BENEFICIARY_5.rule_ins_date_reg});
+
+
+      if {@Len_rule_ins_text_viiew} = 1 then
+
+      if DateRule <= Date(2012,7,27) then Res:="Правилах комплексного страхования транспортных средств"
+
+      else   Res:={RPT_INSURED_BENEFICIARY_5.rule_ins_edit};
+
+
+      if Instr(Res, "Правила") > 0 then
+
+      Res:= Replace(Res, "Правила", "Правилах");
+
+
+      Res;
+  - name: dummy_str
+    expression: "''"
+  - name: Pravila_point_1
+    expression: '{@Text_pravil_r}+" г."'
+  - name: bank_alias
+    expression: '"BALTLZ"'
+  - name: Pravila_point_ds
+    expression: >-
+      stringVar Res:={@Text_pravil_r}+" г.";
+
+      Res:=Replace( Res, "Правилах", "Правил");
+  - name: Point_14_2
+    expression: >-
+      stringVar Res:="";
+
+
+      if {RPT_INSURED_BENEFICIARY_5.date_oform} >= Date(2024,12,20) then Res:="(Если предусмотрена договором страхования)"
+
+      else   Res:="";
+
+
+      Res;
+  - name: Shifr_doc
+    expression: >-
+      WhilePrintingRecords;
+
+      shared StringVar schifr;
+
+
+      schifr := left({RPT_INSURED_BENEFICIARY_5.NUMBEROFPOLICY},3);
+  parameters:
+  - name: '@currentInsureDocument'
+    parameterType: ''
+    allowMultipleValues: false
+  - name: '@imt40_toyota_bank'
+    parameterType: ''
+    allowMultipleValues: false
+  - name: '@currentInsuredObject_char'
+    parameterType: ''
+    allowMultipleValues: false
+  - name: '@currentInsuredObject_char'
+    parameterType: ''
+    allowMultipleValues: false
+  - name: '@currentInsuredObject_char'
+    parameterType: ''
+    allowMultipleValues: false
+  - name: '@currentInsuredObject_char'
+    parameterType: ''
+    allowMultipleValues: false
+  - name: '@currentInsuredObject_char'
+    parameterType: ''
+    allowMultipleValues: false
+  - name: '@bank_alias'
+    parameterType: ''
+    allowMultipleValues: false
+  - name: '@indexmaint42'
+    parameterType: ''
+    allowMultipleValues: false
+  - name: '@DateOform'
+    parameterType: ''
+    allowMultipleValues: false
+  - name: '@rules_vs'
+    parameterType: ''
+    allowMultipleValues: false
+  - name: '@currentInsuredObject_char'
+    parameterType: ''
+    allowMultipleValues: false
+  groups: []
+  sorts: []

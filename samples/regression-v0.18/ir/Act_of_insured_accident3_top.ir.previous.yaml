@@ -1,0 +1,209 @@
+header: []
+body:
+- kind: Table
+  tableType: AlignmentTable
+  sections:
+  - ReportHeaderSection2
+  - DetailSection4
+  - DetailSection3
+  - DetailSection2
+  objectNames:
+  - Text2
+  - Text3
+  - AGREEFIO1
+  - VALIDFIO1
+  - VALIDPOSITION1
+  - AGREEPOSITION1
+  - Picture2
+  - Picture1
+  - AGREEDATE1
+  - VALIDDATE1
+  - Text43
+  - Text44
+  xAnchors:
+  - 195
+  - 4948
+  - 10488
+  confidence: 0.93
+  evidence:
+  - stable-cross-section-column-bands
+  - cross-section-continuation
+  - cross-section-continuation
+  - cross-section-continuation
+- kind: Paragraph
+  tableType: None
+  sections:
+  - DetailSection14
+  objectNames:
+  - Text5
+  - Text4
+  xAnchors: []
+  confidence: 0
+  evidence: []
+- kind: Paragraph
+  tableType: None
+  sections:
+  - DetailSection1
+  objectNames:
+  - Text11
+  xAnchors: []
+  confidence: 0
+  evidence: []
+- kind: Paragraph
+  tableType: None
+  sections:
+  - DetailSection6
+  objectNames:
+  - PRFINISHACT1
+  - REGRESS1
+  xAnchors: []
+  confidence: 0
+  evidence: []
+- kind: Table
+  tableType: PhysicalTable
+  sections:
+  - DetailSection7
+  - DetailSection8
+  - DetailSection9
+  - DetailSection10
+  - DetailSection11
+  - DetailSection12
+  - DetailSection18
+  - DetailSection17
+  - DetailSection15
+  - DetailSection16
+  - DetailSection19
+  - DetailSection21
+  - DetailSection20
+  - DetailSection22
+  - DetailSection25
+  - DetailSection24
+  - DetailSection26
+  - DetailSection29
+  - DetailSection28
+  - DetailSection32
+  - DetailSection31
+  - DetailSection30
+  - DetailSection27
+  - DetailSection34
+  - DetailSection33
+  - DetailSection35
+  - DetailSection36
+  - DetailSection38
+  - DetailSection39
+  - DetailSection40
+  - DetailSection37
+  - DetailSection23
+  - DetailSection13
+  objectNames:
+  - Text6
+  - Text16
+  - insured1
+  - Text15
+  - numberofpolicy1
+  - Text17
+  - dateofbegin1
+  - dateofend1
+  - Text1
+  - Text18
+  - Text19
+  - currisk1
+  - Text20
+  - cursuminsured1
+  - valutasuminsured1
+  - valutasuminsured2
+  - TYPEDEDUCTIBLE1
+  - franshiza1
+  - Text21
+  - Text7
+  - Text33
+  - MARKA1
+  - Text34
+  - VINBOX1
+  - Text35
+  - TEXPASPORT1
+  - Text36
+  - driver1
+  - Text8
+  - Text37
+  - dateofaccident1
+  - Text38
+  - place1
+  - Text39
+  - typeofaccident1
+  - Text40
+  - NAMESOURCEACCIDENT1
+  - Text9
+  - Text14
+  - beneficiary1
+  - Text22
+  - datezayav1
+  - Text23
+  - DATEDOCUMENTFULL1
+  - Text10
+  - Text42
+  - Text26
+  - Text25
+  - Text41
+  - Text12
+  - Text24
+  - LOSSPTMDRUB1
+  - Text13
+  - Text27
+  - LOSSINSCOMP1
+  - Text28
+  - LOSSADDCOSTS1
+  - Text29
+  - LOSSCOURTCOSTS1
+  - Text30
+  - LOSSRETFRANZ1
+  - Text31
+  - LOSSRETUNPAID1
+  - Text32
+  - LOSSALL1
+  xAnchors:
+  - 165
+  - 3399
+  - 9996
+  confidence: 0.99
+  evidence:
+  - geometry-present-but-no-closed-grid-topology
+  - spanning-box-and-vertical-partitions
+  - row-boundary-from-horizontal-line
+  - cross-section-continuation
+  - cross-section-continuation
+  - one-or-two-isolated-lines
+  - cross-section-continuation
+  - cross-section-continuation
+  - cross-section-continuation
+  - cross-section-continuation
+  - cross-section-continuation
+  - cross-section-continuation
+  - cross-section-continuation
+  - cross-section-continuation
+  - cross-section-continuation
+  - cross-section-continuation
+  - cross-section-continuation
+  - cross-section-continuation
+  - cross-section-continuation
+  - cross-section-continuation
+  - cross-section-continuation
+  - cross-section-continuation
+  - cross-section-continuation
+  - cross-section-continuation
+  - cross-section-continuation
+  - cross-section-continuation
+  - cross-section-continuation
+  - cross-section-continuation
+  - cross-section-continuation
+  - cross-section-continuation
+  - cross-section-continuation
+  - cross-section-continuation
+  - cross-section-continuation
+  - cross-section-continuation
+  - cross-section-continuation
+  - cross-section-continuation
+footer: []
+warnings:
+- No effective PageHeader content; Word HeaderPart will not be created.
+- No effective PageFooter content; Word FooterPart will not be created.

@@ -1,0 +1,172 @@
+schemaVersion: 0.3
+source:
+  file: C:\Users\root\Desktop\subs\act\rpt\Act_of_insured_accident3.rpt
+  name: Act_of_insured_accident3
+  engine: Crystal Reports XI R2
+page:
+  paperSize: PaperA4
+  orientation: Portrait
+  contentWidth: 10205
+  contentHeight: 15704
+  marginLeft: 0
+  marginRight: 0
+  marginTop: 0
+  marginBottom: 0
+sections:
+- name: ReportHeaderSection1
+  kind: ReportHeader
+  height: 855
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Subreport1
+    type: SubreportObject
+    bounds:
+      left: 56
+      top: 0
+      width: 10080
+      height: 855
+    binding: 
+    text: 
+    style:
+      font: 
+      foreground: 
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: true
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include:
+      crystalSubreportName: top
+      template: top.docx
+      jinja: '{% include "top.docx" %}'
+    extra: 
+- name: PageHeaderSection7
+  kind: PageHeader
+  height: 0
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects: []
+- name: DetailSection1
+  kind: Detail
+  height: 0
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects: []
+- name: ReportFooterSection8
+  kind: ReportFooter
+  height: 308
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Subreport6
+    type: SubreportObject
+    bounds:
+      left: 56
+      top: 45
+      width: 10080
+      height: 263
+    binding: 
+    text: 
+    style:
+      font: 
+      foreground: 
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: true
+      closeAtPageBreak: true
+      keepTogether: false
+      suppress: false
+    valueFormat: 
+    include:
+      crystalSubreportName: PAYMENTS_COMPENSATION
+      template: PAYMENTS_COMPENSATION.docx
+      jinja: '{% include "PAYMENTS_COMPENSATION.docx" %}'
+    extra: 
+- name: PageFooterSection4
+  kind: PageFooter
+  height: 15
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects: []
+dataDefinition:
+  formulas: []
+  parameters: []
+  groups: []
+  sorts: []

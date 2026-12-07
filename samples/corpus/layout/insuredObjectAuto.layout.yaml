@@ -1,0 +1,98 @@
+sections:
+- name: ReportHeaderSection5
+  kind: ReportHeader
+  strategy: Paragraph
+  rows:
+  - top: 0
+    bottom: 760
+    objectNames:
+    - Box1
+    - Box4
+    - Line8
+    - Line1
+    - Line2
+  objectNames:
+  - Box1
+  - Box4
+  - Line8
+  - Line1
+  - Line2
+  warnings: []
+- name: ReportHeaderSection4
+  kind: ReportHeader
+  strategy: Paragraph
+  rows:
+  - top: 28
+    bottom: 196
+    objectNames:
+    - Text5
+    - FULLMARKA2
+    - Text3
+    - YEARMAKING2
+  objectNames:
+  - Text5
+  - FULLMARKA2
+  - Text3
+  - YEARMAKING2
+  warnings: []
+- name: ReportHeaderSection2
+  kind: ReportHeader
+  strategy: FallbackGrid
+  rows:
+  - top: 0
+    bottom: 0
+    objectNames:
+    - Line3
+  - top: 28
+    bottom: 196
+    objectNames:
+    - Text2
+    - VINROLLES2
+    - Text10
+    - COUNTRYNUMBER2
+  objectNames:
+  - Line3
+  - Text2
+  - VINROLLES2
+  - Text10
+  - COUNTRYNUMBER2
+  warnings:
+  - 'Complex coordinate layout: using table fallback.'
+- name: ReportHeaderSection3
+  kind: ReportHeader
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+- name: ReportHeaderSection1
+  kind: ReportHeader
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+- name: PageHeaderSection1
+  kind: PageHeader
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+- name: Section2
+  kind: Detail
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+- name: Section3
+  kind: ReportFooter
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+- name: PageFooterSection1
+  kind: PageFooter
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+warnings:
+- Static suppress=true is preserved in the template because conditional suppression formulas are not yet extracted.

@@ -1,0 +1,113 @@
+sections:
+- name: ReportHeaderSection3
+  kind: ReportHeader
+  strategy: Paragraph
+  rows:
+  - top: 17
+    bottom: 187
+    objectNames:
+    - Text22
+    - Text31
+  objectNames:
+  - Text22
+  - Text31
+  warnings: []
+- name: ReportHeaderSection4
+  kind: ReportHeader
+  strategy: Paragraph
+  rows:
+  - top: 17
+    bottom: 197
+    objectNames:
+    - insurerCaption1
+    - insuredCaption1
+  objectNames:
+  - insurerCaption1
+  - insuredCaption1
+  warnings: []
+- name: ReportHeaderSection2
+  kind: ReportHeader
+  strategy: Grid
+  rows:
+  - top: 119
+    bottom: 289
+    objectNames:
+    - insurerDepartment1
+    - insuredDepartment1
+  - top: 289
+    bottom: 289
+    objectNames:
+    - Line9
+    - Line1
+  objectNames:
+  - insurerDepartment1
+  - insuredDepartment1
+  - Line9
+  - Line1
+  warnings: []
+- name: ReportHeaderSection1
+  kind: ReportHeader
+  strategy: Grid
+  rows:
+  - top: 140
+    bottom: 346
+    objectNames:
+    - Text37
+    - Text28
+  - top: 346
+    bottom: 518
+    objectNames:
+    - Line4
+    - Text1
+    - Line5
+    - Text34
+    - Line6
+    - Line7
+  objectNames:
+  - Text37
+  - Text28
+  - Line4
+  - Text1
+  - Line5
+  - Text34
+  - Line6
+  - Line7
+  warnings: []
+- name: ReportHeaderSection6
+  kind: ReportHeader
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+- name: PageHeaderSection1
+  kind: PageHeader
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+- name: DetailSection1
+  kind: Detail
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+- name: ReportFooterSection3
+  kind: ReportFooter
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+- name: ReportFooterSection1
+  kind: ReportFooter
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+- name: PageFooterSection1
+  kind: PageFooter
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+warnings:
+- Static suppress=true is preserved in the template because conditional suppression formulas are not yet extracted.

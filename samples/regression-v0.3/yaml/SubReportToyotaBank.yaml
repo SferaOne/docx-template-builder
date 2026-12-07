@@ -1,0 +1,1483 @@
+schemaVersion: 0.3
+source:
+  file: C:\Users\root\Desktop\subs\SubReportToyotaBank.rpt
+  name: SubReportToyotaBank
+  engine: Crystal Reports XI R2
+page:
+  paperSize: PaperA4
+  orientation: Portrait
+  contentWidth: 11186
+  contentHeight: 16118
+  marginLeft: 0
+  marginRight: 0
+  marginTop: 0
+  marginBottom: 0
+sections:
+- name: ReportHeaderSection1
+  kind: ReportHeader
+  height: 930
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Text2
+    type: TextObject
+    bounds:
+      left: 150
+      top: 0
+      width: 10350
+      height: 870
+    binding: 
+    text: >+
+      ДОПОЛНИТЕЛЬНОЕ СОГЛАШЕНИЕ 
+
+      К ДОГОВОРУ СТРАХОВАНИЯ ({@Z_Polis})
+
+      № {RPT_ADDNUM_TOYOTA_BANK.NUMBEROFPOLICY} от {@DATECREATERECORD_str} г.
+
+    style:
+      font:
+        family: Times New Roman
+        sizePt: 12
+        bold: true
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: HorizontalCenterAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+- name: ReportHeaderSection2
+  kind: ReportHeader
+  height: 600
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects: []
+- name: PageHeaderSection1
+  kind: PageHeader
+  height: 600
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects: []
+- name: DetailSection1
+  kind: Detail
+  height: 389
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Text3
+    type: TextObject
+    bounds:
+      left: 150
+      top: 45
+      width: 1830
+      height: 300
+    binding: 
+    text: '{RPT_ADDNUM_TOYOTA_BANK.city}'
+    style:
+      font:
+        family: Times New Roman
+        sizePt: 9
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+  - name: Text4
+    type: TextObject
+    bounds:
+      left: 7845
+      top: 30
+      width: 2655
+      height: 315
+    binding: 
+    text: '{@DATECREATERECORD_str} г.'
+    style:
+      font:
+        family: Times New Roman
+        sizePt: 9
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: RightAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+- name: DetailSection21
+  kind: Detail
+  height: 900
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Text5
+    type: TextObject
+    bounds:
+      left: 150
+      top: 0
+      width: 10350
+      height: 896
+    binding: 
+    text: >
+      {@LongNameCompanyDown}, именуемое в дальнейшем «Страховщик», в лице {RPT_ADDNUM_TOYOTA_BANK.insurerDepartmentRod} {RPT_ADDNUM_TOYOTA_BANK.insurerFIOrod}, действующего на основании {RPT_ADDNUM_TOYOTA_BANK.insurerDocInfo}, с одной стороны, и {RPT_ADDNUM_TOYOTA_BANK.insuredCaption}, именуемый(ая) в дальнейшем «Страхователь», действующий(ая) от своего имени, с другой стороны, совместно именуемые стороны, заключили настоящее Дополнительное соглашение (далее «Дополнение») к Договору Страхования (далее  «Полис») о нижеследующем:
+    style:
+      font:
+        family: Times New Roman
+        sizePt: 9
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: Justified
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+- name: DetailSection22
+  kind: Detail
+  height: 1820
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Text6
+    type: TextObject
+    bounds:
+      left: 585
+      top: 75
+      width: 9915
+      height: 1745
+    binding: 
+    text: >+
+      Термины и определения, использованные в настоящем Дополнении, имеют следующие значения:
+
+      ·	под риском «{@X_U}» понимается утрата Транспортного средства в результате кражи, грабежа, разбоя, угона (в трактовке Уголовного Кодекса Российской Федерации), в соответствии с терминологией, применяемой в Правилах страхования Страховщика;
+
+      ·	под риском  «Ущерб» понимается риск повреждения, утраты/гибели/уничтожения Транспортного средства в результате дорожно-транспортного происшествия, пожара, противоправных действий третьих лиц, стихийных бедствий и иных событий, предусмотренных Правилами страхования, в соответствии с терминологией, применяемой в Правилах страхования Страховщика;
+
+    style:
+      font:
+        family: Times New Roman
+        sizePt: 9
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: Justified
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+  - name: Text7
+    type: TextObject
+    bounds:
+      left: 150
+      top: 45
+      width: 435
+      height: 285
+    binding: 
+    text: 1.
+    style:
+      font:
+        family: Times New Roman
+        sizePt: 9
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+- name: DetailSection23
+  kind: Detail
+  height: 985
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Text8
+    type: TextObject
+    bounds:
+      left: 585
+      top: 45
+      width: 9915
+      height: 935
+    binding: 
+    text: Выгодоприобретателем по рискам «{@X_U}» и «Ущерб» в случае полной конструктивной гибели (в соответствии с терминологией, применяемой в Правилах страхования выбранного Страховщика) Транспортного средства назначается {@Form_sobst} «Тойота Банк» в размере непогашенной задолженности Страхователя (Заемщика) перед {@Form_sobst}  «Тойота Банк» по Кредитному договору на дату фактического погашения, по остальным рискам - Страхователь.
+    style:
+      font:
+        family: Times New Roman
+        sizePt: 9
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: Justified
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+  - name: Text9
+    type: TextObject
+    bounds:
+      left: 150
+      top: 45
+      width: 435
+      height: 285
+    binding: 
+    text: 2.
+    style:
+      font:
+        family: Times New Roman
+        sizePt: 9
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+- name: DetailSection24
+  kind: Detail
+  height: 630
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Text10
+    type: TextObject
+    bounds:
+      left: 150
+      top: 45
+      width: 435
+      height: 285
+    binding: 
+    text: 3.
+    style:
+      font:
+        family: Times New Roman
+        sizePt: 9
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+  - name: Text20
+    type: TextObject
+    bounds:
+      left: 585
+      top: 75
+      width: 9915
+      height: 510
+    binding: 
+    text: >
+      Страховая сумма по риску «Ущерб» является неагрегатной, т.е. страховая сумма после выплаты страхового возмещения не изменяется независимо от числа страховых случаев, произошедших за весь срок действия Полиса.
+    style:
+      font:
+        family: Times New Roman
+        sizePt: 9
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: Justified
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+- name: DetailSection25
+  kind: Detail
+  height: 1810
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Text11
+    type: TextObject
+    bounds:
+      left: 150
+      top: 45
+      width: 435
+      height: 285
+    binding: 
+    text: 4.
+    style:
+      font:
+        family: Times New Roman
+        sizePt: 9
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+  - name: Text21
+    type: TextObject
+    bounds:
+      left: 585
+      top: 45
+      width: 9915
+      height: 1719
+    binding: 
+    text: >
+      Обязательство Страховщика по выплате страхового возмещения по риску «{@X_U}» распространяется на весь срок действия Полиса, при этом до регистрации Транспортного средства в государственных регистрирующих органах и/или до установки противоугонного устройства (если установка предусмотрена Полисом), Страховщик несет ответственность:
+
+      4.1. в течение 10 (Десяти) календарных дней с момента вступления Полиса в силу - в размере страховой суммы;
+
+      4.2. по истечении 10 (Десяти) календарных дней с момента вступления Полиса в силу и до момента регистрации Транспортного средства в государственных регистрирующих органах (установки требуемого противоугонного устройства, если установка предусмотрена Полисом) - в объеме не менее размера текущей задолженности Страхователя (Заемщика) по Кредитному договору.
+    style:
+      font:
+        family: Times New Roman
+        sizePt: 9
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: Justified
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+- name: DetailSection26
+  kind: Detail
+  height: 355
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Text12
+    type: TextObject
+    bounds:
+      left: 150
+      top: 30
+      width: 435
+      height: 285
+    binding: 
+    text: 5.
+    style:
+      font:
+        family: Times New Roman
+        sizePt: 9
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+  - name: Text22
+    type: TextObject
+    bounds:
+      left: 585
+      top: 30
+      width: 9915
+      height: 270
+    binding: 
+    text: >
+      Отсутствуют ограничения по месту и/или времени хранения Транспортного средства.
+    style:
+      font:
+        family: Times New Roman
+        sizePt: 9
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+- name: DetailSection27
+  kind: Detail
+  height: 385
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Text13
+    type: TextObject
+    bounds:
+      left: 150
+      top: 45
+      width: 435
+      height: 285
+    binding: 
+    text: 6.
+    style:
+      font:
+        family: Times New Roman
+        sizePt: 9
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+  - name: Text23
+    type: TextObject
+    bounds:
+      left: 585
+      top: 45
+      width: 9915
+      height: 270
+    binding: 
+    text: '{@punkt6}'
+    style:
+      font:
+        family: Times New Roman
+        sizePt: 9
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: true
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+- name: DetailSection28
+  kind: Detail
+  height: 924
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Text14
+    type: TextObject
+    bounds:
+      left: 150
+      top: 45
+      width: 435
+      height: 285
+    binding: 
+    text: 7.
+    style:
+      font:
+        family: Times New Roman
+        sizePt: 9
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+  - name: Text24
+    type: TextObject
+    bounds:
+      left: 585
+      top: 56
+      width: 9915
+      height: 868
+    binding: 
+    text: Страховое возмещение по риску «Ущерб» за исключением случая утраты/гибели/уничтожения Транспортного средства производится Страховщиком на основании счетов за фактически выполненный ремонт поврежденного Транспортного средства на одной из станций технического обслуживания автомобилей (в т.ч. официального дилера ) по направлению Страховщика{@punkt7}.
+    style:
+      font:
+        family: Times New Roman
+        sizePt: 9
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: true
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+- name: DetailSection29
+  kind: Detail
+  height: 565
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Text15
+    type: TextObject
+    bounds:
+      left: 150
+      top: 75
+      width: 435
+      height: 285
+    binding: 
+    text: 8.
+    style:
+      font:
+        family: Times New Roman
+        sizePt: 9
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+  - name: Text26
+    type: TextObject
+    bounds:
+      left: 585
+      top: 75
+      width: 9915
+      height: 480
+    binding: 
+    text: Настоящее Дополнение составлено в двух идентичных экземплярах, имеющих равную юридическую силу - по одному для каждой из Сторон.
+    style:
+      font:
+        family: Times New Roman
+        sizePt: 9
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: Justified
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+- name: DetailSection30
+  kind: Detail
+  height: 308
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Text16
+    type: TextObject
+    bounds:
+      left: 150
+      top: 75
+      width: 435
+      height: 233
+    binding: 
+    text: 9.
+    style:
+      font:
+        family: Times New Roman
+        sizePt: 9
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+  - name: Text27
+    type: TextObject
+    bounds:
+      left: 585
+      top: 75
+      width: 9915
+      height: 233
+    binding: 
+    text: >
+      Настоящее Дополнение является составной и неотъемлемой частью Полиса.
+    style:
+      font:
+        family: Times New Roman
+        sizePt: 9
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: Justified
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+- name: DetailSection31
+  kind: Detail
+  height: 308
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Text17
+    type: TextObject
+    bounds:
+      left: 150
+      top: 84
+      width: 435
+      height: 196
+    binding: 
+    text: 10.
+    style:
+      font:
+        family: Times New Roman
+        sizePt: 9
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+  - name: Text28
+    type: TextObject
+    bounds:
+      left: 585
+      top: 60
+      width: 9915
+      height: 248
+    binding: 
+    text: >
+      Настоящее Дополнение вступает в силу с даты подписания его Сторонами и действует в течение срока действия Полиса.
+    style:
+      font:
+        family: Times New Roman
+        sizePt: 9
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: Justified
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+- name: DetailSection32
+  kind: Detail
+  height: 360
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Text18
+    type: TextObject
+    bounds:
+      left: 150
+      top: 75
+      width: 435
+      height: 205
+    binding: 
+    text: 11.
+    style:
+      font:
+        family: Times New Roman
+        sizePt: 9
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+  - name: Text29
+    type: TextObject
+    bounds:
+      left: 585
+      top: 75
+      width: 9915
+      height: 233
+    binding: 
+    text: >
+      Положения настоящего Дополнения имеют преимущественную силу перед условиями Полиса.
+    style:
+      font:
+        family: Times New Roman
+        sizePt: 9
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: Justified
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+- name: ReportFooterSection1
+  kind: ReportFooter
+  height: 30
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: true
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects: []
+- name: PageFooterSection1
+  kind: PageFooter
+  height: 600
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects: []
+dataDefinition:
+  formulas:
+  - name: year
+    expression: year({RPT_ADDNUM_TOYOTA_BANK.DATECREATERECORD})
+  - name: DATECREATERECORD_str
+    expression: >-
+      //if isnull({RPT_ADDNUM_TOYOTA_BANK.DATECREATERECORD}) then ''
+
+      //else CSTR(CDATE({RPT_ADDNUM_TOYOTA_BANK.DATECREATERECORD}), 'dd.MM.yyyy')
+
+      WhilePrintingRecords;
+
+      shared StringVar DM_DATECREATERECORD;
+
+      // Читаем
+
+      DM_DATECREATERECORD;
+  - name: Z_Polis
+    expression: >-
+      if {RPT_ADDNUM_TOYOTA_BANK.DATECREATERECORD} >= CDate('01.06.2014')
+
+      then
+
+      'СТРАХОВОМУ ПОЛИС'
+
+      else
+
+      'ПОЛИС'
+  - name: X_U
+    expression: >-
+      if {RPT_ADDNUM_TOYOTA_BANK.DATECREATERECORD} >= CDate('01.06.2014')
+
+      then
+
+      'Хищение/Угон'
+
+      else
+
+      'Угон/Хищение'
+  - name: punkt7
+    expression: >-
+      if {RPT_ADDNUM_TOYOTA_BANK.DATECREATERECORD} >= CDate('01.06.2014')
+
+      then
+
+      ''
+
+      else
+
+      ', либо путем выплаты наличными денежными средствами по калькуляции с согласия  "+{@Form_sobst}+" «Тойота Банк»'
+  - name: punkt6
+    expression: >-
+      if {RPT_ADDNUM_TOYOTA_BANK.DATECREATERECORD} >= CDate('01.06.2014')
+
+      then
+        if {RPT_ADDNUM_TOYOTA_BANK.DATECREATERECORD} >= CDate('01.03.2016')
+        then 
+        'Франшиза по настоящему полису может быть в размере не превышающем 30 000 рублей (или 600 долларов США, соответственно, для Кредитных договоров в долларах США). Франшиза устанавливается безусловная, за исключением риска «Гражданская ответственность».'
+        else 'Договор страхования может устанавливать франшизу в размере, не превышающем 30 000 рублей (или 600 долларов США, соответственно, для Кредитных договоров в долларах США)'
+      else
+
+      'Франшиза по настоящему Полису не устанавливается, за исключением риска «Гражданская ответственность».'
+  - name: Form_sobst
+    expression: >-
+      if {RPT_ADDNUM_TOYOTA_BANK.DATECREATERECORD} >= CDate('05.08.2015')
+
+      then
+
+      'АО'
+
+      else 
+
+      'ЗАО'
+  - name: LongNameCompanyDown
+    expression: >+
+      WhilePrintingRecords;
+
+      shared StringVar LongNameCompany_Down;
+
+      // Читаем
+
+      LongNameCompany_Down;
+  parameters:
+  - name: '@currentInsureDocument'
+    parameterType: ''
+    allowMultipleValues: false
+  - name: '@imt40_toyota_bank'
+    parameterType: ''
+    allowMultipleValues: false
+  groups: []
+  sorts: []

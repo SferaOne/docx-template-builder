@@ -1,0 +1,1536 @@
+schemaVersion: 0.3
+source:
+  file: C:\Users\root\Desktop\subs\policy\rpt\SignatureDS_Merc.rpt
+  name: SignatureDS_Merc
+  engine: Crystal Reports XI R2
+page:
+  paperSize: PaperA4
+  orientation: Portrait
+  contentWidth: 11186
+  contentHeight: 16118
+  marginLeft: 0
+  marginRight: 0
+  marginTop: 0
+  marginBottom: 0
+sections:
+- name: ReportHeaderSection3
+  kind: ReportHeader
+  height: 238
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Text31
+    type: TextObject
+    bounds:
+      left: 4984
+      top: 17
+      width: 1764
+      height: 204
+    binding: 
+    text: 'Страхователь: '
+    style:
+      font:
+        family: Arial
+        sizePt: 9
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+  - name: Text22
+    type: TextObject
+    bounds:
+      left: 0
+      top: 17
+      width: 1215
+      height: 204
+    binding: 
+    text: 'Страховщик: '
+    style:
+      font:
+        family: Arial
+        sizePt: 9
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+- name: ReportHeaderSection4
+  kind: ReportHeader
+  height: 320
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: insurerCaption1
+    type: FieldObject
+    bounds:
+      left: 0
+      top: 17
+      width: 4232
+      height: 204
+    binding:
+      kind: DatabaseFieldDefinition
+      name: '{RPT_SING_DOCUMENT_3.insurerCaption}'
+    text: 
+    style:
+      font:
+        family: Arial
+        sizePt: 9
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: DefaultAlign
+    behavior:
+      canGrow: true
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+      boolean:
+        outputType: TrueOrFalse
+      common:
+        suppressIfDuplicated: false
+        useSystemDefaults: true
+      date:
+        day: LeadingZeroNumericDay
+        month: LeadingZeroNumericMonth
+        year: ShortYear
+      dateTime:
+        separator: '  '
+      numeric:
+        currencySymbolFormat: NoSymbol
+        decimalPlaces: 2
+        useLeadingZero: false
+        negativeFormat: LeadingMinus
+        roundingFormat: RoundToHundredth
+      time:
+        amPmFormat: AMPMAfter
+        amString: ' AM'
+        hourFormat: NumericHour
+        hourMinuteSeparator: ':'
+        minuteFormat: NumericMinute
+        minuteSecondSeparator: ':'
+        pmString: ' PM'
+        secondFormat: NumericSecond
+        timeBase: On12Hour
+    include: 
+    extra: 
+  - name: insuredCaption1
+    type: FieldObject
+    bounds:
+      left: 4984
+      top: 17
+      width: 4843
+      height: 204
+    binding:
+      kind: DatabaseFieldDefinition
+      name: '{RPT_SING_DOCUMENT_3.insuredCaption}'
+    text: 
+    style:
+      font:
+        family: Arial
+        sizePt: 9
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: true
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+      boolean:
+        outputType: TrueOrFalse
+      common:
+        suppressIfDuplicated: false
+        useSystemDefaults: true
+      date:
+        day: LeadingZeroNumericDay
+        month: LeadingZeroNumericMonth
+        year: ShortYear
+      dateTime:
+        separator: '  '
+      numeric:
+        currencySymbolFormat: NoSymbol
+        decimalPlaces: 2
+        useLeadingZero: false
+        negativeFormat: LeadingMinus
+        roundingFormat: RoundToHundredth
+      time:
+        amPmFormat: AMPMAfter
+        amString: ' AM'
+        hourFormat: NumericHour
+        hourMinuteSeparator: ':'
+        minuteFormat: NumericMinute
+        minuteSecondSeparator: ':'
+        pmString: ' PM'
+        secondFormat: NumericSecond
+        timeBase: On12Hour
+    include: 
+    extra: 
+- name: ReportHeaderSection7
+  kind: ReportHeader
+  height: 260
+  behavior:
+    keepTogether: false
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: true
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: PictureFaxmile1
+    type: FieldObject
+    bounds:
+      left: 5471
+      top: 28
+      width: 2554
+      height: 221
+    binding:
+      kind: FormulaFieldDefinition
+      name: '{@Picture_Faxmile}'
+    text: 
+    style:
+      font:
+        family: Arial
+        sizePt: 10
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: DefaultAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: false
+      keepTogether: false
+      suppress: true
+    valueFormat:
+      boolean:
+        outputType: TrueOrFalse
+      common:
+        suppressIfDuplicated: false
+        useSystemDefaults: true
+      date:
+        day: LeadingZeroNumericDay
+        month: LeadingZeroNumericMonth
+        year: ShortYear
+      dateTime:
+        separator: '  '
+      numeric:
+        currencySymbolFormat: NoSymbol
+        decimalPlaces: 2
+        useLeadingZero: false
+        negativeFormat: LeadingMinus
+        roundingFormat: RoundToHundredth
+      time:
+        amPmFormat: AMPMAfter
+        amString: ' AM'
+        hourFormat: NumericHour
+        hourMinuteSeparator: ':'
+        minuteFormat: NumericMinute
+        minuteSecondSeparator: ':'
+        pmString: ' PM'
+        secondFormat: NumericSecond
+        timeBase: On12Hour
+    include: 
+    extra: 
+  - name: NumLogo1
+    type: FieldObject
+    bounds:
+      left: 3623
+      top: 28
+      width: 950
+      height: 221
+    binding:
+      kind: FormulaFieldDefinition
+      name: '{@Num_Logo}'
+    text: 
+    style:
+      font:
+        family: Arial
+        sizePt: 10
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: DefaultAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: false
+      keepTogether: false
+      suppress: true
+    valueFormat:
+      boolean:
+        outputType: TrueOrFalse
+      common:
+        suppressIfDuplicated: false
+        useSystemDefaults: true
+      date:
+        day: LeadingZeroNumericDay
+        month: LeadingZeroNumericMonth
+        year: ShortYear
+      dateTime:
+        separator: '  '
+      numeric:
+        currencySymbolFormat: NoSymbol
+        decimalPlaces: 2
+        useLeadingZero: true
+        negativeFormat: LeadingMinus
+        roundingFormat: RoundToHundredth
+      time:
+        amPmFormat: AMPMAfter
+        amString: ' AM'
+        hourFormat: NumericHour
+        hourMinuteSeparator: ':'
+        minuteFormat: NumericMinute
+        minuteSecondSeparator: ':'
+        pmString: ' PM'
+        secondFormat: NumericSecond
+        timeBase: On12Hour
+    include: 
+    extra: 
+  - name: FaxmileRegionSing1
+    type: FieldObject
+    bounds:
+      left: 711
+      top: 0
+      width: 2554
+      height: 221
+    binding:
+      kind: FormulaFieldDefinition
+      name: '{@Faxmile_Region_Sing}'
+    text: 
+    style:
+      font:
+        family: Arial
+        sizePt: 10
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: DefaultAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: false
+      keepTogether: false
+      suppress: true
+    valueFormat:
+      boolean:
+        outputType: TrueOrFalse
+      common:
+        suppressIfDuplicated: false
+        useSystemDefaults: true
+      date:
+        day: LeadingZeroNumericDay
+        month: LeadingZeroNumericMonth
+        year: ShortYear
+      dateTime:
+        separator: '  '
+      numeric:
+        currencySymbolFormat: NoSymbol
+        decimalPlaces: 2
+        useLeadingZero: false
+        negativeFormat: LeadingMinus
+        roundingFormat: RoundToHundredth
+      time:
+        amPmFormat: AMPMAfter
+        amString: ' AM'
+        hourFormat: NumericHour
+        hourMinuteSeparator: ':'
+        minuteFormat: NumericMinute
+        minuteSecondSeparator: ':'
+        pmString: ' PM'
+        secondFormat: NumericSecond
+        timeBase: On12Hour
+    include: 
+    extra: 
+- name: ReportHeaderSection8
+  kind: ReportHeader
+  height: 1944
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Text2
+    type: TextObject
+    bounds:
+      left: 4984
+      top: 0
+      width: 4843
+      height: 1904
+    binding: 
+    text: >-
+      {@insured_info}
+
+      {RPT_SING_DOCUMENT_3.insuredAddressFull}
+    style:
+      font:
+        family: Arial
+        sizePt: 9
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+  - name: Text3
+    type: TextObject
+    bounds:
+      left: 0
+      top: 17
+      width: 4770
+      height: 1887
+    binding: 
+    text: >-
+      Адрес местонахождения:
+
+      196084 Санкт-Петербург, 
+
+      Московский пр., д.79 а, лит. А
+
+      Почтовый адрес:
+
+      196084 Санкт-Петербург,
+
+      Московский пр., д.79 а, лит. А
+
+      {RPT_SING_DOCUMENT_3.insurerBank}
+
+      {RPT_SING_DOCUMENT_3.insurerRekvizitAdd}
+
+      {RPT_SING_DOCUMENT_3.insurer_Phone}
+    style:
+      font:
+        family: Arial
+        sizePt: 9
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: true
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+- name: ReportHeaderSection9
+  kind: ReportHeader
+  height: 299
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: true
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Line9
+    type: LineObject
+    bounds:
+      left: 0
+      top: 289
+      width: 4770
+      height: 0
+    binding: 
+    text: 
+    style:
+      font: 
+      foreground: 
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: SingleLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: DefaultAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra:
+      LineStyle: SingleLine
+      LineThickness: 10
+  - name: insurerDepartment1
+    type: FieldObject
+    bounds:
+      left: 0
+      top: 25
+      width: 4770
+      height: 245
+    binding:
+      kind: DatabaseFieldDefinition
+      name: '{RPT_SING_DOCUMENT_3.insurerDepartment}'
+    text: 
+    style:
+      font:
+        family: Times New Roman
+        sizePt: 10
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: HorizontalCenterAlign
+    behavior:
+      canGrow: true
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+      boolean:
+        outputType: TrueOrFalse
+      common:
+        suppressIfDuplicated: false
+        useSystemDefaults: true
+      date:
+        day: LeadingZeroNumericDay
+        month: LeadingZeroNumericMonth
+        year: ShortYear
+      dateTime:
+        separator: '  '
+      numeric:
+        currencySymbolFormat: NoSymbol
+        decimalPlaces: 2
+        useLeadingZero: false
+        negativeFormat: LeadingMinus
+        roundingFormat: RoundToHundredth
+      time:
+        amPmFormat: AMPMAfter
+        amString: ' AM'
+        hourFormat: NumericHour
+        hourMinuteSeparator: ':'
+        minuteFormat: NumericMinute
+        minuteSecondSeparator: ':'
+        pmString: ' PM'
+        secondFormat: NumericSecond
+        timeBase: On12Hour
+    include: 
+    extra: 
+- name: ReportHeaderSection2
+  kind: ReportHeader
+  height: 10
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects: []
+- name: ReportHeaderSection6
+  kind: ReportHeader
+  height: 247
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: true
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: insurerDocInfo1
+    type: FieldObject
+    bounds:
+      left: 0
+      top: 30
+      width: 4770
+      height: 189
+    binding:
+      kind: DatabaseFieldDefinition
+      name: '{RPT_SING_DOCUMENT_3.insurerDocInfo}'
+    text: 
+    style:
+      font:
+        family: Times New Roman
+        sizePt: 10
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: HorizontalCenterAlign
+    behavior:
+      canGrow: true
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+      boolean:
+        outputType: TrueOrFalse
+      common:
+        suppressIfDuplicated: false
+        useSystemDefaults: true
+      date:
+        day: LeadingZeroNumericDay
+        month: LeadingZeroNumericMonth
+        year: ShortYear
+      dateTime:
+        separator: '  '
+      numeric:
+        currencySymbolFormat: NoSymbol
+        decimalPlaces: 2
+        useLeadingZero: false
+        negativeFormat: LeadingMinus
+        roundingFormat: RoundToHundredth
+      time:
+        amPmFormat: AMPMAfter
+        amString: ' AM'
+        hourFormat: NumericHour
+        hourMinuteSeparator: ':'
+        minuteFormat: NumericMinute
+        minuteSecondSeparator: ':'
+        pmString: ' PM'
+        secondFormat: NumericSecond
+        timeBase: On12Hour
+    include: 
+    extra: 
+- name: ReportHeaderSection1
+  kind: ReportHeader
+  height: 540
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Text34
+    type: TextObject
+    bounds:
+      left: 4984
+      top: 315
+      width: 1596
+      height: 195
+    binding: 
+    text: подпись
+    style:
+      font:
+        family: Arial
+        sizePt: 9
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: HorizontalCenterAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+  - name: Line4
+    type: LineObject
+    bounds:
+      left: 0
+      top: 271
+      width: 1680
+      height: 0
+    binding: 
+    text: 
+    style:
+      font: 
+      foreground: 
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: SingleLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: DefaultAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra:
+      LineStyle: SingleLine
+      LineThickness: 10
+  - name: Line5
+    type: LineObject
+    bounds:
+      left: 1820
+      top: 271
+      width: 2950
+      height: 0
+    binding: 
+    text: 
+    style:
+      font: 
+      foreground: 
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: SingleLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: DefaultAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra:
+      LineStyle: SingleLine
+      LineThickness: 10
+  - name: Line6
+    type: LineObject
+    bounds:
+      left: 4984
+      top: 271
+      width: 1596
+      height: 0
+    binding: 
+    text: 
+    style:
+      font: 
+      foreground: 
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: SingleLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: DefaultAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra:
+      LineStyle: SingleLine
+      LineThickness: 10
+  - name: Line7
+    type: LineObject
+    bounds:
+      left: 6748
+      top: 271
+      width: 3080
+      height: 0
+    binding: 
+    text: 
+    style:
+      font: 
+      foreground: 
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: SingleLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: DefaultAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra:
+      LineStyle: SingleLine
+      LineThickness: 10
+  - name: Text1
+    type: TextObject
+    bounds:
+      left: 0
+      top: 315
+      width: 1680
+      height: 210
+    binding: 
+    text: подпись
+    style:
+      font:
+        family: Arial
+        sizePt: 9
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: HorizontalCenterAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+  - name: Text28
+    type: TextObject
+    bounds:
+      left: 6748
+      top: 60
+      width: 3080
+      height: 225
+    binding: 
+    text: ' ({RPT_SING_DOCUMENT_3.insuredFIO})'
+    style:
+      font:
+        family: Arial
+        sizePt: 9
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: HorizontalCenterAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+  - name: Text37
+    type: TextObject
+    bounds:
+      left: 1820
+      top: 60
+      width: 2950
+      height: 225
+    binding: 
+    text: ({RPT_SING_DOCUMENT_3.insurerFIO})
+    style:
+      font:
+        family: Arial
+        sizePt: 9
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: HorizontalCenterAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+- name: ReportHeaderSection5
+  kind: ReportHeader
+  height: 2834
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: FAXMILE_dinamic
+    type: PictureObject
+    bounds:
+      left: 1590
+      top: 28
+      width: 2820
+      height: 2806
+    binding: 
+    text: 
+    style:
+      font: 
+      foreground: 
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: DefaultAlign
+    behavior:
+      canGrow: true
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+  - name: Text4
+    type: TextObject
+    bounds:
+      left: 0
+      top: 0
+      width: 4564
+      height: 1904
+    binding: 
+    text: '{@Faxmile_Region_Sing}'
+    style:
+      font:
+        family: Arial
+        sizePt: 7
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: true
+      closeAtPageBreak: false
+      keepTogether: false
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+  - name: Line2
+    type: LineObject
+    bounds:
+      left: 6748
+      top: 308
+      width: 3080
+      height: 0
+    binding: 
+    text: 
+    style:
+      font: 
+      foreground: 
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: SingleLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: DefaultAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra:
+      LineStyle: SingleLine
+      LineThickness: 10
+  - name: Line1
+    type: LineObject
+    bounds:
+      left: 4984
+      top: 308
+      width: 1596
+      height: 0
+    binding: 
+    text: 
+    style:
+      font: 
+      foreground: 
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: SingleLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: DefaultAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra:
+      LineStyle: SingleLine
+      LineThickness: 10
+  - name: Text5
+    type: TextObject
+    bounds:
+      left: 6748
+      top: 56
+      width: 3080
+      height: 225
+    binding: 
+    text: ' ({RPT_SING_DOCUMENT_3.insuredFIO})'
+    style:
+      font:
+        family: Arial
+        sizePt: 9
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: HorizontalCenterAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+  - name: Text6
+    type: TextObject
+    bounds:
+      left: 4984
+      top: 336
+      width: 1596
+      height: 195
+    binding: 
+    text: подпись
+    style:
+      font:
+        family: Arial
+        sizePt: 9
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: HorizontalCenterAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+- name: PageHeaderSection1
+  kind: PageHeader
+  height: 600
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects: []
+- name: DetailSection1
+  kind: Detail
+  height: 10
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects: []
+- name: ReportFooterSection2
+  kind: ReportFooter
+  height: 0
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects: []
+- name: ReportFooterSection1
+  kind: ReportFooter
+  height: 0
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects: []
+- name: ReportFooterSection3
+  kind: ReportFooter
+  height: 0
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects: []
+- name: PageFooterSection1
+  kind: PageFooter
+  height: 600
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects: []
+dataDefinition:
+  formulas:
+  - name: insured_info
+    expression: "stringVar ur_face  := '' ;\r\nstringVar fiz_face  := '' ;\r\n// Информация о физ. лице\r\nfiz_face  := if isnull({RPT_SING_DOCUMENT_3.insuredPassportData}) then ''\r\n             else {RPT_SING_DOCUMENT_3.insuredPassportData}+' г.';\r\n\r\n// Информация о юр. лице\r\nur_face  := 'р/с'+\r\nif isnull({RPT_SING_DOCUMENT_3.insuredRASCHSHET}) then ''\r\nelse {RPT_SING_DOCUMENT_3.insuredRASCHSHET};\r\n\r\nur_face:= ur_face+chr(13)+'к/с'+\r\nif isnull({RPT_SING_DOCUMENT_3.insuredKORSHET}) then ''\r\nelse {RPT_SING_DOCUMENT_3.insuredKORSHET};\r\n \r\nur_face:= ur_face+chr(13)+\r\nif isnull({RPT_SING_DOCUMENT_3.insuredBankName}) then ''\r\nelse {RPT_SING_DOCUMENT_3.insuredBankName}; \r\n\r\nur_face:= ur_face+chr(13)+ 'КПП '+\r\nif isnull({RPT_SING_DOCUMENT_3.insured_KPP}) then ''\r\nelse {RPT_SING_DOCUMENT_3.insured_KPP};\r\n \r\nur_face:= ur_face+','+if isnull({RPT_SING_DOCUMENT_3.insuredOGRN}) then '' else ' ОГРН '+{RPT_SING_DOCUMENT_3.insuredOGRN};\r\nur_face:= ur_face+', БИК ' +if isnull({RPT_SING_DOCUMENT_3.insuredBIK}) then '' else {RPT_SING_DOCUMENT_3.insuredBIK};\r\n\r\nif {RPT_SING_DOCUMENT_3.insuredType} = 2 // физ. лицо\r\nthen\r\nfiz_face\r\nelse ur_face"
+  - name: Picture_Faxmile
+    expression: >+
+      WhilePrintingRecords;
+
+      shared StringVar PictureFaxmileDown;
+
+      // Читаем
+
+      PictureFaxmileDown;
+  - name: Num_Logo
+    expression: >+
+      WhilePrintingRecords;
+
+      shared NumberVar Num_Logo_Down;
+
+
+      Num_Logo_Down;
+  - name: Faxmile_Region_Sing
+    expression: >+
+      WhilePrintingRecords;
+
+      shared StringVar Faxmile_Region_SingDown;
+
+      // Читаем
+
+      Faxmile_Region_SingDown;
+  parameters:
+  - name: '@typeSing'
+    parameterType: ''
+    allowMultipleValues: false
+  - name: '@currentInsureDocument'
+    parameterType: ''
+    allowMultipleValues: false
+  - name: '@TypeDateUse'
+    parameterType: ''
+    allowMultipleValues: false
+  groups: []
+  sorts: []

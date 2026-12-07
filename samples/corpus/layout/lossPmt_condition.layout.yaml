@@ -1,0 +1,91 @@
+sections:
+- name: Section6
+  kind: ReportHeader
+  strategy: Paragraph
+  rows:
+  - top: 7
+    bottom: 196
+    objectNames:
+    - Text4
+    - Text2
+  objectNames:
+  - Text4
+  - Text2
+  warnings: []
+- name: ReportHeaderSection2
+  kind: ReportHeader
+  strategy: Paragraph
+  rows:
+  - top: 56
+    bottom: 224
+    objectNames:
+    - Text8
+    - PMTDBASECALCINSURERL1
+    - Text9
+    - REPAIRESTOABYASSIGMENTIL1
+  objectNames:
+  - Text8
+  - PMTDBASECALCINSURERL1
+  - Text9
+  - REPAIRESTOABYASSIGMENTIL1
+  warnings: []
+- name: Section8
+  kind: ReportHeader
+  strategy: Paragraph
+  rows:
+  - top: 56
+    bottom: 224
+    objectNames:
+    - Text7
+    - REPAIRESTOAOFDEALERBYIL1
+    - Text11
+    - REPAIRESTOABYSELECTL1
+  objectNames:
+  - Text7
+  - REPAIRESTOAOFDEALERBYIL1
+  - Text11
+  - REPAIRESTOABYSELECTL1
+  warnings: []
+- name: ReportHeaderSection1
+  kind: ReportHeader
+  strategy: Paragraph
+  rows:
+  - top: 0
+    bottom: 255
+    objectNames:
+    - Text5
+  objectNames:
+  - Text5
+  warnings: []
+- name: PageHeaderSection1
+  kind: PageHeader
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+- name: Section5
+  kind: Detail
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+- name: Section7
+  kind: ReportFooter
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+- name: ReportFooterSection1
+  kind: ReportFooter
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+- name: PageFooterSection1
+  kind: PageFooter
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+warnings:
+- Static suppress=true is preserved in the template because conditional suppression formulas are not yet extracted.

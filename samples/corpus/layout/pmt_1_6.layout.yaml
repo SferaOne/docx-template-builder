@@ -1,0 +1,85 @@
+sections:
+- name: Section1
+  kind: ReportHeader
+  strategy: Grid
+  rows:
+  - top: 56
+    bottom: 300
+    objectNames:
+    - Text1
+    - datePay1str1
+    - datePay2str1
+    - datePay3str1
+    - datePay4str1
+    - datePay5str1
+    - datePay6str1
+  - top: 300
+    bottom: 467
+    objectNames:
+    - Text2
+    - sumPay11
+    - sumPay21
+    - sumPay31
+    - sumPay41
+    - sumPay51
+    - sumPay61
+  objectNames:
+  - Text1
+  - datePay1str1
+  - datePay2str1
+  - datePay3str1
+  - datePay4str1
+  - datePay5str1
+  - datePay6str1
+  - Text2
+  - sumPay11
+  - sumPay21
+  - sumPay31
+  - sumPay41
+  - sumPay51
+  - sumPay61
+  warnings: []
+- name: ReportHeaderSection1
+  kind: ReportHeader
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+- name: PageHeaderSection1
+  kind: PageHeader
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+- name: Section3
+  kind: Detail
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+- name: Section4
+  kind: ReportFooter
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+- name: ReportFooterSection1
+  kind: ReportFooter
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+- name: ReportFooterSection2
+  kind: ReportFooter
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+- name: PageFooterSection1
+  kind: PageFooter
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+warnings:
+- Static suppress=true is preserved in the template because conditional suppression formulas are not yet extracted.

@@ -1,0 +1,883 @@
+sections:
+- name: ReportHeaderSection7
+  kind: ReportHeader
+  strategy: Paragraph
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 495
+    bottom: 786
+    objectNames:
+    - Text25
+  objectNames:
+  - Text25
+  decorationObjects: []
+  warnings: []
+- name: Section31
+  kind: PageHeader
+  strategy: Include
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 0
+    bottom: 308
+    objectNames:
+    - Subreport11
+  objectNames:
+  - Subreport11
+  decorationObjects: []
+  warnings: []
+- name: PageHeaderSection1
+  kind: PageHeader
+  strategy: Paragraph
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 630
+    bottom: 851
+    objectNames:
+    - Shifrdoc1
+  - top: 1110
+    bottom: 1401
+    objectNames:
+    - Text23
+  objectNames:
+  - Shifrdoc1
+  - Text23
+  decorationObjects: []
+  warnings: []
+- name: DetailSection31
+  kind: Detail
+  strategy: Paragraph
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 60
+    bottom: 351
+    objectNames:
+    - Text4
+  objectNames:
+  - Text4
+  decorationObjects: []
+  warnings: []
+- name: DetailSection30
+  kind: Detail
+  strategy: Paragraph
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 90
+    bottom: 457
+    objectNames:
+    - Text20
+  objectNames:
+  - Text20
+  decorationObjects: []
+  warnings: []
+- name: DetailSection29
+  kind: Detail
+  strategy: Paragraph
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 30
+    bottom: 522
+    objectNames:
+    - Text9
+  objectNames:
+  - Text9
+  decorationObjects: []
+  warnings: []
+- name: DetailSection24
+  kind: Detail
+  strategy: Include
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 15
+    bottom: 183
+    objectNames:
+    - Subreport2
+  objectNames:
+  - Subreport2
+  decorationObjects: []
+  warnings: []
+- name: DetailSection28
+  kind: Detail
+  strategy: Paragraph
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 15
+    bottom: 200
+    objectNames:
+    - beneficiaryAddressFlagForDown1
+    - beneficiarybankonlyDown1
+    - CreateRecordDateDown1
+    - Textpravilr1
+  objectNames:
+  - Textpravilr1
+  - beneficiaryAddressFlagForDown1
+  - beneficiarybankonlyDown1
+  - CreateRecordDateDown1
+  decorationObjects: []
+  warnings: []
+- name: DetailSection25
+  kind: Detail
+  strategy: Include
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 15
+    bottom: 203
+    objectNames:
+    - Subreport4
+  objectNames:
+  - Subreport4
+  decorationObjects: []
+  warnings: []
+- name: DetailSection26
+  kind: Detail
+  strategy: Paragraph
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 30
+    bottom: 198
+    objectNames:
+    - Text55
+    - Text54
+    - currencyName1
+  objectNames:
+  - Text55
+  - Text54
+  - currencyName1
+  decorationObjects: []
+  warnings: []
+- name: DetailSection27
+  kind: Detail
+  strategy: Paragraph
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 30
+    bottom: 198
+    objectNames:
+    - Text57
+    - Text56
+  objectNames:
+  - Text57
+  - Text56
+  decorationObjects: []
+  warnings: []
+- name: DetailSection18
+  kind: Detail
+  strategy: Include
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 0
+    bottom: 308
+    objectNames:
+    - Subreport5
+  objectNames:
+  - Subreport5
+  decorationObjects: []
+  warnings: []
+- name: DetailSection22
+  kind: Detail
+  strategy: Paragraph
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 30
+    bottom: 198
+    objectNames:
+    - Text2
+    - Subreport6
+  objectNames:
+  - Text2
+  - Subreport6
+  decorationObjects: []
+  warnings: []
+- name: DetailSection23
+  kind: Detail
+  strategy: Paragraph
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 30
+    bottom: 211
+    objectNames:
+    - Text58
+    - Text59
+  objectNames:
+  - Text58
+  - Text59
+  decorationObjects: []
+  warnings: []
+- name: DetailSection32
+  kind: Detail
+  strategy: Include
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 30
+    bottom: 338
+    objectNames:
+    - Subreport12
+  objectNames:
+  - Subreport12
+  decorationObjects: []
+  warnings: []
+- name: DetailSection19
+  kind: Detail
+  strategy: Include
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 15
+    bottom: 169
+    objectNames:
+    - Subreport3
+  objectNames:
+  - Subreport3
+  decorationObjects: []
+  warnings: []
+- name: DetailSection20
+  kind: Detail
+  strategy: Paragraph
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 30
+    bottom: 198
+    objectNames:
+    - Text60
+    - Text61
+  objectNames:
+  - Text60
+  - Text61
+  decorationObjects: []
+  warnings: []
+- name: DetailSection21
+  kind: Detail
+  strategy: Include
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 0
+    bottom: 280
+    objectNames:
+    - Subreport8
+  objectNames:
+  - Subreport8
+  decorationObjects: []
+  warnings: []
+- name: DetailSection15
+  kind: Detail
+  strategy: Include
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 0
+    bottom: 335
+    objectNames:
+    - Subreport10
+  objectNames:
+  - Subreport10
+  decorationObjects: []
+  warnings: []
+- name: DetailSection17
+  kind: Detail
+  strategy: Grid
+  geometryRole: None
+  confidence: 0.65
+  xAnchors: []
+  yAnchors: []
+  evidence:
+  - grid-from-repeated-content-columns
+  rows:
+  - top: 45
+    bottom: 213
+    objectNames:
+    - Text36
+    - Text31
+    - Text33
+    - Text5
+    - dateBeginF1
+  - top: 240
+    bottom: 408
+    objectNames:
+    - Text32
+    - Text34
+    - dateEndF1
+  objectNames:
+  - Text36
+  - Text31
+  - Text33
+  - Text5
+  - dateBeginF1
+  - Text32
+  - Text34
+  - dateEndF1
+  decorationObjects: []
+  warnings: []
+- name: DetailSection16
+  kind: Detail
+  strategy: Include
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 15
+    bottom: 211
+    objectNames:
+    - Subreport13
+  objectNames:
+  - Subreport13
+  decorationObjects: []
+  warnings: []
+- name: DetailSection11
+  kind: Detail
+  strategy: Paragraph
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 30
+    bottom: 198
+    objectNames:
+    - Text38
+    - Text37
+  objectNames:
+  - Text38
+  - Text37
+  decorationObjects: []
+  warnings: []
+- name: DetailSection12
+  kind: Detail
+  strategy: Include
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 0
+    bottom: 313
+    objectNames:
+    - Subreport21
+  objectNames:
+  - Subreport21
+  decorationObjects: []
+  warnings: []
+- name: DetailSection13
+  kind: Detail
+  strategy: Include
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 0
+    bottom: 255
+    objectNames:
+    - Subreport22
+  objectNames:
+  - Subreport22
+  decorationObjects: []
+  warnings: []
+- name: DetailSection14
+  kind: Detail
+  strategy: Paragraph
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 15
+    bottom: 180
+    objectNames:
+    - Textearlypayment1
+  objectNames:
+  - Textearlypayment1
+  decorationObjects: []
+  warnings: []
+- name: DetailSection8
+  kind: Detail
+  strategy: Paragraph
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 30
+    bottom: 195
+    objectNames:
+    - addTextCur1
+  objectNames:
+  - addTextCur1
+  decorationObjects: []
+  warnings: []
+- name: DetailSection41
+  kind: Detail
+  strategy: Paragraph
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 28
+    bottom: 194
+    objectNames:
+    - Text3
+  objectNames:
+  - Text3
+  decorationObjects: []
+  warnings: []
+- name: DetailSection9
+  kind: Detail
+  strategy: Empty
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows: []
+  objectNames: []
+  decorationObjects: []
+  warnings: []
+- name: DetailSection10
+  kind: Detail
+  strategy: Paragraph
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 15
+    bottom: 198
+    objectNames:
+    - Text19
+    - Text24
+  objectNames:
+  - Text19
+  - Text24
+  decorationObjects: []
+  warnings: []
+- name: DetailSection5
+  kind: Detail
+  strategy: Paragraph
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 30
+    bottom: 196
+    objectNames:
+    - Text1
+  objectNames:
+  - Text1
+  decorationObjects: []
+  warnings: []
+- name: DetailSection7
+  kind: Detail
+  strategy: Include
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 0
+    bottom: 224
+    objectNames:
+    - Subreport1
+  objectNames:
+  - Subreport1
+  decorationObjects: []
+  warnings: []
+- name: DetailSection33
+  kind: Detail
+  strategy: Include
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 30
+    bottom: 225
+    objectNames:
+    - Subreport16
+  objectNames:
+  - Subreport16
+  decorationObjects: []
+  warnings: []
+- name: DetailSection37
+  kind: Detail
+  strategy: Paragraph
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 15
+    bottom: 266
+    objectNames:
+    - addcondbankdown1
+    - insuredSpecialText1
+    - lengthrejecttext1
+    - Page1
+  objectNames:
+  - addcondbankdown1
+  - insuredSpecialText1
+  - lengthrejecttext1
+  - Page1
+  decorationObjects: []
+  warnings: []
+- name: DetailSection6
+  kind: Detail
+  strategy: Paragraph
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 30
+    bottom: 198
+    objectNames:
+    - Text17
+    - Text18
+  objectNames:
+  - Text17
+  - Text18
+  decorationObjects: []
+  warnings: []
+- name: DetailSection38
+  kind: Detail
+  strategy: Paragraph
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 30
+    bottom: 150
+    objectNames:
+    - Text28
+  objectNames:
+  - Text28
+  decorationObjects: []
+  warnings: []
+- name: Section32
+  kind: Detail
+  strategy: Include
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 15
+    bottom: 155
+    objectNames:
+    - Subreport15
+  objectNames:
+  - Subreport15
+  decorationObjects: []
+  warnings: []
+- name: DetailSection39
+  kind: Detail
+  strategy: Include
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 30
+    bottom: 364
+    objectNames:
+    - Subreport20
+  objectNames:
+  - Subreport20
+  decorationObjects: []
+  warnings: []
+- name: DetailSection40
+  kind: Detail
+  strategy: Paragraph
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 0
+    bottom: 120
+    objectNames:
+    - Text26
+  objectNames:
+  - Text26
+  decorationObjects: []
+  warnings: []
+- name: DetailSection4
+  kind: Detail
+  strategy: Paragraph
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 30
+    bottom: 251
+    objectNames:
+    - Text8
+    - Text10
+    - Pravilapointds1
+    - bankalias1
+  objectNames:
+  - Pravilapointds1
+  - bankalias1
+  - Text8
+  - Text10
+  decorationObjects: []
+  warnings: []
+- name: DetailSection3
+  kind: Detail
+  strategy: Grid
+  geometryRole: None
+  confidence: 0.65
+  xAnchors: []
+  yAnchors: []
+  evidence:
+  - grid-from-repeated-content-columns
+  rows:
+  - top: 45
+    bottom: 180
+    objectNames:
+    - Text12
+    - Text11
+  - top: 225
+    bottom: 360
+    objectNames:
+    - Text13
+    - Text14
+  - top: 405
+    bottom: 540
+    objectNames:
+    - Text15
+    - Text16
+  - top: 580
+    bottom: 715
+    objectNames:
+    - Text21
+    - Text22
+  - top: 780
+    bottom: 1275
+    objectNames:
+    - Subreport17
+  objectNames:
+  - Text12
+  - Text11
+  - Text13
+  - Text14
+  - Text15
+  - Text16
+  - Text21
+  - Text22
+  - Subreport17
+  decorationObjects: []
+  warnings: []
+- name: DetailSection2
+  kind: Detail
+  strategy: Paragraph
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 45
+    bottom: 213
+    objectNames:
+    - Text6
+    - Text7
+  objectNames:
+  - Text6
+  - Text7
+  decorationObjects: []
+  warnings: []
+- name: DetailSection1
+  kind: Detail
+  strategy: Include
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 0
+    bottom: 225
+    objectNames:
+    - Subreport14
+  objectNames:
+  - Subreport14
+  decorationObjects: []
+  warnings: []
+- name: DetailSection34
+  kind: Detail
+  strategy: Include
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 56
+    bottom: 280
+    objectNames:
+    - Subreport18
+  objectNames:
+  - Subreport18
+  decorationObjects: []
+  warnings: []
+- name: DetailSection35
+  kind: Detail
+  strategy: Include
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 60
+    bottom: 285
+    objectNames:
+    - Subreport19
+  objectNames:
+  - Subreport19
+  decorationObjects: []
+  warnings: []
+- name: DetailSection36
+  kind: Detail
+  strategy: Include
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 45
+    bottom: 330
+    objectNames:
+    - uni_ds
+  objectNames:
+  - uni_ds
+  decorationObjects: []
+  warnings: []
+- name: Section33
+  kind: ReportFooter
+  strategy: Empty
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows: []
+  objectNames: []
+  decorationObjects: []
+  warnings: []
+- name: PageFooterSection2
+  kind: PageFooter
+  strategy: Paragraph
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 30
+    bottom: 340
+    objectNames:
+    - curNUMBEROFPOLICYEAN1281
+  objectNames:
+  - curNUMBEROFPOLICYEAN1281
+  decorationObjects: []
+  warnings: []
+warnings:
+- suppress=true is preserved because Crystal conditional suppression formulas are not yet available.
+- LineObject/BoxObject are geometry evidence only; they are never treated as table content.

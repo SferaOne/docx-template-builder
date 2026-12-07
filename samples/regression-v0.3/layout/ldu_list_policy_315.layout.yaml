@@ -1,0 +1,253 @@
+sections:
+- name: ReportHeaderSection5
+  kind: ReportHeader
+  strategy: Paragraph
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 17
+    bottom: 170
+    objectNames:
+    - vname1
+  objectNames:
+  - vname1
+  decorationObjects: []
+  warnings: []
+- name: ReportHeaderSection3
+  kind: ReportHeader
+  strategy: Empty
+  geometryRole: Frame
+  confidence: 0.9
+  xAnchors:
+  - 0
+  - 10336
+  yAnchors:
+  - 17
+  - 1339
+  evidence:
+  - box-without-internal-partitions
+  rows: []
+  objectNames:
+  - Box5
+  decorationObjects:
+  - Box5
+  warnings: []
+- name: ReportHeaderSection1
+  kind: ReportHeader
+  strategy: FramedBlock
+  geometryRole: Frame
+  confidence: 0.6
+  xAnchors:
+  - 34
+  - 4896
+  - 10302
+  yAnchors:
+  - 17
+  - 254
+  evidence:
+  - geometry-present-but-no-closed-grid-topology
+  rows:
+  - top: 68
+    bottom: 221
+    objectNames:
+    - Text8
+    - Text2
+  objectNames:
+  - Box4
+  - Line2
+  - Text8
+  - Text2
+  decorationObjects:
+  - Line2
+  - Box4
+  warnings: []
+- name: ReportHeaderSection2
+  kind: ReportHeader
+  strategy: Grid
+  geometryRole: Grid
+  confidence: 0.95
+  xAnchors:
+  - 34
+  - 442
+  - 5134
+  - 10302
+  yAnchors:
+  - 19
+  - 255
+  evidence:
+  - connected-grid-candidate:v=4,h=0,boxes=1
+  - occupied-columns=3
+  rows:
+  - top: 51
+    bottom: 221
+    objectNames:
+    - Text1
+    - Text16
+    - Text17
+  objectNames:
+  - Line14
+  - Line15
+  - Box1
+  - Text1
+  - Text16
+  - Text17
+  - Line8
+  - Line3
+  decorationObjects:
+  - Line3
+  - Line8
+  - Line15
+  - Line14
+  - Box1
+  warnings: []
+- name: PageHeaderSection1
+  kind: PageHeader
+  strategy: Empty
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows: []
+  objectNames: []
+  decorationObjects: []
+  warnings: []
+- name: DetailSection1
+  kind: Detail
+  strategy: FlowWithSeparators
+  geometryRole: Separator
+  confidence: 0.9
+  xAnchors: []
+  yAnchors: []
+  evidence:
+  - one-or-two-isolated-lines
+  rows:
+  - top: 34
+    bottom: 170
+    objectNames:
+    - Номерзаписи1
+    - НазваниеорганизацииилиФИО2
+    - Местонахождениеорганизаций1
+  objectNames:
+  - Line13
+  - Line4
+  - НазваниеорганизацииилиФИО2
+  - Местонахождениеорганизаций1
+  - Номерзаписи1
+  decorationObjects:
+  - Line13
+  - Line4
+  warnings: []
+- name: DetailSection5
+  kind: Detail
+  strategy: FlowWithSeparators
+  geometryRole: Separator
+  confidence: 0.9
+  xAnchors: []
+  yAnchors: []
+  evidence:
+  - one-or-two-isolated-lines
+  rows: []
+  objectNames:
+  - Line1
+  decorationObjects:
+  - Line1
+  warnings: []
+- name: DetailSection4
+  kind: Detail
+  strategy: FlowWithSeparators
+  geometryRole: Separator
+  confidence: 0.8
+  xAnchors:
+  - 34
+  - 4896
+  - 10302
+  yAnchors:
+  - 205
+  evidence:
+  - parallel-or-disconnected-rules
+  rows:
+  - top: 28
+    bottom: 170
+    objectNames:
+    - ФИОколонка11
+    - ФИОколонка21
+  objectNames:
+  - Line9
+  - Line5
+  - Line12
+  - ФИОколонка11
+  - ФИОколонка21
+  - Line10
+  decorationObjects:
+  - Line9
+  - Line12
+  - Line10
+  - Line5
+  warnings: []
+- name: Section4
+  kind: ReportFooter
+  strategy: Empty
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows: []
+  objectNames: []
+  decorationObjects: []
+  warnings: []
+- name: Section5
+  kind: ReportFooter
+  strategy: Empty
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows: []
+  objectNames: []
+  decorationObjects: []
+  warnings: []
+- name: ReportFooterSection1
+  kind: ReportFooter
+  strategy: Empty
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows: []
+  objectNames: []
+  decorationObjects: []
+  warnings: []
+- name: ReportFooterSection2
+  kind: ReportFooter
+  strategy: Empty
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows: []
+  objectNames: []
+  decorationObjects: []
+  warnings: []
+- name: PageFooterSection1
+  kind: PageFooter
+  strategy: Empty
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows: []
+  objectNames: []
+  decorationObjects: []
+  warnings: []
+warnings:
+- suppress=true is preserved because Crystal conditional suppression formulas are not yet available.
+- LineObject/BoxObject are geometry evidence only; they are never treated as table content.

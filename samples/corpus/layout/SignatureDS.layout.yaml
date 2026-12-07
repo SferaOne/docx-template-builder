@@ -1,0 +1,130 @@
+sections:
+- name: ReportHeaderSection3
+  kind: ReportHeader
+  strategy: Paragraph
+  rows:
+  - top: 17
+    bottom: 221
+    objectNames:
+    - Text22
+    - Text31
+  objectNames:
+  - Text22
+  - Text31
+  warnings: []
+- name: ReportHeaderSection4
+  kind: ReportHeader
+  strategy: Paragraph
+  rows:
+  - top: 17
+    bottom: 206
+    objectNames:
+    - insurerCaption1
+    - insuredCaption1
+  objectNames:
+  - insurerCaption1
+  - insuredCaption1
+  warnings: []
+- name: ReportHeaderSection2
+  kind: ReportHeader
+  strategy: Grid
+  rows:
+  - top: 15
+    bottom: 270
+    objectNames:
+    - insurerDepartment1
+    - insuredDepartment1
+  - top: 289
+    bottom: 289
+    objectNames:
+    - Line9
+    - Line1
+  objectNames:
+  - insuredDepartment1
+  - insurerDepartment1
+  - Line9
+  - Line1
+  warnings: []
+- name: ReportHeaderSection6
+  kind: ReportHeader
+  strategy: Paragraph
+  rows:
+  - top: 30
+    bottom: 219
+    objectNames:
+    - insurerDocInfo1
+  objectNames:
+  - insurerDocInfo1
+  warnings: []
+- name: ReportHeaderSection1
+  kind: ReportHeader
+  strategy: Grid
+  rows:
+  - top: 60
+    bottom: 315
+    objectNames:
+    - Line4
+    - Text37
+    - Line5
+    - Line6
+    - Text28
+    - Line7
+  - top: 315
+    bottom: 525
+    objectNames:
+    - Text1
+    - Text34
+  objectNames:
+  - Text37
+  - Text28
+  - Line4
+  - Line5
+  - Line6
+  - Line7
+  - Text1
+  - Text34
+  warnings: []
+- name: PageHeaderSection1
+  kind: PageHeader
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+- name: DetailSection1
+  kind: Detail
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+- name: ReportFooterSection2
+  kind: ReportFooter
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+- name: ReportFooterSection1
+  kind: ReportFooter
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+- name: ReportFooterSection3
+  kind: ReportFooter
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+- name: ReportFooterSection4
+  kind: ReportFooter
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+- name: PageFooterSection1
+  kind: PageFooter
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+warnings:
+- Static suppress=true is preserved in the template because conditional suppression formulas are not yet extracted.

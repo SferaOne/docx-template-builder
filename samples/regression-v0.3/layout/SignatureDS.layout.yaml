@@ -1,0 +1,203 @@
+sections:
+- name: ReportHeaderSection3
+  kind: ReportHeader
+  strategy: Paragraph
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 17
+    bottom: 221
+    objectNames:
+    - Text22
+    - Text31
+  objectNames:
+  - Text22
+  - Text31
+  decorationObjects: []
+  warnings: []
+- name: ReportHeaderSection4
+  kind: ReportHeader
+  strategy: Paragraph
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 17
+    bottom: 206
+    objectNames:
+    - insurerCaption1
+    - insuredCaption1
+  objectNames:
+  - insurerCaption1
+  - insuredCaption1
+  decorationObjects: []
+  warnings: []
+- name: ReportHeaderSection2
+  kind: ReportHeader
+  strategy: FlowWithSeparators
+  geometryRole: Separator
+  confidence: 0.9
+  xAnchors: []
+  yAnchors: []
+  evidence:
+  - one-or-two-isolated-lines
+  rows:
+  - top: 15
+    bottom: 270
+    objectNames:
+    - insurerDepartment1
+    - insuredDepartment1
+  objectNames:
+  - insuredDepartment1
+  - insurerDepartment1
+  - Line9
+  - Line1
+  decorationObjects:
+  - Line9
+  - Line1
+  warnings: []
+- name: ReportHeaderSection6
+  kind: ReportHeader
+  strategy: Paragraph
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 30
+    bottom: 219
+    objectNames:
+    - insurerDocInfo1
+  objectNames:
+  - insurerDocInfo1
+  decorationObjects: []
+  warnings: []
+- name: ReportHeaderSection1
+  kind: ReportHeader
+  strategy: FlowWithSeparators
+  geometryRole: Separator
+  confidence: 0.8
+  xAnchors: []
+  yAnchors:
+  - 271
+  evidence:
+  - parallel-or-disconnected-rules
+  rows:
+  - top: 60
+    bottom: 315
+    objectNames:
+    - Text37
+    - Text28
+  - top: 315
+    bottom: 525
+    objectNames:
+    - Text1
+    - Text34
+  objectNames:
+  - Text37
+  - Text28
+  - Line4
+  - Line5
+  - Line6
+  - Line7
+  - Text1
+  - Text34
+  decorationObjects:
+  - Line4
+  - Line5
+  - Line6
+  - Line7
+  warnings: []
+- name: PageHeaderSection1
+  kind: PageHeader
+  strategy: Empty
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows: []
+  objectNames: []
+  decorationObjects: []
+  warnings: []
+- name: DetailSection1
+  kind: Detail
+  strategy: Empty
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows: []
+  objectNames: []
+  decorationObjects: []
+  warnings: []
+- name: ReportFooterSection2
+  kind: ReportFooter
+  strategy: Empty
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows: []
+  objectNames: []
+  decorationObjects: []
+  warnings: []
+- name: ReportFooterSection1
+  kind: ReportFooter
+  strategy: Empty
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows: []
+  objectNames: []
+  decorationObjects: []
+  warnings: []
+- name: ReportFooterSection3
+  kind: ReportFooter
+  strategy: Empty
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows: []
+  objectNames: []
+  decorationObjects: []
+  warnings: []
+- name: ReportFooterSection4
+  kind: ReportFooter
+  strategy: Empty
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows: []
+  objectNames: []
+  decorationObjects: []
+  warnings: []
+- name: PageFooterSection1
+  kind: PageFooter
+  strategy: Empty
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows: []
+  objectNames: []
+  decorationObjects: []
+  warnings: []
+warnings:
+- suppress=true is preserved because Crystal conditional suppression formulas are not yet available.
+- LineObject/BoxObject are geometry evidence only; they are never treated as table content.

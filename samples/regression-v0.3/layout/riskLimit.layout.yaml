@@ -1,0 +1,141 @@
+sections:
+- name: ReportHeaderSection2
+  kind: ReportHeader
+  strategy: Grid
+  geometryRole: Grid
+  confidence: 0.94
+  xAnchors:
+  - 15
+  - 5340
+  - 6765
+  - 8565
+  - 10346
+  yAnchors:
+  - 41
+  - 631
+  evidence:
+  - connected-grid-candidate:v=3,h=0,boxes=2
+  - occupied-columns=4
+  rows:
+  - top: 56
+    bottom: 249
+    objectNames:
+    - Text1
+    - CreateRecordDateUp1
+    - schifrdoc1
+    - Text8
+    - Text5
+    - Text6
+  objectNames:
+  - Box2
+  - Box1
+  - Text1
+  - Line4
+  - Text8
+  - Line2
+  - Text5
+  - Line3
+  - Text6
+  - CreateRecordDateUp1
+  - schifrdoc1
+  decorationObjects:
+  - Line2
+  - Line3
+  - Line4
+  - Box1
+  - Box2
+  warnings: []
+- name: PageHeaderSection1
+  kind: PageHeader
+  strategy: Empty
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows: []
+  objectNames: []
+  decorationObjects: []
+  warnings: []
+- name: DetailSection1
+  kind: Detail
+  strategy: FlowWithSeparators
+  geometryRole: Separator
+  confidence: 0.9
+  xAnchors: []
+  yAnchors: []
+  evidence:
+  - one-or-two-isolated-lines
+  rows:
+  - top: 28
+    bottom: 196
+    objectNames:
+    - NaneRisk1
+    - insuresum1
+    - limitsum1
+    - deductiblesum1
+  objectNames:
+  - Line1
+  - NaneRisk1
+  - insuresum1
+  - limitsum1
+  - deductiblesum1
+  decorationObjects:
+  - Line1
+  warnings: []
+- name: ReportFooterSection1
+  kind: ReportFooter
+  strategy: Empty
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows: []
+  objectNames: []
+  decorationObjects: []
+  warnings: []
+- name: ReportFooterSection3
+  kind: ReportFooter
+  strategy: Paragraph
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 0
+    bottom: 285
+    objectNames:
+    - Text2
+  objectNames:
+  - Text2
+  decorationObjects: []
+  warnings: []
+- name: ReportFooterSection2
+  kind: ReportFooter
+  strategy: Empty
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows: []
+  objectNames: []
+  decorationObjects: []
+  warnings: []
+- name: PageFooterSection1
+  kind: PageFooter
+  strategy: Empty
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows: []
+  objectNames: []
+  decorationObjects: []
+  warnings: []
+warnings:
+- suppress=true is preserved because Crystal conditional suppression formulas are not yet available.
+- LineObject/BoxObject are geometry evidence only; they are never treated as table content.

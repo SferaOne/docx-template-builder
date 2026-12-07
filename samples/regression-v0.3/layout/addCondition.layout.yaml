@@ -1,0 +1,231 @@
+sections:
+- name: ReportHeaderSection2
+  kind: ReportHeader
+  strategy: Paragraph
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 0
+    bottom: 130
+    objectNames:
+    - ADDITION1
+  objectNames:
+  - ADDITION1
+  decorationObjects: []
+  warnings: []
+- name: ReportHeaderSection6
+  kind: ReportHeader
+  strategy: Paragraph
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 34
+    bottom: 197
+    objectNames:
+    - beneficiarybankonlyUP1
+    - beneficiaryDescriptionBankForUp1
+  objectNames:
+  - beneficiarybankonlyUP1
+  - beneficiaryDescriptionBankForUp1
+  decorationObjects: []
+  warnings: []
+- name: ReportHeaderSection1
+  kind: ReportHeader
+  strategy: Paragraph
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 0
+    bottom: 165
+    objectNames:
+    - Text1
+  objectNames:
+  - Text1
+  decorationObjects: []
+  warnings: []
+- name: ReportHeaderSection3
+  kind: ReportHeader
+  strategy: Paragraph
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 0
+    bottom: 130
+    objectNames:
+    - ADDTEXT1
+  objectNames:
+  - ADDTEXT1
+  decorationObjects: []
+  warnings: []
+- name: ReportHeaderSection5
+  kind: ReportHeader
+  strategy: Paragraph
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 0
+    bottom: 124
+    objectNames:
+    - ADDTEXTCUR1
+  objectNames:
+  - ADDTEXTCUR1
+  decorationObjects: []
+  warnings: []
+- name: ReportHeaderSection4
+  kind: ReportHeader
+  strategy: Paragraph
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 34
+    bottom: 197
+    objectNames:
+    - Text2
+  objectNames:
+  - Text2
+  decorationObjects: []
+  warnings: []
+- name: ReportHeaderSection8
+  kind: ReportHeader
+  strategy: Paragraph
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 17
+    bottom: 187
+    objectNames:
+    - optionprem1
+  objectNames:
+  - optionprem1
+  decorationObjects: []
+  warnings: []
+- name: ReportHeaderSection7
+  kind: ReportHeader
+  strategy: Paragraph
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 28
+    bottom: 191
+    objectNames:
+    - franchisecasco1
+  objectNames:
+  - franchisecasco1
+  decorationObjects: []
+  warnings: []
+- name: ReportHeaderSection9
+  kind: ReportHeader
+  strategy: Paragraph
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 0
+    bottom: 168
+    objectNames:
+    - franchiseautorules1
+  objectNames:
+  - franchiseautorules1
+  decorationObjects: []
+  warnings: []
+- name: PageHeaderSection1
+  kind: PageHeader
+  strategy: Empty
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows: []
+  objectNames: []
+  decorationObjects: []
+  warnings: []
+- name: DetailSection1
+  kind: Detail
+  strategy: Empty
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows: []
+  objectNames: []
+  decorationObjects: []
+  warnings: []
+- name: ReportFooterSection1
+  kind: ReportFooter
+  strategy: Empty
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows: []
+  objectNames: []
+  decorationObjects: []
+  warnings: []
+- name: ReportFooterSection2
+  kind: ReportFooter
+  strategy: Empty
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows: []
+  objectNames: []
+  decorationObjects: []
+  warnings: []
+- name: ReportFooterSection3
+  kind: ReportFooter
+  strategy: Empty
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows: []
+  objectNames: []
+  decorationObjects: []
+  warnings: []
+- name: PageFooterSection1
+  kind: PageFooter
+  strategy: Empty
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows: []
+  objectNames: []
+  decorationObjects: []
+  warnings: []
+warnings:
+- suppress=true is preserved because Crystal conditional suppression formulas are not yet available.
+- LineObject/BoxObject are geometry evidence only; they are never treated as table content.

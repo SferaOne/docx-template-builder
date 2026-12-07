@@ -1,0 +1,488 @@
+schemaVersion: 0.3
+source:
+  file: C:\Users\root\Desktop\subs\policy\rpt\insureDocumentInsuredC.rpt
+  name: insureDocumentInsuredC
+  engine: Crystal Reports XI R2
+page:
+  paperSize: PaperA4
+  orientation: Portrait
+  contentWidth: 11186
+  contentHeight: 16118
+  marginLeft: 0
+  marginRight: 0
+  marginTop: 0
+  marginBottom: 0
+sections:
+- name: Section2
+  kind: ReportHeader
+  height: 224
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: Text2
+    type: TextObject
+    bounds:
+      left: 510
+      top: 18
+      width: 2320
+      height: 168
+    binding: 
+    text: 'Страхователь:'
+    style:
+      font:
+        family: Arial
+        sizePt: 9.5
+        bold: true
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: true
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+  - name: Text3
+    type: TextObject
+    bounds:
+      left: 0
+      top: 28
+      width: 308
+      height: 168
+    binding: 
+    text: 1.
+    style:
+      font:
+        family: Arial
+        sizePt: 9.5
+        bold: true
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: true
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+  - name: Text1
+    type: TextObject
+    bounds:
+      left: 9604
+      top: 28
+      width: 784
+      height: 168
+    binding: 
+    text: 'ТРС: {@idTariffGroupInsuredForDown}'
+    style:
+      font:
+        family: Arial
+        sizePt: 9.5
+        bold: true
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: true
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+  - name: Text4
+    type: TextObject
+    bounds:
+      left: 2833
+      top: 18
+      width: 6771
+      height: 166
+    binding: 
+    text: '{RPT_INSURED_BENEFICIARY_1.DISCRIPTION} {@INSURED_DR}'
+    style:
+      font:
+        family: Arial
+        sizePt: 9.5
+        bold: true
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: LeftAlign
+    behavior:
+      canGrow: true
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat: 
+    include: 
+    extra: 
+- name: PageHeaderSection1
+  kind: PageHeader
+  height: 600
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects: []
+- name: Section3
+  kind: Detail
+  height: 15
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: true
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects: []
+- name: Section4
+  kind: ReportFooter
+  height: 274
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: true
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects:
+  - name: insuredDescriptionForUp1
+    type: FieldObject
+    bounds:
+      left: 182
+      top: 23
+      width: 2554
+      height: 221
+    binding:
+      kind: FormulaFieldDefinition
+      name: '{@insuredDescriptionForUp}'
+    text: 
+    style:
+      font:
+        family: Arial
+        sizePt: 10
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: DefaultAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+      boolean:
+        outputType: TrueOrFalse
+      common:
+        suppressIfDuplicated: false
+        useSystemDefaults: true
+      date:
+        day: LeadingZeroNumericDay
+        month: LeadingZeroNumericMonth
+        year: ShortYear
+      dateTime:
+        separator: '  '
+      numeric:
+        currencySymbolFormat: NoSymbol
+        decimalPlaces: 2
+        useLeadingZero: false
+        negativeFormat: LeadingMinus
+        roundingFormat: RoundToHundredth
+      time:
+        amPmFormat: AMPMAfter
+        amString: ' AM'
+        hourFormat: NumericHour
+        hourMinuteSeparator: ':'
+        minuteFormat: NumericMinute
+        minuteSecondSeparator: ':'
+        pmString: ' PM'
+        secondFormat: NumericSecond
+        timeBase: On12Hour
+    include: 
+    extra: 
+  - name: insuredPassportForUp1
+    type: FieldObject
+    bounds:
+      left: 2933
+      top: 45
+      width: 2554
+      height: 221
+    binding:
+      kind: FormulaFieldDefinition
+      name: '{@insuredPassportForUp}'
+    text: 
+    style:
+      font:
+        family: Arial
+        sizePt: 10
+        bold: false
+        italic: false
+        underline: false
+        strikeout: false
+      foreground:
+        hex: '#000000'
+        argb: -16777216
+      border:
+        background:
+          hex: '#FFFFFF'
+          argb: -1
+        color:
+          hex: '#000000'
+          argb: -16777216
+        top: NoLine
+        bottom: NoLine
+        left: NoLine
+        right: NoLine
+        dropShadow: false
+      horizontalAlignment: DefaultAlign
+    behavior:
+      canGrow: false
+      closeAtPageBreak: true
+      keepTogether: true
+      suppress: false
+    valueFormat:
+      boolean:
+        outputType: TrueOrFalse
+      common:
+        suppressIfDuplicated: false
+        useSystemDefaults: true
+      date:
+        day: LeadingZeroNumericDay
+        month: LeadingZeroNumericMonth
+        year: ShortYear
+      dateTime:
+        separator: '  '
+      numeric:
+        currencySymbolFormat: NoSymbol
+        decimalPlaces: 2
+        useLeadingZero: false
+        negativeFormat: LeadingMinus
+        roundingFormat: RoundToHundredth
+      time:
+        amPmFormat: AMPMAfter
+        amString: ' AM'
+        hourFormat: NumericHour
+        hourMinuteSeparator: ':'
+        minuteFormat: NumericMinute
+        minuteSecondSeparator: ':'
+        pmString: ' PM'
+        secondFormat: NumericSecond
+        timeBase: On12Hour
+    include: 
+    extra: 
+- name: PageFooterSection1
+  kind: PageFooter
+  height: 600
+  behavior:
+    keepTogether: true
+    newPageAfter: false
+    newPageBefore: false
+    printAtBottomOfPage: false
+    resetPageNumberAfter: false
+    suppress: false
+    suppressIfBlank: false
+    underlaySection: false
+  background:
+    hex: '#FFFFFF'
+    argb: -1
+  objects: []
+dataDefinition:
+  formulas:
+  - name: address
+    expression: 
+  - name: idTariffGroupInsuredForDown
+    expression: >-
+      WhilePrintingRecords;
+
+      shared stringVar idTariffGroupInsuredForDown;
+
+
+      idTariffGroupInsuredForDown;
+  - name: insuredDescriptionForUp
+    expression: >-
+      WhilePrintingRecords;
+
+      shared stringVar insuredDescriptionForUp;
+
+
+      if isnull({RPT_INSURED_BENEFICIARY_1.DISCRIPTION}) then insuredDescriptionForUp := ''
+
+      else insuredDescriptionForUp := {RPT_INSURED_BENEFICIARY_1.DISCRIPTION};
+  - name: insuredPassportForUp
+    expression: >-
+      WhilePrintingRecords;
+
+      shared stringVar insuredPassportForUp;
+
+
+      insuredPassportForUp := {@PassportSerias};
+
+
+      if Length(insuredPassportForUp) > 0 then insuredPassportForUp := insuredPassportForUp + ' ';
+
+      insuredPassportForUp := insuredPassportForUp + {@PassportNum};
+
+
+      if Length(insuredPassportForUp) > 0 then insuredPassportForUp := insuredPassportForUp + ' ';
+
+      insuredPassportForUp := insuredPassportForUp + {@PassportDate};
+
+
+      if Length(insuredPassportForUp) > 0 then insuredPassportForUp := insuredPassportForUp + ' ';
+
+      insuredPassportForUp := insuredPassportForUp + {@PassportWhom};
+
+
+      insuredPassportForUp := Trim(insuredPassportForUp);
+  - name: PassportSerias
+    expression: >-
+      if isnull({RPT_INSURED_BENEFICIARY_1.PASSPORT_SERIES}) then ''
+
+      else {RPT_INSURED_BENEFICIARY_1.PASSPORT_SERIES}
+  - name: PassportNum
+    expression: >-
+      if isnull({RPT_INSURED_BENEFICIARY_1.PASSPORT_NUM}) then ''
+
+      else {RPT_INSURED_BENEFICIARY_1.PASSPORT_NUM}
+  - name: PassportDate
+    expression: >-
+      if isnull({RPT_INSURED_BENEFICIARY_1.PASSPORT_DATE}) then ''
+
+      else 'выдан ' + CStr ({RPT_INSURED_BENEFICIARY_1.PASSPORT_DATE}, 'dd.MM.yyyy')
+  - name: PassportWhom
+    expression: >-
+      if isnull({RPT_INSURED_BENEFICIARY_1.PASSPORT_WHOM}) then ''
+
+      else {RPT_INSURED_BENEFICIARY_1.PASSPORT_WHOM}
+  - name: INSURED_DR
+    expression: "if {@IsInsuredBrithDayForDown} = 1 and {@TSCreditForDown} = 1 then\r\n\" дата рождения:\"+ToText({RPT_INSURED_BENEFICIARY_1.BIRTHDAY},\"dd.MM.yyyy\") \r\nelse '' "
+  - name: IsInsuredBrithDayForDown
+    expression: >+
+      WhilePrintingRecords;
+
+      shared numberVar IsInsuredBrithDayForDown;
+
+
+      IsInsuredBrithDayForDown;
+  - name: TSCreditForDown
+    expression: >-
+      WhilePrintingRecords;
+
+      shared numberVar TSCreditForDown;
+
+
+      TSCreditForDown;
+  parameters: []
+  groups: []
+  sorts: []

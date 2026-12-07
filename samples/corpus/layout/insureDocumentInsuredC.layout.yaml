@@ -1,0 +1,42 @@
+sections:
+- name: Section2
+  kind: ReportHeader
+  strategy: Paragraph
+  rows:
+  - top: 28
+    bottom: 196
+    objectNames:
+    - Text3
+    - Text2
+    - Field1
+  objectNames:
+  - Text3
+  - Text2
+  - Field1
+  warnings: []
+- name: PageHeaderSection1
+  kind: PageHeader
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+- name: Section3
+  kind: Detail
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+- name: Section4
+  kind: ReportFooter
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+- name: PageFooterSection1
+  kind: PageFooter
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+warnings:
+- Static suppress=true is preserved in the template because conditional suppression formulas are not yet extracted.

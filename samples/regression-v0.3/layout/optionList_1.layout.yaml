@@ -1,0 +1,105 @@
+sections:
+- name: ReportHeaderSection2
+  kind: ReportHeader
+  strategy: FramedBlock
+  geometryRole: Frame
+  confidence: 0.6
+  xAnchors:
+  - 14
+  - 585
+  - 4552
+  yAnchors:
+  - 14
+  - 610
+  evidence:
+  - geometry-present-but-no-closed-grid-topology
+  rows:
+  - top: 28
+    bottom: 224
+    objectNames:
+    - Text1
+    - Text3
+  objectNames:
+  - Box3
+  - Text1
+  - Box1
+  - Text3
+  - Line1
+  decorationObjects:
+  - Line1
+  - Box1
+  - Box3
+  warnings: []
+- name: PageHeaderSection1
+  kind: PageHeader
+  strategy: Empty
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows: []
+  objectNames: []
+  decorationObjects: []
+  warnings: []
+- name: DetailSection1
+  kind: Detail
+  strategy: FlowWithSeparators
+  geometryRole: Separator
+  confidence: 0.9
+  xAnchors: []
+  yAnchors: []
+  evidence:
+  - one-or-two-isolated-lines
+  rows:
+  - top: 28
+    bottom: 196
+    objectNames:
+    - optionorder1
+    - optionname1
+  objectNames:
+  - Line2
+  - optionorder1
+  - optionname1
+  decorationObjects:
+  - Line2
+  warnings: []
+- name: ReportFooterSection2
+  kind: ReportFooter
+  strategy: Empty
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows: []
+  objectNames: []
+  decorationObjects: []
+  warnings: []
+- name: ReportFooterSection1
+  kind: ReportFooter
+  strategy: Empty
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows: []
+  objectNames: []
+  decorationObjects: []
+  warnings: []
+- name: PageFooterSection1
+  kind: PageFooter
+  strategy: Empty
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows: []
+  objectNames: []
+  decorationObjects: []
+  warnings: []
+warnings:
+- suppress=true is preserved because Crystal conditional suppression formulas are not yet available.
+- LineObject/BoxObject are geometry evidence only; they are never treated as table content.

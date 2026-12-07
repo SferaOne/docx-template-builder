@@ -1,0 +1,172 @@
+sections:
+- name: ReportHeaderSection18
+  kind: ReportHeader
+  strategy: Paragraph
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 45
+    bottom: 870
+    objectNames:
+    - Text1
+  - top: 990
+    bottom: 1230
+    objectNames:
+    - Text2
+    - Text3
+  objectNames:
+  - Text1
+  - Text2
+  - Text3
+  decorationObjects: []
+  warnings: []
+- name: ReportHeaderSection1
+  kind: ReportHeader
+  strategy: Empty
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows: []
+  objectNames: []
+  decorationObjects: []
+  warnings: []
+- name: PageHeaderSection1
+  kind: PageHeader
+  strategy: Empty
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows: []
+  objectNames: []
+  decorationObjects: []
+  warnings: []
+- name: DetailSection1
+  kind: Detail
+  strategy: Paragraph
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows:
+  - top: 15
+    bottom: 236
+    objectNames:
+    - result1
+  objectNames:
+  - result1
+  decorationObjects: []
+  warnings: []
+- name: ReportFooterSection1
+  kind: ReportFooter
+  strategy: FlowWithSeparators
+  geometryRole: Separator
+  confidence: 0.9
+  xAnchors: []
+  yAnchors: []
+  evidence:
+  - one-or-two-isolated-lines
+  rows:
+  - top: 150
+    bottom: 354
+    objectNames:
+    - Text22
+    - Text4
+  - top: 525
+    bottom: 777
+    objectNames:
+    - insurerCaption1
+    - insuredCaption2
+  - top: 1067
+    bottom: 1739
+    objectNames:
+    - insurerDepartment2
+  objectNames:
+  - Text22
+  - Text4
+  - insurerCaption1
+  - insuredCaption2
+  - Line1
+  - Line2
+  - insurerDepartment2
+  decorationObjects:
+  - Line1
+  - Line2
+  warnings: []
+- name: ReportFooterSection3
+  kind: ReportFooter
+  strategy: FlowWithSeparators
+  geometryRole: Separator
+  confidence: 0.9
+  xAnchors: []
+  yAnchors: []
+  evidence:
+  - one-or-two-isolated-lines
+  rows:
+  - top: 177
+    bottom: 434
+    objectNames:
+    - Text18
+    - Text17
+  - top: 643
+    bottom: 895
+    objectNames:
+    - Text19
+    - Text20
+  objectNames:
+  - Text18
+  - Text17
+  - Line3
+  - Line4
+  - Text19
+  - Text20
+  decorationObjects:
+  - Line3
+  - Line4
+  warnings: []
+- name: ReportFooterSection2
+  kind: ReportFooter
+  strategy: Empty
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows: []
+  objectNames: []
+  decorationObjects: []
+  warnings: []
+- name: ReportFooterSection4
+  kind: ReportFooter
+  strategy: Empty
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows: []
+  objectNames: []
+  decorationObjects: []
+  warnings: []
+- name: PageFooterSection1
+  kind: PageFooter
+  strategy: Empty
+  geometryRole: None
+  confidence: 0
+  xAnchors: []
+  yAnchors: []
+  evidence: []
+  rows: []
+  objectNames: []
+  decorationObjects: []
+  warnings: []
+warnings:
+- suppress=true is preserved because Crystal conditional suppression formulas are not yet available.
+- LineObject/BoxObject are geometry evidence only; they are never treated as table content.

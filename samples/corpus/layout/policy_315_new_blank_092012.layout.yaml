@@ -1,0 +1,598 @@
+sections:
+- name: ReportHeaderSection7
+  kind: ReportHeader
+  strategy: Paragraph
+  rows:
+  - top: 495
+    bottom: 786
+    objectNames:
+    - Text25
+  objectNames:
+  - Text25
+  warnings: []
+- name: Section31
+  kind: PageHeader
+  strategy: Include
+  rows:
+  - top: 0
+    bottom: 308
+    objectNames:
+    - Subreport11
+  objectNames:
+  - Subreport11
+  warnings: []
+- name: PageHeaderSection1
+  kind: PageHeader
+  strategy: Paragraph
+  rows:
+  - top: 630
+    bottom: 851
+    objectNames:
+    - Shifrdoc1
+  - top: 1110
+    bottom: 1401
+    objectNames:
+    - Text23
+  objectNames:
+  - Shifrdoc1
+  - Text23
+  warnings: []
+- name: DetailSection31
+  kind: Detail
+  strategy: Paragraph
+  rows:
+  - top: 60
+    bottom: 351
+    objectNames:
+    - Text4
+  objectNames:
+  - Text4
+  warnings: []
+- name: DetailSection30
+  kind: Detail
+  strategy: Paragraph
+  rows:
+  - top: 90
+    bottom: 457
+    objectNames:
+    - Text20
+  objectNames:
+  - Text20
+  warnings: []
+- name: DetailSection29
+  kind: Detail
+  strategy: Paragraph
+  rows:
+  - top: 30
+    bottom: 522
+    objectNames:
+    - Text9
+  objectNames:
+  - Text9
+  warnings: []
+- name: DetailSection24
+  kind: Detail
+  strategy: Include
+  rows:
+  - top: 15
+    bottom: 183
+    objectNames:
+    - Subreport2
+  objectNames:
+  - Subreport2
+  warnings: []
+- name: DetailSection28
+  kind: Detail
+  strategy: Paragraph
+  rows:
+  - top: 15
+    bottom: 200
+    objectNames:
+    - beneficiaryAddressFlagForDown1
+    - beneficiarybankonlyDown1
+    - CreateRecordDateDown1
+    - Textpravilr1
+  objectNames:
+  - Textpravilr1
+  - beneficiaryAddressFlagForDown1
+  - beneficiarybankonlyDown1
+  - CreateRecordDateDown1
+  warnings: []
+- name: DetailSection25
+  kind: Detail
+  strategy: Include
+  rows:
+  - top: 15
+    bottom: 203
+    objectNames:
+    - Subreport4
+  objectNames:
+  - Subreport4
+  warnings: []
+- name: DetailSection26
+  kind: Detail
+  strategy: Paragraph
+  rows:
+  - top: 30
+    bottom: 198
+    objectNames:
+    - Text55
+    - Text54
+    - currencyName1
+  objectNames:
+  - Text55
+  - Text54
+  - currencyName1
+  warnings: []
+- name: DetailSection27
+  kind: Detail
+  strategy: Paragraph
+  rows:
+  - top: 30
+    bottom: 198
+    objectNames:
+    - Text57
+    - Text56
+  objectNames:
+  - Text57
+  - Text56
+  warnings: []
+- name: DetailSection18
+  kind: Detail
+  strategy: Include
+  rows:
+  - top: 0
+    bottom: 308
+    objectNames:
+    - Subreport5
+  objectNames:
+  - Subreport5
+  warnings: []
+- name: DetailSection22
+  kind: Detail
+  strategy: Paragraph
+  rows:
+  - top: 30
+    bottom: 198
+    objectNames:
+    - Text2
+    - Subreport6
+  objectNames:
+  - Text2
+  - Subreport6
+  warnings: []
+- name: DetailSection23
+  kind: Detail
+  strategy: Paragraph
+  rows:
+  - top: 30
+    bottom: 211
+    objectNames:
+    - Text58
+    - Text59
+  objectNames:
+  - Text58
+  - Text59
+  warnings: []
+- name: DetailSection32
+  kind: Detail
+  strategy: Include
+  rows:
+  - top: 30
+    bottom: 338
+    objectNames:
+    - Subreport12
+  objectNames:
+  - Subreport12
+  warnings: []
+- name: DetailSection19
+  kind: Detail
+  strategy: Include
+  rows:
+  - top: 15
+    bottom: 169
+    objectNames:
+    - Subreport3
+  objectNames:
+  - Subreport3
+  warnings: []
+- name: DetailSection20
+  kind: Detail
+  strategy: Paragraph
+  rows:
+  - top: 30
+    bottom: 198
+    objectNames:
+    - Text60
+    - Text61
+  objectNames:
+  - Text60
+  - Text61
+  warnings: []
+- name: DetailSection21
+  kind: Detail
+  strategy: Include
+  rows:
+  - top: 0
+    bottom: 280
+    objectNames:
+    - Subreport8
+  objectNames:
+  - Subreport8
+  warnings: []
+- name: DetailSection15
+  kind: Detail
+  strategy: Include
+  rows:
+  - top: 0
+    bottom: 335
+    objectNames:
+    - Subreport10
+  objectNames:
+  - Subreport10
+  warnings: []
+- name: DetailSection17
+  kind: Detail
+  strategy: Grid
+  rows:
+  - top: 45
+    bottom: 213
+    objectNames:
+    - Text36
+    - Text31
+    - Text33
+    - Text5
+    - dateBeginF1
+  - top: 240
+    bottom: 408
+    objectNames:
+    - Text32
+    - Text34
+    - dateEndF1
+  objectNames:
+  - Text36
+  - Text31
+  - Text33
+  - Text5
+  - dateBeginF1
+  - Text32
+  - Text34
+  - dateEndF1
+  warnings: []
+- name: DetailSection16
+  kind: Detail
+  strategy: Include
+  rows:
+  - top: 15
+    bottom: 211
+    objectNames:
+    - Subreport13
+  objectNames:
+  - Subreport13
+  warnings: []
+- name: DetailSection11
+  kind: Detail
+  strategy: Paragraph
+  rows:
+  - top: 30
+    bottom: 198
+    objectNames:
+    - Text38
+    - Text37
+  objectNames:
+  - Text38
+  - Text37
+  warnings: []
+- name: DetailSection12
+  kind: Detail
+  strategy: Include
+  rows:
+  - top: 0
+    bottom: 313
+    objectNames:
+    - Subreport21
+  objectNames:
+  - Subreport21
+  warnings: []
+- name: DetailSection13
+  kind: Detail
+  strategy: Include
+  rows:
+  - top: 0
+    bottom: 255
+    objectNames:
+    - Subreport22
+  objectNames:
+  - Subreport22
+  warnings: []
+- name: DetailSection14
+  kind: Detail
+  strategy: Paragraph
+  rows:
+  - top: 15
+    bottom: 180
+    objectNames:
+    - Textearlypayment1
+  objectNames:
+  - Textearlypayment1
+  warnings: []
+- name: DetailSection8
+  kind: Detail
+  strategy: Paragraph
+  rows:
+  - top: 30
+    bottom: 195
+    objectNames:
+    - addTextCur1
+  objectNames:
+  - addTextCur1
+  warnings: []
+- name: DetailSection41
+  kind: Detail
+  strategy: Paragraph
+  rows:
+  - top: 28
+    bottom: 194
+    objectNames:
+    - Text3
+  objectNames:
+  - Text3
+  warnings: []
+- name: DetailSection9
+  kind: Detail
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+- name: DetailSection10
+  kind: Detail
+  strategy: Paragraph
+  rows:
+  - top: 15
+    bottom: 198
+    objectNames:
+    - Text19
+    - Text24
+  objectNames:
+  - Text19
+  - Text24
+  warnings: []
+- name: DetailSection5
+  kind: Detail
+  strategy: Paragraph
+  rows:
+  - top: 30
+    bottom: 196
+    objectNames:
+    - Text1
+  objectNames:
+  - Text1
+  warnings: []
+- name: DetailSection7
+  kind: Detail
+  strategy: Include
+  rows:
+  - top: 0
+    bottom: 224
+    objectNames:
+    - Subreport1
+  objectNames:
+  - Subreport1
+  warnings: []
+- name: DetailSection33
+  kind: Detail
+  strategy: Include
+  rows:
+  - top: 30
+    bottom: 225
+    objectNames:
+    - Subreport16
+  objectNames:
+  - Subreport16
+  warnings: []
+- name: DetailSection37
+  kind: Detail
+  strategy: Paragraph
+  rows:
+  - top: 15
+    bottom: 266
+    objectNames:
+    - addcondbankdown1
+    - insuredSpecialText1
+    - lengthrejecttext1
+    - Page1
+  objectNames:
+  - addcondbankdown1
+  - insuredSpecialText1
+  - lengthrejecttext1
+  - Page1
+  warnings: []
+- name: DetailSection6
+  kind: Detail
+  strategy: Paragraph
+  rows:
+  - top: 30
+    bottom: 198
+    objectNames:
+    - Text17
+    - Text18
+  objectNames:
+  - Text17
+  - Text18
+  warnings: []
+- name: DetailSection38
+  kind: Detail
+  strategy: Paragraph
+  rows:
+  - top: 30
+    bottom: 150
+    objectNames:
+    - Text28
+  objectNames:
+  - Text28
+  warnings: []
+- name: Section32
+  kind: Detail
+  strategy: Include
+  rows:
+  - top: 15
+    bottom: 155
+    objectNames:
+    - Subreport15
+  objectNames:
+  - Subreport15
+  warnings: []
+- name: DetailSection39
+  kind: Detail
+  strategy: Include
+  rows:
+  - top: 30
+    bottom: 364
+    objectNames:
+    - Subreport20
+  objectNames:
+  - Subreport20
+  warnings: []
+- name: DetailSection40
+  kind: Detail
+  strategy: Paragraph
+  rows:
+  - top: 0
+    bottom: 120
+    objectNames:
+    - Text26
+  objectNames:
+  - Text26
+  warnings: []
+- name: DetailSection4
+  kind: Detail
+  strategy: Paragraph
+  rows:
+  - top: 30
+    bottom: 251
+    objectNames:
+    - Text8
+    - Text10
+    - Pravilapointds1
+    - bankalias1
+  objectNames:
+  - Pravilapointds1
+  - bankalias1
+  - Text8
+  - Text10
+  warnings: []
+- name: DetailSection3
+  kind: Detail
+  strategy: Grid
+  rows:
+  - top: 45
+    bottom: 180
+    objectNames:
+    - Text12
+    - Text11
+  - top: 225
+    bottom: 360
+    objectNames:
+    - Text13
+    - Text14
+  - top: 405
+    bottom: 540
+    objectNames:
+    - Text15
+    - Text16
+  - top: 580
+    bottom: 715
+    objectNames:
+    - Text21
+    - Text22
+  - top: 780
+    bottom: 1275
+    objectNames:
+    - Subreport17
+  objectNames:
+  - Text12
+  - Text11
+  - Text13
+  - Text14
+  - Text15
+  - Text16
+  - Text21
+  - Text22
+  - Subreport17
+  warnings: []
+- name: DetailSection2
+  kind: Detail
+  strategy: Paragraph
+  rows:
+  - top: 45
+    bottom: 213
+    objectNames:
+    - Text6
+    - Text7
+  objectNames:
+  - Text6
+  - Text7
+  warnings: []
+- name: DetailSection1
+  kind: Detail
+  strategy: Include
+  rows:
+  - top: 0
+    bottom: 225
+    objectNames:
+    - Subreport14
+  objectNames:
+  - Subreport14
+  warnings: []
+- name: DetailSection34
+  kind: Detail
+  strategy: Include
+  rows:
+  - top: 56
+    bottom: 280
+    objectNames:
+    - Subreport18
+  objectNames:
+  - Subreport18
+  warnings: []
+- name: DetailSection35
+  kind: Detail
+  strategy: Include
+  rows:
+  - top: 60
+    bottom: 285
+    objectNames:
+    - Subreport19
+  objectNames:
+  - Subreport19
+  warnings: []
+- name: DetailSection36
+  kind: Detail
+  strategy: Include
+  rows:
+  - top: 45
+    bottom: 330
+    objectNames:
+    - uni_ds
+  objectNames:
+  - uni_ds
+  warnings: []
+- name: Section33
+  kind: ReportFooter
+  strategy: Empty
+  rows: []
+  objectNames: []
+  warnings: []
+- name: PageFooterSection2
+  kind: PageFooter
+  strategy: Paragraph
+  rows:
+  - top: 30
+    bottom: 340
+    objectNames:
+    - curNUMBEROFPOLICYEAN1281
+  objectNames:
+  - curNUMBEROFPOLICYEAN1281
+  warnings: []
+warnings:
+- Static suppress=true is preserved in the template because conditional suppression formulas are not yet extracted.

@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\DocxTemplateBuilder.Core\DocxTemplateBuilder.Core.csproj" />
+    <ProjectReference Include="..\DocxTemplateBuilder.Docx\DocxTemplateBuilder.Docx.csproj" />
+  </ItemGroup>
+</Project>
